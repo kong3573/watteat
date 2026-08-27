@@ -75,6 +75,9 @@ export const metadata: Metadata = {
         process.env.NEXT_PUBLIC_NAVER_SITE_VERIFICATION || 'c2f6850e01b6755f71ec076e1222e3f842d98900',
     },
   },
+  other: {
+    'google-adsense-account': 'ca-pub-0308430113011844',
+  },
 };
 
 export default function RootLayout({
