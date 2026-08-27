@@ -26,7 +26,7 @@ export interface MenuHistoryItem {
 
 export const DEFAULT_AFFILIATE_CONFIG: AffiliateConfig = {
   coupangTrackingId: 'AF7547927', // 사용자 쿠팡 파트너스 ID
-  coupangSubId: 'watteat_web',
+  coupangSubId: 'watteatweb',
   coupangAccessKey: '',
   coupangSecretKey: '',
   amazonTag: 'watteat-20',
@@ -42,7 +42,14 @@ export function getStoredAffiliateConfig(): AffiliateConfig {
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
     if (saved) {
-      return { ...DEFAULT_AFFILIATE_CONFIG, ...JSON.parse(saved) };
+      const parsed = JSON.parse(saved) as AffiliateConfig;
+      if (
+        parsed.coupangSubId === 'watteat_web' ||
+        parsed.coupangSubId === 'whattoeat_web'
+      ) {
+        parsed.coupangSubId = 'watteatweb';
+      }
+      return { ...DEFAULT_AFFILIATE_CONFIG, ...parsed };
     }
   } catch (e) {
     console.error('Failed to read affiliate config from localStorage', e);
@@ -66,7 +73,7 @@ export function getCoupangSearchUrl(keyword: string, subId?: string): string {
   const config = getStoredAffiliateConfig();
   const trackingId = config.coupangTrackingId || 'AF7547927';
   const encoded = encodeURIComponent(keyword);
-  const effectiveSubId = subId || config.coupangSubId || 'whattoeat_web';
+  const effectiveSubId = subId || config.coupangSubId || 'watteatweb';
   return `https://www.coupang.com/np/search?q=${encoded}&channel=user&lptag=${trackingId}&subid=${encodeURIComponent(effectiveSubId)}`;
 }
 
