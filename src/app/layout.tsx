@@ -51,11 +51,21 @@ export const metadata: Metadata = {
     siteName: "왓잇 (Watteat)",
     title: "왓잇 (Watteat) - 오늘 뭐먹지? 3초 메뉴 결정 & 로켓배송",
     description: "매일 반복되는 끼니 고민 끝! 왓잇(Watteat) 룰렛으로 메뉴 정하고 오늘 저녁 로켓프레시로 받아보세요.",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "왓잇(Watteat) - 오늘 뭐먹지? 3초 메뉴 결정 & 로켓배송",
+        type: "image/png",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "왓잇 (Watteat) - 오늘 뭐먹지? 3초 메뉴 결정 & 로켓배송",
     description: "매일 반복되는 끼니 고민 끝! 룰렛으로 메뉴 정하고 오늘 저녁 도착으로 받아보세요.",
+    images: ["/og-image.png"],
   },
   robots: {
     index: true,

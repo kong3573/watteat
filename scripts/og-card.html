@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <title>Watteat OG</title>
+  <style>
+    @font-face {
+      font-family: "Noto Sans KR";
+      src: url("file:///C:/Windows/Fonts/NotoSansKR-VF.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: block;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      background: #140c0a;
+      font-family: "Noto Sans KR", "Malgun Gothic", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .card {
+      position: relative;
+      width: 1200px;
+      height: 630px;
+      background: #140c0a;
+    }
+
+    .photo {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 740px;
+      height: 630px;
+      object-fit: cover;
+      object-position: 52% 48%;
+    }
+
+    .scrim {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(
+          90deg,
+          #140c0a 0%,
+          #140c0a 34%,
+          rgba(20, 12, 10, 0.88) 46%,
+          rgba(20, 12, 10, 0.42) 62%,
+          rgba(20, 12, 10, 0.08) 78%,
+          transparent 92%
+        ),
+        linear-gradient(
+          180deg,
+          rgba(20, 12, 10, 0.18) 0%,
+          transparent 18%,
+          transparent 82%,
+          rgba(20, 12, 10, 0.28) 100%
+        );
+    }
+
+    .content {
+      position: relative;
+      z-index: 2;
+      width: 620px;
+      height: 630px;
+      padding: 78px 64px 72px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .mark {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: linear-gradient(to top right, #ef4444, #f59e0b);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 24px rgba(239, 68, 68, 0.32);
+      flex-shrink: 0;
+    }
+
+    .names {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .ko {
+      font-size: 34px;
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+
+    .en {
+      font-size: 18px;
+      font-weight: 800;
+      color: #f59e0b;
+      letter-spacing: -0.02em;
+    }
+
+    h1 {
+      font-size: 76px;
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: -0.06em;
+      line-height: 1.05;
+      margin-bottom: 18px;
+    }
+
+    .sub {
+      font-size: 24px;
+      font-weight: 700;
+      color: rgba(255, 244, 232, 0.88);
+      letter-spacing: -0.03em;
+      line-height: 1.45;
+      margin-bottom: 32px;
+    }
+
+    .pills {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      height: 38px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .pill.hot {
+      background: rgba(239, 68, 68, 0.2);
+      border-color: rgba(252, 165, 165, 0.45);
+      color: #fecaca;
+    }
+
+    .domain {
+      font-size: 18px;
+      font-weight: 800;
+      color: rgba(255, 255, 255, 0.55);
+      letter-spacing: 0.01em;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img
+      class="photo"
+      src="../public/images/menus/tv-006-25minbraisedporkri.jpg"
+      alt=""
+    />
+    <div class="scrim"></div>
+    <div class="content">
+      <div class="brand">
+        <div class="mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"/>
+            <path d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"/>
+            <path d="m2.1 21.8 6.4-6.3"/>
+            <path d="m19 5-7 7"/>
+          </svg>
+        </div>
+        <div class="names">
+          <span class="ko">왓잇</span>
+          <span class="en">Watteat</span>
+        </div>
+      </div>
+      <h1>오늘 뭐먹지?</h1>
+      <p class="sub">3초 만에 메뉴 결정,<br />오늘 저녁 로켓배송</p>
+      <div class="pills">
+        <span class="pill hot">메뉴 룰렛</span>
+        <span class="pill">밀키트</span>
+        <span class="pill">당일도착</span>
+      </div>
+      <div class="domain">watteat.shop</div>
+    </div>
+  </div>
+</body>
+</html>
