@@ -41,6 +41,7 @@ import { Footer } from '@/components/Footer';
 import { TimeBanner } from '@/components/TimeBanner';
 import { SettingsModal } from '@/components/SettingsModal';
 import { getAssetPath } from '@/lib/assets';
+import { buildRecipeGuide } from '@/lib/recipeGuide';
 
 interface MenuDetailViewProps {
   menu: MenuItem;
@@ -65,6 +66,11 @@ export const MenuDetailView: React.FC<MenuDetailViewProps> = ({ menu, relatedMen
   }, [menu]);
 
   const isTvFeatured = !!menu.tvFeature;
+  const guide = buildRecipeGuide(menu);
+  const recipeSteps = countryMode === 'KR' ? menu.simpleRecipe : menu.simpleRecipeEn;
+  const recipeTips = countryMode === 'KR' ? guide.tips : guide.tipsEn;
+  const recipeFaqs = countryMode === 'KR' ? guide.faqs : guide.faqsEn;
+  const pairing = countryMode === 'KR' ? guide.pairing : guide.pairingEn;
   const isRocketDelivery = menu.tvFeature ? menu.tvFeature.deliveryType === 'rocket' : true;
   const hasProduct = menu.tvFeature ? menu.tvFeature.hasProductMatch : true;
 
@@ -518,7 +524,11 @@ export const MenuDetailView: React.FC<MenuDetailViewProps> = ({ menu, relatedMen
               )}
             </div>
 
-            {/* 3줄 초간단 레시피 가이드 */}
+            <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
+              {countryMode === 'KR' ? menu.description : menu.descriptionEn}
+            </p>
+
+            {/* 조리 순서 */}
             <div className="bg-gradient-to-br from-emerald-50/60 to-teal-50/60 rounded-3xl p-6 border border-emerald-100">
               <div className="flex items-center gap-2 mb-4">
                 <div className="w-8 h-8 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center">
@@ -526,14 +536,18 @@ export const MenuDetailView: React.FC<MenuDetailViewProps> = ({ menu, relatedMen
                 </div>
                 <div>
                   <h2 className="text-base font-extrabold text-gray-900">
-                    {countryMode === 'KR' ? '초간단 3단계 요리 가이드' : 'Quick 3-Step Recipe Guide'}
+                    {countryMode === 'KR' ? '조리 순서' : 'Method'}
                   </h2>
-                  <p className="text-xs text-gray-500">방송 속 레시피를 집에서 15분 만에 그대로 재현해보세요!</p>
+                  <p className="text-xs text-gray-500">
+                    {countryMode === 'KR'
+                      ? `${menu.cookingTimeMinutes}분, 난이도 ${menu.difficulty} 기준으로 정리한 순서입니다.`
+                      : `About ${menu.cookingTimeMinutes} minutes, difficulty ${menu.difficulty}.`}
+                  </p>
                 </div>
               </div>
 
               <ol className="space-y-3">
-                {(countryMode === 'KR' ? menu.simpleRecipe : menu.simpleRecipeEn).map((step, idx) => (
+                {recipeSteps.map((step, idx) => (
                   <li
                     key={idx}
                     className="flex items-start gap-3 p-3.5 bg-white/80 backdrop-blur-xs rounded-2xl border border-emerald-100 text-xs sm:text-sm text-gray-800 leading-relaxed font-medium shadow-2xs"
@@ -546,6 +560,34 @@ export const MenuDetailView: React.FC<MenuDetailViewProps> = ({ menu, relatedMen
                 ))}
               </ol>
             </div>
+
+            <section className="space-y-3">
+              <h2 className="text-base font-extrabold text-gray-900">
+                {countryMode === 'KR' ? '조리 팁과 곁들임' : 'Tips and serving'}
+              </h2>
+              <ul className="space-y-2">
+                {recipeTips.map((tip) => (
+                  <li key={tip} className="text-sm text-gray-700 leading-relaxed bg-amber-50 border border-amber-100 rounded-2xl px-4 py-3">
+                    {tip}
+                  </li>
+                ))}
+              </ul>
+              <p className="text-sm text-gray-600 leading-relaxed">{pairing}</p>
+            </section>
+
+            <section className="space-y-3">
+              <h2 className="text-base font-extrabold text-gray-900">
+                {countryMode === 'KR' ? '자주 묻는 질문' : 'Questions'}
+              </h2>
+              <div className="space-y-2">
+                {recipeFaqs.map((faq) => (
+                  <details key={faq.q} className="bg-white border border-gray-200 rounded-2xl px-4 py-3">
+                    <summary className="text-sm font-bold text-gray-900 cursor-pointer">{faq.q}</summary>
+                    <p className="text-sm text-gray-600 leading-relaxed mt-2">{faq.a}</p>
+                  </details>
+                ))}
+              </div>
+            </section>
 
             {/* 법적 공정위 문구 고지 */}
             <div className="p-4 bg-gray-50 rounded-2xl border border-gray-200 text-xs text-gray-500 flex items-start gap-2.5">
@@ -577,7 +619,7 @@ export const MenuDetailView: React.FC<MenuDetailViewProps> = ({ menu, relatedMen
                   <div className="relative h-32 w-full overflow-hidden bg-gray-100">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src={rel.imageUrl}
+                      src={getAssetPath(rel.imageUrl)}
                       alt={rel.name}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                     />

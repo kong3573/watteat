@@ -465,7 +465,7 @@ export const MenuDetailModal: React.FC<MenuDetailModalProps> = ({
           <div className="bg-gray-50 rounded-2xl p-4 border border-gray-100">
             <h3 className="text-sm font-extrabold text-gray-900 mb-2.5 flex items-center gap-1.5">
               <ChefHat className="w-4 h-4 text-emerald-600" />
-              <span>{countryMode === 'KR' ? '초간단 3줄 레시피 가이드' : 'Quick 3-Step Recipe'}</span>
+              <span>{countryMode === 'KR' ? '조리 순서' : 'Method'}</span>
             </h3>
             <ol className="space-y-2">
               {(countryMode === 'KR' ? menu.simpleRecipe : menu.simpleRecipeEn).map((step, idx) => (

@@ -7,7 +7,7 @@ import { DIET_MENUS } from './menus/diet';
 import { SNACK_MENUS } from './menus/snack';
 import { EASY_COOK_MENUS } from './menus/easy_cook';
 
-// 전체 메뉴 데이터 결합 (총 2,220종)
+// 서로 다른 집밥과 방송 레시피만 모은 큐레이션
 export const MENUS_DATA: MenuItem[] = [
   ...TV_SHOW_MENUS,
   ...KOREAN_MENUS,
@@ -40,7 +40,7 @@ export const THEME_TAGS: ThemeOption[] = [
   { id: 'party_special', label: '홈파티·주말특식', labelEn: 'Weekend Gourmet', icon: '🥩' },
   { id: 'low_cal', label: '가벼운 저칼로리', labelEn: 'Light & Healthy', icon: '🌿' },
   { id: 'late_night', label: '혼술·불금 안주', labelEn: 'Drinks & Snacks', icon: '🍻' },
-  { id: 'tv_viral', label: '흑백요리사·방송화제', labelEn: 'TV & Chef Hits', icon: '📺' },
+  { id: 'tv_viral', label: '최신 방송 화제', labelEn: 'Latest TV Recipes', icon: '📺' },
 ];
 
 // 하위 호환성을 위한 alias
@@ -125,6 +125,7 @@ export function matchMenuItemTheme(item: MenuItem, themeId: string): boolean {
             '#성시경먹을텐데',
             '#MBC전참시',
             '#나혼자산다',
+            '#2026년11월',
           ].includes(t)
         )
       );
