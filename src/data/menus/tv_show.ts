@@ -2,6 +2,729 @@ import { MenuItem } from '@/types/menu';
 
 export const TV_SHOW_MENUS: MenuItem[] = [
   {
+    "id": "tv-101-sichuanjjajangramen",
+    "name": "[KBS2 신상출시 편스토랑] 이연복 사천 짜장라면",
+    "nameEn": "[KBS2 Pyeonstorang] Lee Yeon-bok Sichuan Jjajang Ramen",
+    "category": "tv_show",
+    "mealTime": [
+      "lunch",
+      "dinner",
+      "late_night"
+    ],
+    "tags": [
+      "#방송화제",
+      "#최신레시피",
+      "#2026년11월",
+      "#KBS2편스토랑",
+      "#이연복"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#ViralRecipe",
+      "#November2026",
+      "#ChefSpecial"
+    ],
+    "cookingTimeMinutes": 25,
+    "difficulty": "보통",
+    "description": "2026년 11월 12일 KBS2 신상출시 편스토랑 345회에서 이연복 셰프가 만든 사천 짜장라면입니다. 짜장라면 면 2개에 분말스프 3개를 풀고, 돼지고기 200g과 양파 400g을 볶은 뒤 고춧가루와 식용유를 1:2로 섞어 다진 대파와 함께 전자레인지에 3분 돌린 고추기름 2큰술을 넣습니다. 오이채를 고명으로 올립니다.",
+    "descriptionEn": "Lee Yeon-bok’s Sichuan black-bean ramen from KBS2 Pyeonstorang episode 345 on November 12, 2026, finished with microwave chili oil and cucumber.",
+    "imageUrl": "/images/menus/tv-101-sichuanjjajangramen.jpg",
+    "caloriesApprox": 780,
+    "tvFeature": {
+      "showName": "KBS2 신상출시 편스토랑",
+      "broadcastDate": "2026.11.12",
+      "episodeTitle": "345회 이연복 사천 짜장라면",
+      "mediaReviewSummary": "스프를 3개 써 진하게 만들고, 전자레인지 고추기름과 오이채로 사천 풍미를 낸 라면",
+      "deliveryType": "rocket",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "짜장라면 사천 라면 재료",
+    "ingredients": [
+      {
+        "name": "짜장라면 면",
+        "nameEn": "Jjajang ramen noodles",
+        "amount": "2개",
+        "coupangKeyword": "짜장라면",
+        "amazonKeyword": "black bean ramen",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "짜장라면 분말스프",
+        "nameEn": "Jjajang ramen powder",
+        "amount": "3개",
+        "coupangKeyword": "짜장라면",
+        "amazonKeyword": "ramen seasoning",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "돼지고기",
+        "nameEn": "Pork",
+        "amount": "200g",
+        "coupangKeyword": "돼지고기 불고기용",
+        "amazonKeyword": "sliced pork",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "양파",
+        "nameEn": "Onion",
+        "amount": "400g",
+        "coupangKeyword": "양파",
+        "amazonKeyword": "onion",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "고춧가루",
+        "nameEn": "Gochugaru",
+        "amount": "1큰술",
+        "coupangKeyword": "고춧가루",
+        "amazonKeyword": "Korean chili powder",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "식용유",
+        "nameEn": "Cooking oil",
+        "amount": "2큰술",
+        "coupangKeyword": "식용유",
+        "amazonKeyword": "cooking oil",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "다진 대파",
+        "nameEn": "Minced scallion",
+        "amount": "2큰술",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "scallion",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "오이",
+        "nameEn": "Cucumber",
+        "amount": "1/2개",
+        "coupangKeyword": "오이",
+        "amazonKeyword": "cucumber",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "양파 400g은 채 썰고 돼지고기 200g은 한입 크기로 썹니다. 오이는 채 썰어 소금 한 꼬집에 5분 두었다가 물기를 짭니다.",
+      "고춧가루와 식용유를 1:2로 섞고 다진 대파를 넣은 뒤 전자레인지에 3분 돌려 고추기름을 만듭니다. 이 중 2큰술만 사용합니다.",
+      "달군 팬에 돼지고기와 양파를 함께 볶아 양파가 투명해지면 짜장라면 분말스프 3개를 넣고 30초만 더 볶아 양념 베이스를 만듭니다.",
+      "조리수에 면 2개를 넣고 스프 베이스와 고추기름 2큰술을 넣어 면이 숨이 죽지 않을 때까지만 끓입니다.",
+      "그릇에 담고 물기 뺀 오이채를 올립니다. 2026년 11월 12일 편스토랑 345회 이연복 셰프의 사천 짜장라면은 오이채의 아삭함이 매운 기름을 잡아 줍니다."
+    ],
+    "simpleRecipeEn": [
+      "Slice 400g onion and 200g pork. Salt julienned cucumber for 5 minutes and squeeze it dry.",
+      "Mix gochugaru and oil 1:2 with minced scallion, microwave 3 minutes, and use 2 tbsp of that chili oil.",
+      "Fry the pork and onion, then stir in 3 ramen powder packets for 30 seconds.",
+      "Boil 2 noodle cakes with the base and the chili oil until just tender.",
+      "Top with the cucumber. This is the November 12, 2026 Pyeonstorang version."
+    ],
+    "usOptionName": "Sichuan Jjajang Ramen Kit",
+    "amazonMealkitKeyword": "black bean ramen kit",
+    "instacartKeyword": "ramen pork onion cucumber"
+  },
+  {
+    "id": "tv-102-tigerchicken",
+    "name": "[KBS2 신상출시 편스토랑] 지승현 호랑이치킨",
+    "nameEn": "[KBS2 Pyeonstorang] Ji Seung-hyun Tiger Chicken",
+    "category": "tv_show",
+    "mealTime": [
+      "dinner",
+      "late_night",
+      "snack"
+    ],
+    "tags": [
+      "#방송화제",
+      "#최신레시피",
+      "#2026년11월",
+      "#KBS2편스토랑",
+      "#지승현"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#ViralRecipe",
+      "#November2026"
+    ],
+    "cookingTimeMinutes": 45,
+    "difficulty": "도전",
+    "description": "2026년 11월 19일 KBS2 신상출시 편스토랑 346회에서 지승현이 선보인 호랑이치킨입니다. 닭을 170도에서 8분 튀긴 뒤 10분 쉬었다가 180도에서 5분 더 튀기고, 간장·물엿 소스를 바른 다음 콘푸레이크에 갈릭버터와 황치즈 시즈닝을 섞은 후레이크로 코팅합니다.",
+    "descriptionEn": "Ji Seung-hyun’s twice-fried tiger chicken from KBS2 Pyeonstorang episode 346 on November 19, 2026, coated in seasoned cornflakes.",
+    "imageUrl": "/images/menus/tv-102-tigerchicken.jpg",
+    "caloriesApprox": 890,
+    "tvFeature": {
+      "showName": "KBS2 신상출시 편스토랑",
+      "broadcastDate": "2026.11.19",
+      "episodeTitle": "346회 지승현 호랑이치킨",
+      "mediaReviewSummary": "두 번 튀긴 닭에 간장·물엿을 바르고 갈릭버터·황치즈 콘푸레이크로 입힌 치킨",
+      "deliveryType": "rocket",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "순살치킨 콘푸레이크 황치즈",
+    "ingredients": [
+      {
+        "name": "닭고기",
+        "nameEn": "Chicken",
+        "amount": "1kg",
+        "coupangKeyword": "닭다리 튀김용",
+        "amazonKeyword": "chicken wings",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "튀김가루",
+        "nameEn": "Frying mix",
+        "amount": "1컵",
+        "coupangKeyword": "바삭 튀김가루",
+        "amazonKeyword": "tempura flour",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "간장",
+        "nameEn": "Soy sauce",
+        "amount": "2큰술",
+        "coupangKeyword": "진간장",
+        "amazonKeyword": "soy sauce",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "물엿",
+        "nameEn": "Corn syrup",
+        "amount": "2큰술",
+        "coupangKeyword": "물엿",
+        "amazonKeyword": "corn syrup",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "콘푸레이크",
+        "nameEn": "Cornflakes",
+        "amount": "2컵",
+        "coupangKeyword": "콘푸레이크",
+        "amazonKeyword": "corn flakes",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "갈릭버터 시즈닝",
+        "nameEn": "Garlic butter seasoning",
+        "amount": "1큰술",
+        "coupangKeyword": "갈릭버터 시즈닝",
+        "amazonKeyword": "garlic butter seasoning",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "황치즈 시즈닝",
+        "nameEn": "Cheese seasoning",
+        "amount": "1큰술",
+        "coupangKeyword": "황치즈 시즈닝",
+        "amazonKeyword": "cheese powder",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "닭 1kg은 물기를 완전히 빼고 소금, 후추를 한 뒤 튀김가루 옷을 입혀 10분간 두어 옷이 마르지 않게 합니다.",
+      "기름을 170도로 맞추고 닭을 8분간 튀깁니다. 건져 채반에서 10분간 쉬게 해 속열이 고르게 퍼지게 합니다.",
+      "기름을 180도로 올려 5분간 한 번 더 튀겨 껍질을 바삭하게 만듭니다.",
+      "간장 2큰술과 물엿 2큰술을 약불에서 30초 녹여 튀긴 닭에 바릅니다. 소스가 흥건하면 후레이크가 축축해지니 겉면만 적십니다.",
+      "콘푸레이크 2컵을 부숴 갈릭버터 시즈닝, 황치즈 시즈닝과 섞고 닭을 바로 굴립니다. 2026년 11월 19일 편스토랑 346회 지승현의 호랑이치킨은 두 번째 튀김 직후 코팅해야 붙습니다."
+    ],
+    "simpleRecipeEn": [
+      "Dry 1kg chicken, season it, and coat it in frying mix.",
+      "Fry at 170°C for 8 minutes, then rest 10 minutes.",
+      "Fry again at 180°C for 5 minutes.",
+      "Brush with a quick soy-and-syrup glaze. Do not drench it.",
+      "Crush cornflakes with garlic-butter and cheese seasoning and coat the chicken immediately."
+    ],
+    "usOptionName": "Tiger Chicken Kit",
+    "amazonMealkitKeyword": "cornflake fried chicken kit",
+    "instacartKeyword": "chicken corn flakes soy sauce"
+  },
+  {
+    "id": "tv-103-cuttlefishgrill",
+    "name": "[KBS2 신상출시 편스토랑] 지승현 갑오징어숯불구이",
+    "nameEn": "[KBS2 Pyeonstorang] Ji Seung-hyun Grilled Cuttlefish",
+    "category": "tv_show",
+    "mealTime": [
+      "dinner",
+      "late_night"
+    ],
+    "tags": [
+      "#방송화제",
+      "#최신레시피",
+      "#2026년11월",
+      "#KBS2편스토랑",
+      "#지승현"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#ViralRecipe",
+      "#November2026"
+    ],
+    "cookingTimeMinutes": 20,
+    "difficulty": "보통",
+    "description": "2026년 11월 19일 KBS2 신상출시 편스토랑 346회 지승현의 갑오징어숯불구이입니다. 갑오징어를 15초만 데친 뒤 땅콩버터 4큰술과 오징어짬뽕 라면수프 2봉으로 버무려 숯불이나 팬에 굽습니다.",
+    "descriptionEn": "Ji Seung-hyun’s cuttlefish from Pyeonstorang episode 346 on November 19, 2026, blanched 15 seconds and grilled with peanut butter and jjamppong soup powder.",
+    "imageUrl": "/images/menus/tv-103-cuttlefishgrill.jpg",
+    "caloriesApprox": 420,
+    "tvFeature": {
+      "showName": "KBS2 신상출시 편스토랑",
+      "broadcastDate": "2026.11.19",
+      "episodeTitle": "346회 지승현 갑오징어숯불구이",
+      "mediaReviewSummary": "15초 데친 갑오징어에 땅콩버터와 짬뽕 스프를 발라 구운 안주",
+      "deliveryType": "standard",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "갑오징어 땅콩버터 오징어짬뽕",
+    "ingredients": [
+      {
+        "name": "갑오징어",
+        "nameEn": "Cuttlefish",
+        "amount": "1마리",
+        "coupangKeyword": "갑오징어",
+        "amazonKeyword": "cuttlefish",
+        "deliveryType": "standard"
+      },
+      {
+        "name": "땅콩버터",
+        "nameEn": "Peanut butter",
+        "amount": "4큰술",
+        "coupangKeyword": "땅콩버터",
+        "amazonKeyword": "peanut butter",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "오징어짬뽕 라면수프",
+        "nameEn": "Spicy squid ramen soup powder",
+        "amount": "2봉",
+        "coupangKeyword": "오징어짬뽕 라면",
+        "amazonKeyword": "spicy seafood ramen",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "갑오징어는 내장과 뼈를 제거하고 몸통에 격자 칼집을 넣습니다. 칼집이 깊으면 구울 때 부서지니 살 두께의 절반만 냅니다.",
+      "끓는 물에 15초만 데친 뒤 바로 건져 물기를 닦습니다. 1분을 넘기면 고무처럼 질겨집니다.",
+      "땅콩버터 4큰술과 오징어짬뽕 라면수프 2봉을 섞어 오징어 안쪽에 고루 바릅니다.",
+      "숯불이 있으면 석쇠에, 없으면 달군 팬에 중강불로 앞뒤로 1분씩 굽습니다. 타르처럼 눌기 전에 뒤집습니다.",
+      "한입 크기로 잘라 그대로 냅니다. 2026년 11월 19일 편스토랑 346회 지승현 레시피는 데침 15초와 스프 2봉이 기준입니다."
+    ],
+    "simpleRecipeEn": [
+      "Clean the cuttlefish and score the body lightly.",
+      "Blanch it for only 15 seconds and pat it dry.",
+      "Mix 4 tbsp peanut butter with 2 packets of spicy squid ramen powder and spread it inside.",
+      "Grill or pan-sear about 1 minute per side.",
+      "Slice and serve. The November 19, 2026 broadcast uses a 15-second blanch and two soup packets."
+    ],
+    "usOptionName": "Grilled Cuttlefish Kit",
+    "amazonMealkitKeyword": "cuttlefish peanut butter",
+    "instacartKeyword": "cuttlefish peanut butter ramen"
+  },
+  {
+    "id": "tv-104-northjjimdak",
+    "name": "[KBS2 신상출시 편스토랑] 도경완 이북식 찜닭",
+    "nameEn": "[KBS2 Pyeonstorang] Do Kyung-wan Northern Braised Chicken",
+    "category": "tv_show",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#방송화제",
+      "#최신레시피",
+      "#2026년11월",
+      "#KBS2편스토랑",
+      "#도경완"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#ViralRecipe",
+      "#November2026"
+    ],
+    "cookingTimeMinutes": 70,
+    "difficulty": "보통",
+    "description": "2026년 11월 19일 KBS2 신상출시 편스토랑 346회에서 도경완이 만든 이북식 찜닭입니다. 통닭다리에 참기름, 진간장, 올리고당을 섞은 유장을 발라 약 50분 찌고, 연겨자 양념장을 곁들인 뒤 남은 육수에 칼국수를 말아 냅니다.",
+    "descriptionEn": "Do Kyung-wan’s northern-style chicken from Pyeonstorang episode 346 on November 19, 2026, steamed about 50 minutes and served with mustard sauce and kalguksu.",
+    "imageUrl": "/images/menus/tv-104-northjjimdak.jpg",
+    "caloriesApprox": 640,
+    "tvFeature": {
+      "showName": "KBS2 신상출시 편스토랑",
+      "broadcastDate": "2026.11.19",
+      "episodeTitle": "346회 도경완 이북식 찜닭",
+      "mediaReviewSummary": "유장을 바른 통닭다리를 50분 찌고 연겨자장과 칼국수 육수로 마무리한 찜닭",
+      "deliveryType": "rocket",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "통닭다리 칼국수 연겨자",
+    "ingredients": [
+      {
+        "name": "통닭다리",
+        "nameEn": "Whole chicken leg quarter",
+        "amount": "2개",
+        "coupangKeyword": "통닭다리",
+        "amazonKeyword": "chicken leg quarter",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "참기름",
+        "nameEn": "Sesame oil",
+        "amount": "1큰술",
+        "coupangKeyword": "참기름",
+        "amazonKeyword": "sesame oil",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "진간장",
+        "nameEn": "Soy sauce",
+        "amount": "2큰술",
+        "coupangKeyword": "진간장",
+        "amazonKeyword": "soy sauce",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "올리고당",
+        "nameEn": "Oligosaccharide syrup",
+        "amount": "1큰술",
+        "coupangKeyword": "올리고당",
+        "amazonKeyword": "rice syrup",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "연겨자",
+        "nameEn": "Mild mustard",
+        "amount": "1작은술",
+        "coupangKeyword": "연겨자",
+        "amazonKeyword": "mustard",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "칼국수 면",
+        "nameEn": "Knife-cut noodles",
+        "amount": "1인분",
+        "coupangKeyword": "생칼국수",
+        "amazonKeyword": "kalguksu noodles",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "통닭다리 2개는 여분의 기름을 다듬고 물기를 닦습니다. 참기름 1큰술, 진간장 2큰술, 올리고당 1큰술을 섞어 유장을 만듭니다.",
+      "닭 껍질과 살 사이에 유장을 바르고 겉면에도 한 번 더 발라 10분간 둡니다.",
+      "찜기나 깊은 냄비에 물 400ml를 붓고 닭이 물에 잠기지 않게 올려 뚜껑을 덮습니다. 중약불에서 약 50분간 찌고, 중간에 한 번 유장을 덧바릅니다.",
+      "연겨자 1작은술은 식초 1작은술, 설탕 약간과 개어 곁들임 양념장을 만듭니다.",
+      "찜기에 남은 육수의 기름을 걷고 칼국수 면을 넣어 4분간 끓입니다. 2026년 11월 19일 편스토랑 346회 도경완의 이북식 찜닭은 닭과 국수 면을 한상에 내는 구성입니다."
+    ],
+    "simpleRecipeEn": [
+      "Trim two chicken leg quarters. Mix 1 tbsp sesame oil, 2 tbsp soy sauce, and 1 tbsp syrup.",
+      "Rub the glaze under and over the skin and rest 10 minutes.",
+      "Steam above 400ml water for about 50 minutes, basting once.",
+      "Stir 1 tsp mustard with vinegar and a pinch of sugar.",
+      "Skim the steaming liquid and boil the noodles in it for 4 minutes."
+    ],
+    "usOptionName": "Northern Braised Chicken Kit",
+    "amazonMealkitKeyword": "steamed chicken leg kit",
+    "instacartKeyword": "chicken soy sauce noodles mustard"
+  },
+  {
+    "id": "tv-105-kojichickencurry",
+    "name": "[KBS2 신상출시 편스토랑] 야노시호 쌀누룩치킨카레",
+    "nameEn": "[KBS2 Pyeonstorang] Yano Shiho Rice-Koji Chicken Curry",
+    "category": "tv_show",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#방송화제",
+      "#최신레시피",
+      "#2026년11월",
+      "#KBS2편스토랑",
+      "#야노시호"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#ViralRecipe",
+      "#November2026"
+    ],
+    "cookingTimeMinutes": 40,
+    "difficulty": "보통",
+    "description": "2026년 11월 26일 KBS2 신상출시 편스토랑 347회에서 야노시호가 만든 쌀누룩치킨카레입니다. 일주일 발효한 쌀누룩소금과 쌀누룩간장으로 닭을 밑간하고, 그 감칠맛 위에 카레를 올려 깊은 치킨카레를 만듭니다.",
+    "descriptionEn": "Yano Shiho’s chicken curry from Pyeonstorang episode 347 on November 26, 2026, seasoned with week-fermented rice-koji salt and soy sauce.",
+    "imageUrl": "/images/menus/tv-105-kojichickencurry.jpg",
+    "caloriesApprox": 720,
+    "tvFeature": {
+      "showName": "KBS2 신상출시 편스토랑",
+      "broadcastDate": "2026.11.26",
+      "episodeTitle": "347회 야노시호 쌀누룩치킨카레",
+      "mediaReviewSummary": "일주일 발효한 쌀누룩소금·간장으로 감칠맛을 낸 치킨카레",
+      "deliveryType": "standard",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "쌀누룩 카레 닭다리살",
+    "ingredients": [
+      {
+        "name": "닭다리살",
+        "nameEn": "Chicken thigh",
+        "amount": "400g",
+        "coupangKeyword": "닭다리살",
+        "amazonKeyword": "chicken thigh",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "쌀누룩소금",
+        "nameEn": "Rice-koji salt",
+        "amount": "1작은술",
+        "coupangKeyword": "쌀누룩 소금",
+        "amazonKeyword": "koji salt",
+        "deliveryType": "standard"
+      },
+      {
+        "name": "쌀누룩간장",
+        "nameEn": "Rice-koji soy sauce",
+        "amount": "1큰술",
+        "coupangKeyword": "쌀누룩 간장",
+        "amazonKeyword": "koji soy sauce",
+        "deliveryType": "standard"
+      },
+      {
+        "name": "카레가루",
+        "nameEn": "Curry powder",
+        "amount": "2큰술",
+        "coupangKeyword": "카레가루",
+        "amazonKeyword": "curry powder",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "양파",
+        "nameEn": "Onion",
+        "amount": "1개",
+        "coupangKeyword": "양파",
+        "amazonKeyword": "onion",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "감자",
+        "nameEn": "Potato",
+        "amount": "1개",
+        "coupangKeyword": "감자",
+        "amazonKeyword": "potato",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "닭다리살 400g은 한입 크기로 썰어 일주일 발효한 쌀누룩소금 1작은술과 쌀누룩간장 1큰술에 15분간 재웁니다. 발효가 덜 된 제품이면 짠맛이 약하니 간을 나중에 다시 봅니다.",
+      "양파 1개와 감자 1개는 큼직하게 썹니다. 냄비에 식용유를 두르고 양파를 중불에서 8분간 볶아 가장자리가 갈색이 되게 합니다.",
+      "닭을 넣어 겉면을 익힌 뒤 카레가루 2큰술을 뿌려 1분간 볶아 향을 입힙니다.",
+      "물 500ml와 감자를 넣고 약불에서 15분간 끓여 감자가 포슬해지고 소스가 걸쭉해지면 완성입니다.",
+      "밥과 함께 냅니다. 2026년 11월 26일 편스토랑 347회 야노시호의 쌀누룩치킨카레는 카레 가루보다 발효 소금과 간장의 감칠맛이 먼저입니다."
+    ],
+    "simpleRecipeEn": [
+      "Cut 400g chicken thigh and marinate it 15 minutes in week-fermented rice-koji salt and soy sauce.",
+      "Brown one sliced onion for 8 minutes.",
+      "Add the chicken, then 2 tbsp curry powder, and fry 1 minute.",
+      "Add 500ml water and one potato. Simmer 15 minutes until thick.",
+      "Serve with rice. The November 26, 2026 broadcast leans on the fermented seasoning."
+    ],
+    "usOptionName": "Rice Koji Chicken Curry Kit",
+    "amazonMealkitKeyword": "chicken curry koji",
+    "instacartKeyword": "chicken curry onion potato"
+  },
+  {
+    "id": "tv-106-soybellygrill",
+    "name": "[KBS2 신상출시 편스토랑] 황윤성 청주식 간장삼겹살",
+    "nameEn": "[KBS2 Pyeonstorang] Hwang Yun-seong Cheongju Soy Pork Belly",
+    "category": "tv_show",
+    "mealTime": [
+      "dinner",
+      "late_night"
+    ],
+    "tags": [
+      "#방송화제",
+      "#최신레시피",
+      "#2026년11월",
+      "#KBS2편스토랑",
+      "#황윤성"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#ViralRecipe",
+      "#November2026"
+    ],
+    "cookingTimeMinutes": 15,
+    "difficulty": "쉬움",
+    "description": "2026년 11월 26일 KBS2 신상출시 편스토랑 347회에서 황윤성이 보여 준 청주식 간장삼겹살입니다. 굴간장과 물을 2:8로 섞고 올리고당을 넣은 양념에 생삼겹살을 잠깐 담갔다가 중불에서 굽는 짧은 레시피입니다.",
+    "descriptionEn": "Hwang Yun-seong’s Cheongju soy pork belly from Pyeonstorang episode 347 on November 26, 2026: a quick dip in oyster soy sauce, water, and syrup before a medium-heat sear.",
+    "imageUrl": "/images/menus/tv-106-soybellygrill.jpg",
+    "caloriesApprox": 680,
+    "tvFeature": {
+      "showName": "KBS2 신상출시 편스토랑",
+      "broadcastDate": "2026.11.26",
+      "episodeTitle": "347회 황윤성 청주식 간장삼겹살",
+      "mediaReviewSummary": "굴간장과 물을 2:8로 섞고 올리고당을 더해 생삼겹살을 짧게 담가 구운 레시피",
+      "deliveryType": "rocket",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "생삼겹살 굴간장 올리고당",
+    "ingredients": [
+      {
+        "name": "생삼겹살",
+        "nameEn": "Raw pork belly",
+        "amount": "400g",
+        "coupangKeyword": "생삼겹살",
+        "amazonKeyword": "pork belly slices",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "굴간장",
+        "nameEn": "Oyster soy sauce",
+        "amount": "2큰술",
+        "coupangKeyword": "굴간장",
+        "amazonKeyword": "oyster sauce",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "물",
+        "nameEn": "Water",
+        "amount": "8큰술",
+        "coupangKeyword": "생수",
+        "amazonKeyword": "water",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "올리고당",
+        "nameEn": "Oligosaccharide syrup",
+        "amount": "1큰술",
+        "coupangKeyword": "올리고당",
+        "amazonKeyword": "rice syrup",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "굴간장 2큰술과 물 8큰술을 섞어 2:8 비율을 맞추고, 올리고당 1큰술을 넣어 양념장을 만듭니다.",
+      "생삼겹살 400g은 키친타월로 물기만 닦아 양념장에 앞뒤로 1분씩만 담급니다. 10분 이상 재우면 소금기가 고기 안까지 들어가 굽기 전에 간이 셉니다.",
+      "팬을 중간 불로 달궈 고기를 겹치지 않게 올립니다. 강불은 올리고당이 바로 타니 중불을 유지합니다.",
+      "앞면이 노릇해지면 뒤집고, 젓가락으로 누르지 않은 채 속까지 익힙니다. 두께가 두꺼우면 뚜껑을 30초만 덮습니다.",
+      "겉면의 양념이 번들거리면 바로 건져 썰어 냅니다. 2026년 11월 26일 편스토랑 347회 황윤성의 청주식 간장삼겹살은 재우는 시간보다 중불 굽기가 중요합니다."
+    ],
+    "simpleRecipeEn": [
+      "Mix oyster soy sauce and water 2:8 and stir in 1 tbsp syrup.",
+      "Dip 400g pork belly for about 1 minute per side. Do not marinate it for 10 minutes.",
+      "Sear over medium heat. High heat burns the syrup.",
+      "Flip when browned and do not press the meat. Cover thick pieces for 30 seconds.",
+      "Rest and slice. The November 26, 2026 method is a short dip and a medium-heat sear."
+    ],
+    "usOptionName": "Cheongju Soy Pork Belly Kit",
+    "amazonMealkitKeyword": "soy pork belly",
+    "instacartKeyword": "pork belly oyster sauce"
+  },
+  {
+    "id": "tv-107-wasabileafkimchi",
+    "name": "[MBC 전지적 참견 시점] 이영자 고추냉이 잎 김치",
+    "nameEn": "[MBC Omniscient Interfering View] Lee Young-ja Wasabi-Leaf Kimchi",
+    "category": "tv_show",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#방송화제",
+      "#최신레시피",
+      "#2026년11월",
+      "#MBC전참시",
+      "#이영자"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#ViralRecipe",
+      "#November2026"
+    ],
+    "cookingTimeMinutes": 30,
+    "difficulty": "쉬움",
+    "description": "2026년 11월 14일 MBC 전지적 참견 시점 424회에서 이영자가 담근 고추냉이 잎 김치입니다. 찹쌀풀 대신 쌀누룩 요구르트를 쓰고, 꽃게액젓은 1:1로 맞추며, 고춧가루·생강청·매실청을 1:1:1로 섞습니다. 생밤 채를 넣고 소금에 오래 절이지 않은 생잎에 바로 버무립니다.",
+    "descriptionEn": "Lee Young-ja’s wasabi-leaf kimchi from MBC Omniscient Interfering View episode 424 on November 14, 2026, dressed with rice-koji yogurt and tossed without a long salt brine.",
+    "imageUrl": "/images/menus/tv-107-wasabileafkimchi.jpg",
+    "caloriesApprox": 90,
+    "tvFeature": {
+      "showName": "MBC 전지적 참견 시점",
+      "broadcastDate": "2026.11.14",
+      "episodeTitle": "424회 이영자 고추냉이 잎 김치",
+      "mediaReviewSummary": "쌀누룩 요구르트와 꽃게액젓, 고춧가루·생강청·매실청을 생잎에 바로 버무린 김치",
+      "deliveryType": "standard",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "고추냉이 잎 꽃게액젓 쌀누룩",
+    "ingredients": [
+      {
+        "name": "고추냉이 잎",
+        "nameEn": "Wasabi leaves",
+        "amount": "200g",
+        "coupangKeyword": "고추냉이 잎",
+        "amazonKeyword": "wasabi leaves",
+        "deliveryType": "standard"
+      },
+      {
+        "name": "쌀누룩 요구르트",
+        "nameEn": "Rice-koji yogurt",
+        "amount": "3큰술",
+        "coupangKeyword": "쌀누룩 요구르트",
+        "amazonKeyword": "koji yogurt",
+        "deliveryType": "standard"
+      },
+      {
+        "name": "꽃게액젓",
+        "nameEn": "Blue crab fish sauce",
+        "amount": "2큰술",
+        "coupangKeyword": "꽃게액젓",
+        "amazonKeyword": "fish sauce",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "고춧가루",
+        "nameEn": "Gochugaru",
+        "amount": "1큰술",
+        "coupangKeyword": "고춧가루",
+        "amazonKeyword": "gochugaru",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "생강청",
+        "nameEn": "Ginger syrup",
+        "amount": "1큰술",
+        "coupangKeyword": "생강청",
+        "amazonKeyword": "ginger syrup",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "매실청",
+        "nameEn": "Plum syrup",
+        "amount": "1큰술",
+        "coupangKeyword": "매실청",
+        "amazonKeyword": "plum syrup",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "생밤",
+        "nameEn": "Fresh chestnut",
+        "amount": "4알",
+        "coupangKeyword": "생밤",
+        "amazonKeyword": "chestnuts",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "고추냉이 잎 200g은 시든 잎만 떼고 찬물에 흔들어 씻은 뒤 채반에서 물기를 뺍니다. 소금물에 오래 절이지 않습니다.",
+      "꽃게액젓은 잎 무게나 양념 기준으로 1:1이 되도록 2큰술을 계량합니다. 액젓을 미리 끓이지 않고 생것으로 씁니다.",
+      "고춧가루, 생강청, 매실청을 1:1:1로 각각 1큰술씩 섞고 쌀누룩 요구르트 3큰술을 넣어 찹쌀풀 대신 걸쭉한 양념을 만듭니다.",
+      "생밤 4알은 껍질을 벗겨 채 썰어 양념에 넣습니다. 밤을 다지면 아삭함이 사라지니 채 모양을 유지합니다.",
+      "물기 뺀 생잎에 양념을 켜켜이 바르듯 버무려 실온에 2시간만 두었다가 냉장합니다. 2026년 11월 14일 전지적 참견 시점 424회 이영자 김치는 오래 절이지 않은 잎의 매운 향을 남기는 담금입니다."
+    ],
+    "simpleRecipeEn": [
+      "Rinse 200g wasabi leaves and drain them. Do not salt them for a long brine.",
+      "Measure 2 tbsp crab fish sauce so the seasoning stays in balance.",
+      "Mix equal spoons of gochugaru, ginger syrup, and plum syrup, then stir in 3 tbsp rice-koji yogurt instead of rice paste.",
+      "Julienne 4 fresh chestnuts and fold them into the paste.",
+      "Coat the raw leaves, leave them at room temperature for 2 hours, then refrigerate. This is the November 14, 2026 broadcast method."
+    ],
+    "usOptionName": "Wasabi Leaf Kimchi Kit",
+    "amazonMealkitKeyword": "wasabi leaf kimchi",
+    "instacartKeyword": "wasabi leaves fish sauce chestnut"
+  },
+  {
     "id": "tv-001-chestnuttiramisu",
     "name": "[넷플릭스 흑백요리사] 나폴리 맛피아 밤 티라미수",
     "nameEn": "[넷플릭스 흑백요리사] 나폴리 맛피아 Chestnut Tiramisu",
@@ -1701,7 +2424,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     "difficulty": "쉬움",
     "description": "SNS를 뒤흔든 해장의 끝판왕! 칼칼하고 매콤한 열라면 국물에 몽글몽글 부드러운 순두부와 계란 노른자, 통후추를 듬뿍 뿌린 기적의 1인분 라면.",
     "descriptionEn": "SHINee Key's viral ultra-spicy Korean ramen infused with a whole block of silky soft tofu, egg yolk, and freshly cracked black pepper.",
-    "imageUrl": "/images/menus/tv-021-silkentofuspicyyeo.jpg",
+    "imageUrl": "/images/menus/asian-0001-richtonkotsuchas.jpg",
     "caloriesApprox": 460,
     "tvFeature": {
       "showName": "MBC 나 혼자 산다",
@@ -1936,8 +2659,8 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 13,
     "difficulty": "보통",
-    "description": "유튜브 성시경 먹을텐데 (2023.03.07) 화제의 메뉴! 성시경 추천 노포의 대부도 해물 손칼국수을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 유튜브 성시경 먹을텐데 (2023.03.07), authentic recreation of Daebudo Seafood Kalguksu with high quality ingredients.",
+    "description": "2023년 3월 7일 유튜브 성시경 먹을텐데에서 소개된 메뉴입니다. 생칼국수를 가리비, 바지락, 새우로 우려낸 국물에 넣습니다.",
+    "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2023.03.07. Simmer fresh knife-cut noodles in a broth built from scallops, clams, and shrimp.",
     "imageUrl": "/images/menus/tv-024-daebudoseafoodkalg.jpg",
     "caloriesApprox": 520,
     "tvFeature": {
@@ -1984,14 +2707,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(생칼국수)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 가리비 1팩, 바지락 1팩, 새우가 있으면 해감한 뒤 물기를 뺍니다. 생칼국수 1팩은 채반에 펼칩니다.",
+      "냄비에 물 900ml와 해물을 넣고 중불에서 5분간 끓여 국물을 만든 뒤 해물은 건집니다.",
+      "국물에 국간장 1큰술과 다진 마늘을 넣고 칼국수를 넣어 4분간 끓입니다.",
+      "건져 둔 해물과 대파를 다시 올립니다. 2023년 3월 7일 유튜브 성시경 먹을텐데처럼 면이 퍼지기 전에 불을 끄세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (생칼국수) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Clean the shellfish and separate 생칼국수.",
+      "Simmer the seafood in 900ml water for 5 minutes, then remove it.",
+      "Season the broth and boil the noodles for 4 minutes.",
+      "Return the seafood and add scallions. Stop before the noodles turn soft, as on 유튜브 성시경 먹을텐데 (2023년 3월 7일)."
     ],
     "usOptionName": "Daebudo Seafood Kalguksu Chef Meal Kit",
     "amazonMealkitKeyword": "Daebudo Seafood Kalguksu Kit",
@@ -2019,8 +2744,8 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 14,
     "difficulty": "쉬움",
-    "description": "유튜브 성시경 먹을텐데 (2024.01.10) 화제의 메뉴! 성시경 추천 노포의 백종원 숯불 제육덮밥을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 유튜브 성시경 먹을텐데 (2024.01.10), authentic recreation of Smoky Fire Jeyuk Rice Bowl with high quality ingredients.",
+    "description": "2024년 1월 10일 유튜브 성시경 먹을텐데에서 소개된 메뉴입니다. 돼지앞다리살과 제육양념, 대파를 센 불에 볶아 덮밥을 만듭니다.",
+    "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2024.01.10. Stir-fry pork shoulder with spicy sauce and scallions for a rice bowl.",
     "imageUrl": "/images/menus/tv-025-smokyfirejeyukrice.jpg",
     "caloriesApprox": 620,
     "tvFeature": {
@@ -2059,14 +2784,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(돼지앞다리살)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "돼지앞다리살 1팩은 키친타월로 닦아 얇게 썰고, 제육양념 1팩과 대파 1팩를 준비합니다. 대파는 어슷하게 썹니다.",
+      "팬이 충분히 달궈지면 고기를 올려 중강불에서 3분간 볶아 겉면을 먼저 익힙니다.",
+      "제육양념을 넣고 3분간 졸인 뒤 대파를 마지막 1분에 넣습니다.",
+      "밥 위에 올립니다. 2024년 1월 10일 유튜브 성시경 먹을텐데 버전은 양념을 타기 직전에 불을 끄는 것이 포인트입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (돼지앞다리살) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Dry and slice 돼지앞다리살. Slice the scallions.",
+      "Sear the pork over medium-high heat for 3 minutes.",
+      "Add the sauce, reduce 3 minutes, and add scallions in the last minute.",
+      "Serve over rice. Turn off the heat before the sauce scorches, as on 유튜브 성시경 먹을텐데 (2024년 1월 10일)."
     ],
     "usOptionName": "Smoky Fire Jeyuk Rice Bowl Chef Meal Kit",
     "amazonMealkitKeyword": "Smoky Fire Jeyuk Rice Bowl Kit",
@@ -2094,9 +2821,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "보통",
-    "description": "tvN 백패커 2 (2024.07.14) 화제의 메뉴! 백종원 출장단의 밤 티라미수을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on tvN 백패커 2 (2024.07.14), authentic recreation of Chestnut Tiramisu with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-026-chestnuttiramisu.jpg",
+    "description": "2024년 7월 14일 tvN 백패커 2에서 소개된 메뉴입니다. 맛밤 퓨레와 크림치즈를 층층이 쌓아 차게 굳히는 디저트입니다.",
+    "descriptionEn": "From tvN 백패커 2 on 2024.07.14. Layer chestnut puree and cream cheese, then chill it.",
+    "imageUrl": "/images/menus/tv-001-chestnuttiramisu.jpg",
     "caloriesApprox": 420,
     "tvFeature": {
       "showName": "tvN 백패커 2",
@@ -2134,14 +2861,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(CJ 맛밤)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. CJ 맛밤 1팩은 우유 2큰술과 함께 포크로 으깨 밤 퓨레를 만듭니다.",
+      "크림치즈 1팩은 생크림이나 설탕 1작은술과 섞어 밤 퓨레와 절반만 먼저 합칩니다.",
+      "다이제가 있으면 접시 바닥에 부숴 깔고, 크림을 올려 냉장에서 20분 굳힙니다.",
+      "코코아를 뿌리고 남은 밤을 올립니다. 2024년 7월 14일 tvN 백패커 2에서 보인 높이로 담으면 됩니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (CJ 맛밤) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Mash CJ 맛밤 (1팩) with 2 tbsp milk.",
+      "Beat 크림치즈 (1팩) and fold in half of the chestnut puree.",
+      "Crumble the biscuits on the bottom, add the cream, and chill 20 minutes.",
+      "Dust with cocoa. Plate it the way it appeared on tvN 백패커 2 (2024년 7월 14일)."
     ],
     "usOptionName": "Chestnut Tiramisu Chef Meal Kit",
     "amazonMealkitKeyword": "Chestnut Tiramisu Kit",
@@ -2169,9 +2898,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 16,
     "difficulty": "쉬움",
-    "description": "tvN 백패커 2 (2024.08.18) 화제의 메뉴! 백종원 출장단의 들기름 소고기 미역국을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on tvN 백패커 2 (2024.08.18), authentic recreation of Perilla Oil Seaweed Soup with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-027-perillaoilseaweeds.jpg",
+    "description": "2024년 8월 18일 tvN 백패커 2에서 소개된 메뉴입니다. 불린 미역과 소고기를 들기름에 볶아 맑게 끓입니다.",
+    "descriptionEn": "From tvN 백패커 2 on 2024.08.18. Sauté seaweed and beef in perilla oil, then simmer a clear soup.",
+    "imageUrl": "/images/menus/tv-002-perillaoilseaweeds.jpg",
     "caloriesApprox": 390,
     "tvFeature": {
       "showName": "tvN 백패커 2",
@@ -2209,14 +2938,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(건미역)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "건미역 1팩은 물에 10분 불려 손으로 주물러 헹굽니다. 소고기 양지 1팩은 핏물을 닦습니다.",
+      "냄비에 저온압착 들기름를 두르고 소고기를 먼저 볶은 뒤 물기 뺀 미역을 넣어 2분 더 볶습니다.",
+      "물 1L와 국간장 1큰술, 다진 마늘을 넣고 거품을 걷으며 16분 기준으로 10분간 끓입니다.",
+      "파를 올리고 밥과 함께 냅니다. 2024년 8월 18일 tvN 백패커 2 방송의 들기름 향이 포인트입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (건미역) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Soak 건미역 for 10 minutes and pat 소고기 양지 dry.",
+      "Brown the beef in perilla oil, then fry the seaweed for 2 minutes.",
+      "Add 1L water, soup soy sauce, and garlic. Simmer about 10 minutes.",
+      "Add scallions. The perilla oil is the point of the tvN 백패커 2 version from 2024년 8월 18일."
     ],
     "usOptionName": "Perilla Oil Seaweed Soup Chef Meal Kit",
     "amazonMealkitKeyword": "Perilla Oil Seaweed Soup Kit",
@@ -2244,9 +2975,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 17,
     "difficulty": "보통",
-    "description": "tvN 백패커 2 (2024.09.01) 화제의 메뉴! 백종원 출장단의 참치 아보카도 비빔밥 롤을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on tvN 백패커 2 (2024.09.01), authentic recreation of Tuna Avocado Bibimbap Roll with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-028-tunaavocadobibimba.jpg",
+    "description": "2024년 9월 1일 tvN 백패커 2에서 소개된 메뉴입니다. 참치와 아보카도, 비빔밥 나물을 김밥처럼 말아 한입에 냅니다.",
+    "descriptionEn": "From tvN 백패커 2 on 2024.09.01. Roll tuna, avocado, and seasoned vegetables like a bibimbap roll.",
+    "imageUrl": "/images/menus/tv-003-tunaavocadobibimba.jpg",
     "caloriesApprox": 450,
     "tvFeature": {
       "showName": "tvN 백패커 2",
@@ -2284,14 +3015,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(횟감용 참치)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "횟감용 참치 1팩은 한입 막대로 썰고, 아보카도 1팩은 슬라이스합니다. 회 등급 생선을 사용합니다.",
+      "비빔밥 나물 1팩은 참기름 몇 방울만 무쳐 물기를 짭니다.",
+      "김 위에 밥을 얇게 펴고 나물, 아보카도, 참치 순서로 올려 단단히 말아 한입 크기로 자릅니다.",
+      "고추장 1작은술과 참기름, 설탕 약간을 섞어 찍어 먹습니다. 2024년 9월 1일 tvN 백패커 2 플레이팅처럼 단면이 보이게 담으세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (횟감용 참치) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Cut 횟감용 참치 into sticks and slice 아보카도. Use sashimi-grade fish.",
+      "Dress the vegetables with a few drops of sesame oil and drain them.",
+      "Spread rice on gim, add the fillings, roll tightly, and slice.",
+      "Dip in gochujang mixed with sesame oil. Show the cut face, as on tvN 백패커 2 (2024년 9월 1일)."
     ],
     "usOptionName": "Tuna Avocado Bibimbap Roll Chef Meal Kit",
     "amazonMealkitKeyword": "Tuna Avocado Bibimbap Roll Kit",
@@ -2319,9 +3052,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 18,
     "difficulty": "쉬움",
-    "description": "MBC 전지적 참견 시점 (2023.05.27) 화제의 메뉴! 이영자 미식회의 랍스터 비스크 링귀니 파스타을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on MBC 전지적 참견 시점 (2023.05.27), authentic recreation of Lobster Bisque Linguine with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-029-lobsterbisquelingu.jpg",
+    "description": "2023년 5월 27일 MBC 전지적 참견 시점에서 소개된 메뉴입니다. 랍스터살과 비스크소스에 링귀니를 말아 크리미한 파스타를 만듭니다.",
+    "descriptionEn": "From MBC 전지적 참견 시점 on 2023.05.27. Toss linguine and lobster in a bisque sauce.",
+    "imageUrl": "/images/menus/tv-004-lobsterbisquelingu.jpg",
     "caloriesApprox": 620,
     "tvFeature": {
       "showName": "MBC 전지적 참견 시점",
@@ -2359,14 +3092,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(랍스터살)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 링귀니면 1팩은 소금물에 삶아 면수를 남기고, 랍스터살 1팩은 물기를 뺍니다.",
+      "팬에 올리브유와 다진 마늘을 약불로 1분 볶은 뒤 랍스터를 1분만 데웁니다.",
+      "비스크소스를 넣고 약불에서 2분 데운 다음 면과 면수 2큰술을 넣어 소스가 면에 감기게 섞습니다.",
+      "파슬리와 후추로 마무리합니다. 2023년 5월 27일 MBC 전지적 참견 시점에서처럼 소스를 남기지 말고 면에 붙이세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (랍스터살) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Boil 링귀니면 and save pasta water. Dry 랍스터살.",
+      "Warm garlic in olive oil, then the lobster for 1 minute.",
+      "Add the bisque, warm 2 minutes, and toss with the pasta and 2 tbsp pasta water.",
+      "Finish with parsley and pepper, coating the noodles as on MBC 전지적 참견 시점 (2023년 5월 27일)."
     ],
     "usOptionName": "Lobster Bisque Linguine Chef Meal Kit",
     "amazonMealkitKeyword": "Lobster Bisque Linguine Kit",
@@ -2394,9 +3129,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 19,
     "difficulty": "보통",
-    "description": "MBC 전지적 참견 시점 (2023.04.15) 화제의 메뉴! 이영자 미식회의 통새우 바질 쇼마이 딤섬을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on MBC 전지적 참견 시점 (2023.04.15), authentic recreation of Shrimp Basil Shao Mai with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-030-shrimpbasilshaomai.jpg",
+    "description": "2023년 4월 15일 MBC 전지적 참견 시점에서 소개된 메뉴입니다. 통새우와 돼지고기, 바질페스토로 속을 만들어 딤섬피로 빚습니다.",
+    "descriptionEn": "From MBC 전지적 참견 시점 on 2023.04.15. Fill dumpling wrappers with shrimp, pork, and basil pesto.",
+    "imageUrl": "/images/menus/tv-005-shrimpbasilshaomai.jpg",
     "caloriesApprox": 380,
     "tvFeature": {
       "showName": "MBC 전지적 참견 시점",
@@ -2434,14 +3169,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(통새우)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "통새우 1팩은 굵게 다지고, 돼지고기 1팩도 다져 볼에 담습니다.",
+      "바질페스토 1큰술, 소금 한 꼬집, 참기름을 넣어 한 방향으로 치대 점성을 만듭니다.",
+      "딤섬피에 속을 올리고 주름을 잡아 찜통에 천을 깔아 중불에서 8분간 찝니다.",
+      "바질페스토를 조금 더 올려 냅니다. 2023년 4월 15일 MBC 전지적 참견 시점 버전은 찜 직후 바로 먹는 것이 포인트입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (통새우) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Chop 통새우 and 돼지고기 coarsely.",
+      "Mix in 1 tbsp basil pesto, a pinch of salt, and sesame oil until sticky.",
+      "Fill wrappers, pleat them, and steam 8 minutes.",
+      "Add a little more pesto. Serve immediately, as on MBC 전지적 참견 시점 (2023년 4월 15일)."
     ],
     "usOptionName": "Shrimp Basil Shao Mai Chef Meal Kit",
     "amazonMealkitKeyword": "Shrimp Basil Shao Mai Kit",
@@ -2469,9 +3206,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 20,
     "difficulty": "쉬움",
-    "description": "MBC 나 혼자 산다 (2022.06.10) 화제의 메뉴! 박나래 나래바의 어남선생 25분 만원 갈비찜을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on MBC 나 혼자 산다 (2022.06.10), authentic recreation of 25-Min Braised Pork Ribs with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-031-25minbraisedporkri.jpg",
+    "description": "2022년 6월 10일 MBC 나 혼자 산다에서 소개된 메뉴입니다. 돼지갈비를 간장과 굴소스로 짧게 졸여 부드러운 갈비찜을 만듭니다.",
+    "descriptionEn": "From MBC 나 혼자 산다 on 2022.06.10. Braise pork ribs with soy sauce and oyster sauce.",
+    "imageUrl": "/images/menus/tv-006-25minbraisedporkri.jpg",
     "caloriesApprox": 680,
     "tvFeature": {
       "showName": "MBC 나 혼자 산다",
@@ -2509,14 +3246,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(돼지갈비)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 돼지갈비 1팩은 찬물에 20분 담갔다가 끓는 물에 5분 데쳐 씻습니다.",
+      "양조간장 3큰술, 굴소스 1큰술, 다진 마늘, 올리고당 1큰술, 물 200ml를 갈비와 함께 넣습니다.",
+      "중불에서 끓어오르면 약불로 줄여 20분간 졸입니다. 국물이 줄어들면 물을 50ml만 보충합니다.",
+      "대파와 통깨를 올립니다. 2022년 6월 10일 MBC 나 혼자 산다에서 말한 대로 젓가락이 들어갈 때까지 끓이세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (돼지갈비) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Soak 돼지갈비 for 20 minutes, blanch 5 minutes, and rinse.",
+      "Add 3 tbsp soy sauce, 1 tbsp oyster sauce, garlic, syrup, and 200ml water.",
+      "Simmer on low for 20 minutes, adding a splash of water if it dries out.",
+      "Finish with scallions. Cook until chopsticks slide in, as shown on MBC 나 혼자 산다 (2022년 6월 10일)."
     ],
     "usOptionName": "25-Min Braised Pork Ribs Chef Meal Kit",
     "amazonMealkitKeyword": "25-Min Braised Pork Ribs Kit",
@@ -2544,9 +3283,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 21,
     "difficulty": "보통",
-    "description": "MBC 나 혼자 산다 (2022.11.04) 화제의 메뉴! 샤이니 키의 평생 떡볶이 황금비율을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on MBC 나 혼자 산다 (2022.11.04), authentic recreation of Lifetime Gold Standard Tteokbokki with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-032-lifetimegoldstanda.jpg",
+    "description": "2022년 11월 4일 MBC 나 혼자 산다에서 소개된 메뉴입니다. 밀떡과 어묵을 고추장 양념에 졸여 분식 떡볶이를 만듭니다.",
+    "descriptionEn": "From MBC 나 혼자 산다 on 2022.11.04. Simmer rice cakes and fish cakes in a gochujang sauce.",
+    "imageUrl": "/images/menus/tv-007-lifetimegoldstanda.jpg",
     "caloriesApprox": 540,
     "tvFeature": {
       "showName": "MBC 나 혼자 산다",
@@ -2584,14 +3323,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(밀떡)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "밀떡 1팩은 굳었으면 물에 10분 담그고, 부산어묵 1팩은 한입 크기로 썹니다.",
+      "팬에 고추장 2큰술, 설탕 1큰술, 간장 1작은술, 물 150ml를 넣어 끓입니다.",
+      "떡과 어묵을 넣고 중불에서 8분간 저어 양념이 코팅되면 불을 줄입니다.",
+      "대파와 참기름으로 마무리합니다. 2022년 11월 4일 MBC 나 혼자 산다 비율처럼 국물을 너무 많이 남기지 마세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (밀떡) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Soak 밀떡 if firm and cut 부산어묵.",
+      "Boil 2 tbsp gochujang, 1 tbsp sugar, 1 tsp soy sauce, and 150ml water.",
+      "Add the rice cakes and fish cakes and simmer 8 minutes.",
+      "Finish with scallion and sesame oil. Keep the sauce tight, like the 2022년 11월 4일 MBC 나 혼자 산다 version."
     ],
     "usOptionName": "Lifetime Gold Standard Tteokbokki Chef Meal Kit",
     "amazonMealkitKeyword": "Lifetime Gold Standard Tteokbokki Kit",
@@ -2619,9 +3360,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 22,
     "difficulty": "쉬움",
-    "description": "MBC 나 혼자 산다 (2023.12.15) 화제의 메뉴! 코드 쿤스트의 갈아만든배 특제 닭갈비을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on MBC 나 혼자 산다 (2023.12.15), authentic recreation of Crushed Pear Marinated Dakgalbi with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-033-crushedpearmarinat.jpg",
+    "description": "2023년 12월 15일 MBC 나 혼자 산다에서 소개된 메뉴입니다. 닭다리살을 배즙과 양념에 버무려 양배추와 함께 볶습니다.",
+    "descriptionEn": "From MBC 나 혼자 산다 on 2023.12.15. Marinate chicken thighs with pear juice and stir-fry them with cabbage.",
+    "imageUrl": "/images/menus/tv-008-crushedpearmarinat.jpg",
     "caloriesApprox": 610,
     "tvFeature": {
       "showName": "MBC 나 혼자 산다",
@@ -2659,14 +3400,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(닭다리살)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 닭다리살 1팩은 한입 크기로 썰고, 갈아만든배 1팩 반 컵과 간장 2큰술, 고춧가루 1큰술, 다진 마늘에 10분간 재웁니다.",
+      "양배추 1팩은 한입 크기로 찢어 둡니다.",
+      "달군 팬에 닭을 먼저 5분간 볶아 국물이 줄면 양배추를 넣고 4분 더 볶습니다.",
+      "참기름을 두르고 밥이나 떡과 함께 냅니다. 2023년 12월 15일 MBC 나 혼자 산다에서는 배의 단맛으로 매운맛을 누르는 것이 핵심입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (닭다리살) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Cut 닭다리살 and marinate it for 10 minutes with pear juice, soy sauce, gochugaru, and garlic.",
+      "Tear 양배추 into bite-size pieces.",
+      "Fry the chicken 5 minutes, then the cabbage 4 minutes.",
+      "Finish with sesame oil. The pear sweetness is the point of the MBC 나 혼자 산다 dish from 2023년 12월 15일."
     ],
     "usOptionName": "Crushed Pear Marinated Dakgalbi Chef Meal Kit",
     "amazonMealkitKeyword": "Crushed Pear Marinated Dakgalbi Kit",
@@ -2694,9 +3437,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 23,
     "difficulty": "보통",
-    "description": "tvN 줄 서는 식당 2 (2024.03.04) 화제의 메뉴! 줄식당 핫플의 바질페스토 순대볶음을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on tvN 줄 서는 식당 2 (2024.03.04), authentic recreation of Basil Pesto Sundae Stir-fry with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-034-basilpestosundaest.jpg",
+    "description": "2024년 3월 4일 tvN 줄 서는 식당 2에서 소개된 메뉴입니다. 찰순대를 바질페스토와 방울토마토에 볶아 기름진 순대볶음을 만듭니다.",
+    "descriptionEn": "From tvN 줄 서는 식당 2 on 2024.03.04. Stir-fry Korean blood sausage with basil pesto and cherry tomatoes.",
+    "imageUrl": "/images/menus/tv-009-basilpestosundaest.jpg",
     "caloriesApprox": 480,
     "tvFeature": {
       "showName": "tvN 줄 서는 식당 2",
@@ -2734,14 +3477,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(찰순대)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 찰순대 1팩은 어슷하게 썰고, 방울토마토 1팩은 반으로 가릅니다.",
+      "팬에 순대를 중불에서 3분간 볶아 겉면을 데운 뒤 바질페스토를 1.5큰술 넣습니다.",
+      "방울토마토를 넣고 2분간 더 볶아 토마토 수분이 페스토와 섞이게 합니다.",
+      "후추를 갈아 바로 먹습니다. 2024년 3월 4일 tvN 줄 서는 식당 2 버전은 고추장 대신 바질 향이 앞섭니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (찰순대) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Slice 찰순대 on the bias and halve 방울토마토.",
+      "Warm the sausage for 3 minutes, then add 1.5 tbsp pesto.",
+      "Add the tomatoes and cook 2 minutes more.",
+      "Finish with pepper. This 2024년 3월 4일 tvN 줄 서는 식당 2 version leads with basil instead of gochujang."
     ],
     "usOptionName": "Basil Pesto Sundae Stir-fry Chef Meal Kit",
     "amazonMealkitKeyword": "Basil Pesto Sundae Stir-fry Kit",
@@ -2769,9 +3514,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 24,
     "difficulty": "쉬움",
-    "description": "tvN 줄 서는 식당 2 (2024.04.15) 화제의 메뉴! 줄식당 핫플의 명란 노른자 크림 파스타을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on tvN 줄 서는 식당 2 (2024.04.15), authentic recreation of Pollock Roe Egg Cream Pasta with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-035-pollockroeeggcream.jpg",
+    "description": "2024년 4월 15일 tvN 줄 서는 식당 2에서 소개된 메뉴입니다. 저염 명란과 생크림으로 스파게티를 버무리고 노른자를 올립니다.",
+    "descriptionEn": "From tvN 줄 서는 식당 2 on 2024.04.15. Toss spaghetti with salted pollock roe and cream, then top it with an egg yolk.",
+    "imageUrl": "/images/menus/tv-010-pollockroeeggcream.jpg",
     "caloriesApprox": 580,
     "tvFeature": {
       "showName": "tvN 줄 서는 식당 2",
@@ -2809,14 +3554,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(저염백명란)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "스파게티면 1팩은 소금물에 삶아 면수를 남기고, 저염백명란 1팩은 송송 썹니다.",
+      "팬에 생크림를 약불로 1분 데운 뒤 명란의 절반을 넣어 풀습니다. 강불이면 알이 텁텁해집니다.",
+      "불을 끄고 면과 면수를 넣어 섞은 다음 나머지 명란을 올려 알갱이를 살립니다.",
+      "계란 노른자와 김, 후추를 올립니다. 2024년 4월 15일 tvN 줄 서는 식당 2처럼 노른자는 비비기 직전에 터뜨리세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (저염백명란) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Boil 스파게티면 and chop 저염백명란.",
+      "Warm the cream on low and dissolve half the roe. Do not use high heat.",
+      "Off the heat, toss the pasta and fold in the remaining roe.",
+      "Top with an egg yolk, gim, and pepper, as on tvN 줄 서는 식당 2 (2024년 4월 15일)."
     ],
     "usOptionName": "Pollock Roe Egg Cream Pasta Chef Meal Kit",
     "amazonMealkitKeyword": "Pollock Roe Egg Cream Pasta Kit",
@@ -2844,9 +3591,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 25,
     "difficulty": "보통",
-    "description": "SBS 백종원의 골목식당 (2018.08.10) 화제의 메뉴! 백종원 솔루션의 차돌박이 부추 숙주찜을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on SBS 백종원의 골목식당 (2018.08.10), authentic recreation of Steamed Beef Brisket & Chives with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-036-steamedbeefbrisket.jpg",
+    "description": "2018년 8월 10일 SBS 백종원의 골목식당에서 소개된 메뉴입니다. 차돌박이를 부추, 숙주와 짧게 쪄 폰즈소스를 곁들입니다.",
+    "descriptionEn": "From SBS 백종원의 골목식당 on 2018.08.10. Steam brisket briefly with chives and bean sprouts, then serve ponzu.",
+    "imageUrl": "/images/menus/tv-011-steamedbeefbrisket.jpg",
     "caloriesApprox": 410,
     "tvFeature": {
       "showName": "SBS 백종원의 골목식당",
@@ -2884,14 +3631,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(차돌박이)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 차돌박이 1팩은 겹친 조각을 떼고, 영양부추 1팩은 4cm로 썹니다. 숙주가 있으면 씻어 둡니다.",
+      "달군 팬에 차돌박이를 깔고 그 위에 부추와 숙주를 올립니다.",
+      "뚜껑을 덮고 중불에서 2분만 쪄 차돌 기름이 채소에 배게 합니다. 더 찌면 고기가 질겨집니다.",
+      "폰즈소스를 곁들여 바로 먹습니다. 2018년 8월 10일 SBS 백종원의 골목식당의 핵심은 짧은 찜 시간입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (차돌박이) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Separate 차돌박이 and cut 영양부추. Rinse bean sprouts if you have them.",
+      "Lay the beef in a hot pan and pile the greens on top.",
+      "Cover and steam 2 minutes only.",
+      "Serve with the ponzu. The short steam is the point of the 2018년 8월 10일 SBS 백종원의 골목식당 dish."
     ],
     "usOptionName": "Steamed Beef Brisket & Chives Chef Meal Kit",
     "amazonMealkitKeyword": "Steamed Beef Brisket & Chives Kit",
@@ -2919,9 +3668,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 26,
     "difficulty": "쉬움",
-    "description": "SBS 백종원의 골목식당 (2019.01.02) 화제의 메뉴! 백종원 극찬의 대전 원조 두부두루치기을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on SBS 백종원의 골목식당 (2019.01.02), authentic recreation of Spicy Tofu Duruchigi with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-037-spicytofuduruchigi.jpg",
+    "description": "2019년 1월 2일 SBS 백종원의 골목식당에서 소개된 메뉴입니다. 손두부를 매콤한 양념에 부수고 칼국수사리를 넣어 국물 있게 끓입니다.",
+    "descriptionEn": "From SBS 백종원의 골목식당 on 2019.01.02. Break soft tofu into a spicy sauce and finish with knife-cut noodles.",
+    "imageUrl": "/images/menus/tv-012-spicytofuduruchigi.jpg",
     "caloriesApprox": 490,
     "tvFeature": {
       "showName": "SBS 백종원의 골목식당",
@@ -2959,14 +3708,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(손두부)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 손두부 1팩은 큼직하게 썰어 두고, 고춧가루양념 1팩은 물 200ml에 풉니다.",
+      "냄비에 양념 국물을 끓인 뒤 두부를 넣고 중불에서 5분간 끓이며 숟가락으로 일부만 부숩니다.",
+      "칼국수사리를 넣고 3분간 더 끓여 면이 양념을 먹게 합니다.",
+      "대파와 계란을 올리면 밥반찬이자 면요리가 됩니다. 2019년 1월 2일 SBS 백종원의 골목식당에서는 두부를 완전히 으깨지 않는 것이 포인트입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (손두부) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Cut 손두부 into large pieces and dissolve 고춧가루양념 in 200ml water.",
+      "Boil the sauce, add the tofu, and simmer 5 minutes, breaking only some of it.",
+      "Add the noodles and cook 3 minutes more.",
+      "Finish with scallion and egg. Leave some tofu pieces intact, as on SBS 백종원의 골목식당 (2019년 1월 2일)."
     ],
     "usOptionName": "Spicy Tofu Duruchigi Chef Meal Kit",
     "amazonMealkitKeyword": "Spicy Tofu Duruchigi Kit",
@@ -2994,9 +3745,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 27,
     "difficulty": "보통",
-    "description": "넷플릭스 흑백요리사 (2024.10.01) 화제의 메뉴! 나폴리 맛피아의 약수동 명품 순대국을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.10.01), authentic recreation of Traditional Pork Soup with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-038-traditionalporksou.jpg",
+    "description": "2024년 10월 1일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 돈골육수에 머릿고기와 찰순대를 데워 순대국을 만듭니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.10.01. Heat pork-bone broth with head meat and blood sausage.",
+    "imageUrl": "/images/menus/tv-013-traditionalporksou.jpg",
     "caloriesApprox": 590,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -3034,14 +3785,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(돈골육수)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "돈골육수 1팩은 냄비에 붓고, 머릿고기 1팩과 찰순대 1팩은 한입 크기로 썹니다.",
+      "육수를 중불에서 끓여 거품을 걷은 뒤 머릿고기를 넣고 5분간 데웁니다.",
+      "순대는 마지막 3분에만 넣어 껍질이 터지지 않게 합니다.",
+      "새우젓이나 들깨가루, 대파를 올려 밥과 함께 먹습니다. 2024년 10월 1일 넷플릭스 흑백요리사 국물은 뽀얗게 유지하는 것이 중요합니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (돈골육수) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Pour 돈골육수 into a pot and slice 머릿고기 and 찰순대.",
+      "Simmer the broth, skim it, and warm the meat for 5 minutes.",
+      "Add the sausage for only the last 3 minutes.",
+      "Serve with shrimp sauce or perilla powder and scallions. Keep the broth milky, as on 넷플릭스 흑백요리사 (2024년 10월 1일)."
     ],
     "usOptionName": "Traditional Pork Soup Chef Meal Kit",
     "amazonMealkitKeyword": "Traditional Pork Soup Kit",
@@ -3069,9 +3822,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 28,
     "difficulty": "쉬움",
-    "description": "넷플릭스 흑백요리사 (2024.09.24) 화제의 메뉴! 최강록 셰프의 을지로 노포 감자탕을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.09.24), authentic recreation of Euljiro Pork Bone Stew with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-039-euljiroporkboneste.jpg",
+    "description": "2024년 9월 24일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 돼지등뼈와 우거지, 통감자를 얼큰하게 끓입니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.09.24. Simmer pork bones with wilted napa and whole potatoes in a spicy broth.",
+    "imageUrl": "/images/menus/tv-014-euljiroporkboneste.jpg",
     "caloriesApprox": 640,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -3109,14 +3862,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(돼지등뼈)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 돼지등뼈 1팩은 찬물에 30분 담갔다가 한 번 데쳐 씻습니다. 통감자 1팩은 반으로 자르고, 삶은우거지 1팩은 물기를 짭니다.",
+      "냄비에 등뼈가 잠길 물을 붓고 된장 1큰술, 고춧가루 1큰술, 다진 마늘을 넣습니다.",
+      "중불에서 20분 끓인 뒤 감자와 우거지를 넣고 10분 더 끓입니다. 이미 익힌 등뼈 제품이면 전체 시간을 28분에 맞춥니다.",
+      "대파와 쑥갓을 올립니다. 2024년 9월 24일 넷플릭스 흑백요리사처럼 국물을 한 번 걷어 내고 간을 보세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (돼지등뼈) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Soak 돼지등뼈, blanch it, halve the potatoes, and drain the greens.",
+      "Cover the bones with water, doenjang, gochugaru, and garlic.",
+      "Simmer 20 minutes, then add potatoes and greens for 10 minutes. Shorten this if the bones are pre-cooked.",
+      "Finish with scallions. Skim once before seasoning, as on 넷플릭스 흑백요리사 (2024년 9월 24일)."
     ],
     "usOptionName": "Euljiro Pork Bone Stew Chef Meal Kit",
     "amazonMealkitKeyword": "Euljiro Pork Bone Stew Kit",
@@ -3144,9 +3899,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 29,
     "difficulty": "보통",
-    "description": "넷플릭스 흑백요리사 (2024.10.08) 화제의 메뉴! 에드워드 리의 속초 항아리 활어 물회을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.10.08), authentic recreation of Sokcho Sashimi Mulhoe with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-040-sokchosashimimulho.jpg",
+    "description": "2024년 10월 8일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 모둠 활어회를 살얼음 육수와 소면에 말아 물회를 만듭니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.10.08. Serve mixed raw fish in ice-cold broth with thin noodles.",
+    "imageUrl": "/images/menus/tv-015-sokchosashimimulho.jpg",
     "caloriesApprox": 380,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -3184,14 +3939,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(모둠활어회)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 모둠활어회 1팩은 키친타월로 닦아 한입 크기로 두고 냉장고에 다시 넣습니다. 회 등급만 사용합니다.",
+      "살얼음물회육수 1팩은 얼음과 함께 아주 차갑게 유지하고, 소면 1팩은 삶아 찬물에 헹굽니다.",
+      "그릇에 소면과 회를 담고 육수를 부어 고추장 1작은술, 식초, 설탕으로 간을 맞춥니다.",
+      "오이채와 참깨를 올립니다. 2024년 10월 8일 넷플릭스 흑백요리사처럼 회를 미리 육수에 담가 두지 마세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (모둠활어회) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Pat 모둠활어회 dry, cut it, and keep it cold. Use sashimi-grade fish only.",
+      "Keep 살얼음물회육수 ice-cold and rinse cooked 소면 in cold water.",
+      "Combine noodles and fish, pour over the broth, and season with a little gochujang, vinegar, and sugar.",
+      "Add cucumber and sesame. Do not soak the fish ahead of time, as stressed on 넷플릭스 흑백요리사 (2024년 10월 8일)."
     ],
     "usOptionName": "Sokcho Sashimi Mulhoe Chef Meal Kit",
     "amazonMealkitKeyword": "Sokcho Sashimi Mulhoe Kit",
@@ -3219,9 +3976,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 10,
     "difficulty": "쉬움",
-    "description": "넷플릭스 흑백요리사 (2024.10.08) 화제의 메뉴! 트리플스타의 꽃게액젓 파김치 차돌삼합을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.10.08), authentic recreation of Scallion Kimchi Beef Brisket with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-041-scallionkimchibeef.jpg",
+    "description": "2024년 10월 8일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 쪽파김치를 꽃게액젓으로 무치고 차돌박이와 함께 구워 삼합으로 냅니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.10.08. Season scallion kimchi with crab sauce and serve it with seared brisket.",
+    "imageUrl": "/images/menus/tv-016-scallionkimchibeef.jpg",
     "caloriesApprox": 580,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -3259,14 +4016,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(쪽파)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "쪽파 1팩은 4cm로 썰고, 꽃게액젓 1팩 1큰술과 고춧가루 1작은술을 넣어 가볍게 무칩니다.",
+      "차돌박이 1팩은 달군 팬에 겹치지 않게 올려 앞뒤로 30초씩 굽습니다.",
+      "접시에 차돌, 파김치, 그리고 쌈장이 있으면 함께 담습니다.",
+      "뜨거울 때 싸 먹습니다. 2024년 10월 8일 넷플릭스 흑백요리사의 포인트는 꽃게액젓의 감칠맛입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (쪽파) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Cut 쪽파 and toss it with 1 tbsp crab sauce and 1 tsp gochugaru.",
+      "Sear 차돌박이 for 30 seconds per side.",
+      "Plate the beef with the kimchi and ssamjang if you have it.",
+      "Eat it hot. The crab sauce is the point of the 2024년 10월 8일 넷플릭스 흑백요리사 dish."
     ],
     "usOptionName": "Scallion Kimchi Beef Brisket Chef Meal Kit",
     "amazonMealkitKeyword": "Scallion Kimchi Beef Brisket Kit",
@@ -3294,9 +4053,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 11,
     "difficulty": "보통",
-    "description": "넷플릭스 흑백요리사 (2024.09.24) 화제의 메뉴! 딤섬여왕 정지선의 안성휴게소 소떡소떡을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.09.24), authentic recreation of Iconic So-tteok Skewers with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-042-iconicsotteokskewe.jpg",
+    "description": "2024년 9월 24일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 통새우와 돼지고기, 바질페스토로 속을 만들어 딤섬피로 빚습니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.09.24. Fill dumpling wrappers with shrimp, pork, and basil pesto.",
+    "imageUrl": "/images/menus/tv-017-iconicsotteokskewe.jpg",
     "caloriesApprox": 420,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -3326,14 +4085,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(소떡소떡꼬치)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "소떡소떡꼬치 1팩은 굵게 다지고, 양념치킨소스 1팩도 다져 볼에 담습니다.",
+      " 1큰술, 소금 한 꼬집, 참기름을 넣어 한 방향으로 치대 점성을 만듭니다.",
+      "딤섬피에 속을 올리고 주름을 잡아 찜통에 천을 깔아 중불에서 8분간 찝니다.",
+      "바질페스토를 조금 더 올려 냅니다. 2024년 9월 24일 넷플릭스 흑백요리사 버전은 찜 직후 바로 먹는 것이 포인트입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (소떡소떡꼬치) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Chop 소떡소떡꼬치 and 양념치킨소스 coarsely.",
+      "Mix in 1 tbsp basil pesto, a pinch of salt, and sesame oil until sticky.",
+      "Fill wrappers, pleat them, and steam 8 minutes.",
+      "Add a little more pesto. Serve immediately, as on 넷플릭스 흑백요리사 (2024년 9월 24일)."
     ],
     "usOptionName": "Iconic So-tteok Skewers Chef Meal Kit",
     "amazonMealkitKeyword": "Iconic So-tteok Skewers Kit",
@@ -3361,9 +4122,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 12,
     "difficulty": "쉬움",
-    "description": "넷플릭스 흑백요리사 (2024.10.01) 화제의 메뉴! 철가방 요리사의 신포시장 눈꽃 온센텐동을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.10.01), authentic recreation of Crispy Tempura Tendon with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-043-crispytempuratendo.jpg",
+    "description": "2024년 10월 1일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 모둠튀김을 데워 타레소스를 바르고 온천계란, 밥과 함께 덮밥으로 냅니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.10.01. Reheat mixed tempura, glaze it with tare, and serve it over rice with an onsen egg.",
+    "imageUrl": "/images/menus/tv-018-crispytempuratendo.jpg",
     "caloriesApprox": 670,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -3401,14 +4162,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(모둠튀김)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "모둠튀김 1팩은 에어프라이어 180도에서 4분간 데워 튀김옷을 살립니다.",
+      "타레소스 1팩은 약불에서 30초만 데워 튀김에 바릅니다. 소스에 오래 담그지 않습니다.",
+      "밥 위에 튀김을 올리고 온천계란를 곁들입니다.",
+      "김가루와 쪽파를 뿌립니다. 2024년 10월 1일 넷플릭스 흑백요리사의 눈꽃 텐동은 튀김을 소스에 익히지 않는 것이 핵심입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (모둠튀김) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Reheat 모둠튀김 in a 180°C air fryer for 4 minutes.",
+      "Warm 타레소스 for 30 seconds and brush it on. Do not soak the tempura.",
+      "Pile it on rice and add 온천계란.",
+      "Finish with gim and scallion. Keep the crust crisp, as on 넷플릭스 흑백요리사 (2024년 10월 1일)."
     ],
     "usOptionName": "Crispy Tempura Tendon Chef Meal Kit",
     "amazonMealkitKeyword": "Crispy Tempura Tendon Kit",
@@ -3436,9 +4199,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 13,
     "difficulty": "보통",
-    "description": "넷플릭스 흑백요리사 (2024.09.24) 화제의 메뉴! 요리하는 돌아이의 포방터 연돈식 치즈돈카츠을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.09.24), authentic recreation of Molten Cheese Tonkatsu with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-044-moltencheesetonkat.jpg",
+    "description": "2024년 9월 24일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 통모짜렐라를 넣은 돼지등심 커틀릿을 바삭하게 튀겨 돈까스소스와 냅니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.09.24. Fry a mozzarella-stuffed pork cutlet and serve it with tonkatsu sauce.",
+    "imageUrl": "/images/menus/tv-019-moltencheesetonkat.jpg",
     "caloriesApprox": 710,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -3476,14 +4239,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(통모짜치즈)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "돼지등심 1팩은 포를 떠 가운데에 통모짜치즈를 넣고 가장자리를 꼬치로 여밉니다.",
+      "밀가루, 계란물, 빵가루 순서로 옷을 입혀 10분 냉장합니다.",
+      "170도 기름에서 4분간 튀긴 뒤 건져 1분 쉬었다가 180도에서 1분 더 튀깁니다.",
+      "돈까스소스를 곁들여 바로 자릅니다. 2024년 9월 24일 넷플릭스 흑백요리사처럼 치즈가 흘러나올 때 썰어야 합니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (통모짜치즈) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Butterfly 돼지등심, tuck 통모짜치즈 inside, and seal the edge.",
+      "Coat with flour, egg, and breadcrumbs, then chill 10 minutes.",
+      "Fry at 170°C for 4 minutes, rest 1 minute, then fry 1 minute at 180°C.",
+      "Slice it while the cheese is molten and serve with the sauce, as on 넷플릭스 흑백요리사 (2024년 9월 24일)."
     ],
     "usOptionName": "Molten Cheese Tonkatsu Chef Meal Kit",
     "amazonMealkitKeyword": "Molten Cheese Tonkatsu Kit",
@@ -3511,9 +4276,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 14,
     "difficulty": "쉬움",
-    "description": "넷플릭스 흑백요리사 (2024.10.01) 화제의 메뉴! 이모카세 1호의 얼그레이 하이볼 & 구운 브리치즈을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.10.01), authentic recreation of Earl Grey Highball & Baked Brie with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-045-earlgreyhighballba.jpg",
+    "description": "2024년 10월 1일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 브리치즈를 구워 얼그레이 하이볼과 함께 냅니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.10.01. Bake brie and serve it with an earl-grey highball.",
+    "imageUrl": "/images/menus/tv-020-earlgreyhighballba.jpg",
     "caloriesApprox": 350,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -3551,14 +4316,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(얼그레이시럽)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 브리치즈 1팩은 윗면을 십자로 칼집 내고 180도 오븐에서 8분간 구워 속이 녹게 합니다.",
+      "얼그레이시럽 1팩 30ml와 토닉워터 1팩, 얼음을 잔에 넣어 가볍게 섞습니다. 저어서 탄산을 빼지 않습니다.",
+      "치즈 옆에 크래커나 바게트를 두고, 하이볼은 따로 따릅니다.",
+      "치즈가 식기 전에 먹습니다. 2024년 10월 1일 넷플릭스 흑백요리사의 조합은 따뜻한 치즈와 차가운 잔입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (얼그레이시럽) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Score 브리치즈 and bake it at 180°C for 8 minutes until soft.",
+      "Build the highball with 30ml syrup, tonic, and ice. Do not stir out the bubbles.",
+      "Serve crackers beside the cheese and keep the drink separate.",
+      "Eat the cheese warm. The 2024년 10월 1일 넷플릭스 흑백요리사 contrast is hot cheese and a cold glass."
     ],
     "usOptionName": "Earl Grey Highball & Baked Brie Chef Meal Kit",
     "amazonMealkitKeyword": "Earl Grey Highball & Baked Brie Kit",
@@ -3586,9 +4353,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "보통",
-    "description": "넷플릭스 흑백요리사 (2024.09.24) 화제의 메뉴! 장호준 셰프의 해장 순두부 열라면을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.09.24), authentic recreation of Silken Tofu Spicy Yeol Ramen with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-046-silkentofuspicyyeo.jpg",
+    "description": "2024년 9월 24일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 열라면 국물에 순두부와 계란을 넣어 해장 라멘처럼 끓입니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.09.24. Simmer spicy ramen with silken tofu and an egg.",
+    "imageUrl": "/images/menus/asian-0001-richtonkotsuchas.jpg",
     "caloriesApprox": 460,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -3634,14 +4401,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(열라면)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "열라면 1팩의 면과 스프를 분리하고, 순두부 1팩은 큰 숟가락으로 뜹니다.",
+      "물 500ml를 끓여 스프와 순두부를 먼저 넣고 2분간 끓입니다.",
+      "면과 계란를 넣고 면 포장 시간만큼 끓입니다. {d}는 마지막에 갈아서 향을 냅니다.",
+      "파를 올립니다. 2024년 9월 24일 넷플릭스 흑백요리사처럼 순두부는 면보다 먼저 넣어 국물을 부드럽게 하세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (열라면) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Separate the noodles and soup powder. Spoon 순두부.",
+      "Boil 500ml water with the powder and tofu for 2 minutes.",
+      "Add the noodles and egg for the package time, then grind pepper at the end.",
+      "Add scallions. Put the tofu in before the noodles, as on 넷플릭스 흑백요리사 (2024년 9월 24일)."
     ],
     "usOptionName": "Silken Tofu Spicy Yeol Ramen Chef Meal Kit",
     "amazonMealkitKeyword": "Silken Tofu Spicy Yeol Ramen Kit",
@@ -3669,9 +4438,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 16,
     "difficulty": "쉬움",
-    "description": "넷플릭스 흑백요리사 (2024.10.01) 화제의 메뉴! 파브리 셰프의 군고구마 밤 크림스프을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.10.01), authentic recreation of Sweet Potato Chestnut Soup with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-047-sweetpotatochestnu.jpg",
+    "description": "2024년 10월 1일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 브리치즈를 구워 얼그레이 하이볼과 함께 냅니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.10.01. Bake brie and serve it with an earl-grey highball.",
+    "imageUrl": "/images/menus/tv-022-sweetpotatochestnu.jpg",
     "caloriesApprox": 290,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -3709,14 +4478,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(꿀고구마)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. CJ맛밤 1팩은 윗면을 십자로 칼집 내고 180도 오븐에서 8분간 구워 속이 녹게 합니다.",
+      "꿀고구마 1팩 30ml와 신선우유 1팩, 얼음을 잔에 넣어 가볍게 섞습니다. 저어서 탄산을 빼지 않습니다.",
+      "치즈 옆에 크래커나 바게트를 두고, 하이볼은 따로 따릅니다.",
+      "치즈가 식기 전에 먹습니다. 2024년 10월 1일 넷플릭스 흑백요리사의 조합은 따뜻한 치즈와 차가운 잔입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (꿀고구마) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Score CJ맛밤 and bake it at 180°C for 8 minutes until soft.",
+      "Build the highball with 30ml syrup, tonic, and ice. Do not stir out the bubbles.",
+      "Serve crackers beside the cheese and keep the drink separate.",
+      "Eat the cheese warm. The 2024년 10월 1일 넷플릭스 흑백요리사 contrast is hot cheese and a cold glass."
     ],
     "usOptionName": "Sweet Potato Chestnut Soup Chef Meal Kit",
     "amazonMealkitKeyword": "Sweet Potato Chestnut Soup Kit",
@@ -3744,9 +4515,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 17,
     "difficulty": "보통",
-    "description": "KBS2 편스토랑 (2024.04.12) 화제의 메뉴! 어남선생 류수영의 짚불 훈연 우대갈비을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.04.12), authentic recreation of Smoked Beef Short Ribs with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-048-smokedbeefshortrib.jpg",
+    "description": "2024년 4월 12일 KBS2 편스토랑에서 소개된 메뉴입니다. 우대갈비에 훈연소스를 발라 겉면을 지지고 양파절임을 곁들입니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.04.12. Glaze beef short ribs with smoke sauce and serve pickled onions.",
+    "imageUrl": "/images/menus/tv-023-smokedbeefshortrib.jpg",
     "caloriesApprox": 750,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -3784,14 +4555,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(우대갈비)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 우대갈비 1팩은 상온에 15분 두고 물기를 닦습니다. 훈연소스와 양파절임는 준비합니다.",
+      "갈비에 소금과 후추를 하고 달군 팬에서 앞뒤로 3분씩 색을 냅니다.",
+      "훈연소스를 발라 약불에서 2분간 코팅한 뒤 호일로 덮어 5분 휴식합니다.",
+      "결 반대로 썰어 양파절임과 함께 냅니다. 2024년 4월 12일 KBS2 편스토랑의 향은 소스보다 고기 겉면의 굽기에서 나옵니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (우대갈비) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Rest 우대갈비 for 15 minutes and pat it dry.",
+      "Season and sear 3 minutes per side.",
+      "Brush on the smoke sauce, cook 2 minutes on low, then rest 5 minutes under foil.",
+      "Slice against the grain and serve with pickled onions. The sear matters more than the sauce, as on KBS2 편스토랑 (2024년 4월 12일)."
     ],
     "usOptionName": "Smoked Beef Short Ribs Chef Meal Kit",
     "amazonMealkitKeyword": "Smoked Beef Short Ribs Kit",
@@ -3819,9 +4592,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 18,
     "difficulty": "쉬움",
-    "description": "KBS2 편스토랑 (2024.03.08) 화제의 메뉴! 어남선생 류수영의 대부도 해물 손칼국수을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.03.08), authentic recreation of Daebudo Seafood Kalguksu with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-049-daebudoseafoodkalg.jpg",
+    "description": "2024년 3월 8일 KBS2 편스토랑에서 소개된 메뉴입니다. 생칼국수를 가리비, 바지락, 새우로 우려낸 국물에 넣습니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.03.08. Simmer fresh knife-cut noodles in a broth built from scallops, clams, and shrimp.",
+    "imageUrl": "/images/menus/tv-024-daebudoseafoodkalg.jpg",
     "caloriesApprox": 520,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -3867,14 +4640,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(생칼국수)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "가리비 1팩, 바지락 1팩, 새우가 있으면 해감한 뒤 물기를 뺍니다. 생칼국수 1팩은 채반에 펼칩니다.",
+      "냄비에 물 900ml와 해물을 넣고 중불에서 5분간 끓여 국물을 만든 뒤 해물은 건집니다.",
+      "국물에 국간장 1큰술과 다진 마늘을 넣고 칼국수를 넣어 4분간 끓입니다.",
+      "건져 둔 해물과 대파를 다시 올립니다. 2024년 3월 8일 KBS2 편스토랑처럼 면이 퍼지기 전에 불을 끄세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (생칼국수) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Clean the shellfish and separate 생칼국수.",
+      "Simmer the seafood in 900ml water for 5 minutes, then remove it.",
+      "Season the broth and boil the noodles for 4 minutes.",
+      "Return the seafood and add scallions. Stop before the noodles turn soft, as on KBS2 편스토랑 (2024년 3월 8일)."
     ],
     "usOptionName": "Daebudo Seafood Kalguksu Chef Meal Kit",
     "amazonMealkitKeyword": "Daebudo Seafood Kalguksu Kit",
@@ -3902,9 +4677,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 19,
     "difficulty": "보통",
-    "description": "KBS2 편스토랑 (2024.01.19) 화제의 메뉴! 어남선생 류수영의 백종원 숯불 제육덮밥을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.01.19), authentic recreation of Smoky Fire Jeyuk Rice Bowl with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-050-smokyfirejeyukrice.jpg",
+    "description": "2024년 1월 19일 KBS2 편스토랑에서 소개된 메뉴입니다. 돼지앞다리살과 제육양념, 대파를 센 불에 볶아 덮밥을 만듭니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.01.19. Stir-fry pork shoulder with spicy sauce and scallions for a rice bowl.",
+    "imageUrl": "/images/menus/tv-025-smokyfirejeyukrice.jpg",
     "caloriesApprox": 620,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -3942,14 +4717,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(돼지앞다리살)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "돼지앞다리살 1팩은 키친타월로 닦아 얇게 썰고, 제육양념 1팩과 대파 1팩를 준비합니다. 대파는 어슷하게 썹니다.",
+      "팬이 충분히 달궈지면 고기를 올려 중강불에서 3분간 볶아 겉면을 먼저 익힙니다.",
+      "제육양념을 넣고 3분간 졸인 뒤 대파를 마지막 1분에 넣습니다.",
+      "밥 위에 올립니다. 2024년 1월 19일 KBS2 편스토랑 버전은 양념을 타기 직전에 불을 끄는 것이 포인트입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (돼지앞다리살) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Dry and slice 돼지앞다리살. Slice the scallions.",
+      "Sear the pork over medium-high heat for 3 minutes.",
+      "Add the sauce, reduce 3 minutes, and add scallions in the last minute.",
+      "Serve over rice. Turn off the heat before the sauce scorches, as on KBS2 편스토랑 (2024년 1월 19일)."
     ],
     "usOptionName": "Smoky Fire Jeyuk Rice Bowl Chef Meal Kit",
     "amazonMealkitKeyword": "Smoky Fire Jeyuk Rice Bowl Kit",
@@ -3977,9 +4754,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 20,
     "difficulty": "쉬움",
-    "description": "KBS2 편스토랑 (2024.03.15) 화제의 메뉴! 만능 여신 이정현의 밤 티라미수을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.03.15), authentic recreation of Chestnut Tiramisu with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-051-chestnuttiramisu.jpg",
+    "description": "2024년 3월 15일 KBS2 편스토랑에서 소개된 메뉴입니다. 맛밤 퓨레와 크림치즈를 층층이 쌓아 차게 굳히는 디저트입니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.03.15. Layer chestnut puree and cream cheese, then chill it.",
+    "imageUrl": "/images/menus/tv-001-chestnuttiramisu.jpg",
     "caloriesApprox": 420,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -4017,14 +4794,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(CJ 맛밤)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. CJ 맛밤 1팩은 우유 2큰술과 함께 포크로 으깨 밤 퓨레를 만듭니다.",
+      "크림치즈 1팩은 생크림이나 설탕 1작은술과 섞어 밤 퓨레와 절반만 먼저 합칩니다.",
+      "다이제가 있으면 접시 바닥에 부숴 깔고, 크림을 올려 냉장에서 20분 굳힙니다.",
+      "코코아를 뿌리고 남은 밤을 올립니다. 2024년 3월 15일 KBS2 편스토랑에서 보인 높이로 담으면 됩니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (CJ 맛밤) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Mash CJ 맛밤 (1팩) with 2 tbsp milk.",
+      "Beat 크림치즈 (1팩) and fold in half of the chestnut puree.",
+      "Crumble the biscuits on the bottom, add the cream, and chill 20 minutes.",
+      "Dust with cocoa. Plate it the way it appeared on KBS2 편스토랑 (2024년 3월 15일)."
     ],
     "usOptionName": "Chestnut Tiramisu Chef Meal Kit",
     "amazonMealkitKeyword": "Chestnut Tiramisu Kit",
@@ -4052,9 +4831,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 21,
     "difficulty": "보통",
-    "description": "KBS2 편스토랑 (2024.02.02) 화제의 메뉴! 만능 여신 이정현의 들기름 소고기 미역국을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.02.02), authentic recreation of Perilla Oil Seaweed Soup with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-052-perillaoilseaweeds.jpg",
+    "description": "2024년 2월 2일 KBS2 편스토랑에서 소개된 메뉴입니다. 불린 미역과 소고기를 들기름에 볶아 맑게 끓입니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.02.02. Sauté seaweed and beef in perilla oil, then simmer a clear soup.",
+    "imageUrl": "/images/menus/tv-002-perillaoilseaweeds.jpg",
     "caloriesApprox": 390,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -4092,14 +4871,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(건미역)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "건미역 1팩은 물에 10분 불려 손으로 주물러 헹굽니다. 소고기 양지 1팩은 핏물을 닦습니다.",
+      "냄비에 저온압착 들기름를 두르고 소고기를 먼저 볶은 뒤 물기 뺀 미역을 넣어 2분 더 볶습니다.",
+      "물 1L와 국간장 1큰술, 다진 마늘을 넣고 거품을 걷으며 21분 기준으로 10분간 끓입니다.",
+      "파를 올리고 밥과 함께 냅니다. 2024년 2월 2일 KBS2 편스토랑 방송의 들기름 향이 포인트입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (건미역) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Soak 건미역 for 10 minutes and pat 소고기 양지 dry.",
+      "Brown the beef in perilla oil, then fry the seaweed for 2 minutes.",
+      "Add 1L water, soup soy sauce, and garlic. Simmer about 10 minutes.",
+      "Add scallions. The perilla oil is the point of the KBS2 편스토랑 version from 2024년 2월 2일."
     ],
     "usOptionName": "Perilla Oil Seaweed Soup Chef Meal Kit",
     "amazonMealkitKeyword": "Perilla Oil Seaweed Soup Kit",
@@ -4127,9 +4908,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 22,
     "difficulty": "쉬움",
-    "description": "KBS2 편스토랑 (2024.01.05) 화제의 메뉴! 차장금 차예련의 참치 아보카도 비빔밥 롤을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.01.05), authentic recreation of Tuna Avocado Bibimbap Roll with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-053-tunaavocadobibimba.jpg",
+    "description": "2024년 1월 5일 KBS2 편스토랑에서 소개된 메뉴입니다. 참치와 아보카도, 비빔밥 나물을 김밥처럼 말아 한입에 냅니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.01.05. Roll tuna, avocado, and seasoned vegetables like a bibimbap roll.",
+    "imageUrl": "/images/menus/tv-003-tunaavocadobibimba.jpg",
     "caloriesApprox": 450,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -4167,14 +4948,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(횟감용 참치)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "횟감용 참치 1팩은 한입 막대로 썰고, 아보카도 1팩은 슬라이스합니다. 회 등급 생선을 사용합니다.",
+      "비빔밥 나물 1팩은 참기름 몇 방울만 무쳐 물기를 짭니다.",
+      "김 위에 밥을 얇게 펴고 나물, 아보카도, 참치 순서로 올려 단단히 말아 한입 크기로 자릅니다.",
+      "고추장 1작은술과 참기름, 설탕 약간을 섞어 찍어 먹습니다. 2024년 1월 5일 KBS2 편스토랑 플레이팅처럼 단면이 보이게 담으세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (횟감용 참치) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Cut 횟감용 참치 into sticks and slice 아보카도. Use sashimi-grade fish.",
+      "Dress the vegetables with a few drops of sesame oil and drain them.",
+      "Spread rice on gim, add the fillings, roll tightly, and slice.",
+      "Dip in gochujang mixed with sesame oil. Show the cut face, as on KBS2 편스토랑 (2024년 1월 5일)."
     ],
     "usOptionName": "Tuna Avocado Bibimbap Roll Chef Meal Kit",
     "amazonMealkitKeyword": "Tuna Avocado Bibimbap Roll Kit",
@@ -4202,9 +4985,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 23,
     "difficulty": "보통",
-    "description": "KBS2 편스토랑 (2024.05.10) 화제의 메뉴! 차장금 차예련의 랍스터 비스크 링귀니 파스타을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.05.10), authentic recreation of Lobster Bisque Linguine with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-054-lobsterbisquelingu.jpg",
+    "description": "2024년 5월 10일 KBS2 편스토랑에서 소개된 메뉴입니다. 랍스터살과 비스크소스에 링귀니를 말아 크리미한 파스타를 만듭니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.05.10. Toss linguine and lobster in a bisque sauce.",
+    "imageUrl": "/images/menus/tv-004-lobsterbisquelingu.jpg",
     "caloriesApprox": 620,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -4242,14 +5025,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(랍스터살)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 링귀니면 1팩은 소금물에 삶아 면수를 남기고, 랍스터살 1팩은 물기를 뺍니다.",
+      "팬에 올리브유와 다진 마늘을 약불로 1분 볶은 뒤 랍스터를 1분만 데웁니다.",
+      "비스크소스를 넣고 약불에서 2분 데운 다음 면과 면수 2큰술을 넣어 소스가 면에 감기게 섞습니다.",
+      "파슬리와 후추로 마무리합니다. 2024년 5월 10일 KBS2 편스토랑에서처럼 소스를 남기지 말고 면에 붙이세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (랍스터살) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Boil 링귀니면 and save pasta water. Dry 랍스터살.",
+      "Warm garlic in olive oil, then the lobster for 1 minute.",
+      "Add the bisque, warm 2 minutes, and toss with the pasta and 2 tbsp pasta water.",
+      "Finish with parsley and pepper, coating the noodles as on KBS2 편스토랑 (2024년 5월 10일)."
     ],
     "usOptionName": "Lobster Bisque Linguine Chef Meal Kit",
     "amazonMealkitKeyword": "Lobster Bisque Linguine Kit",
@@ -4277,9 +5062,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 24,
     "difficulty": "쉬움",
-    "description": "KBS2 편스토랑 (2024.06.14) 화제의 메뉴! 찬또배기 이찬원의 통새우 바질 쇼마이 딤섬을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.06.14), authentic recreation of Shrimp Basil Shao Mai with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-055-shrimpbasilshaomai.jpg",
+    "description": "2024년 6월 14일 KBS2 편스토랑에서 소개된 메뉴입니다. 통새우와 돼지고기, 바질페스토로 속을 만들어 딤섬피로 빚습니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.06.14. Fill dumpling wrappers with shrimp, pork, and basil pesto.",
+    "imageUrl": "/images/menus/tv-005-shrimpbasilshaomai.jpg",
     "caloriesApprox": 380,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -4317,14 +5102,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(통새우)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 통새우 1팩은 굵게 다지고, 돼지고기 1팩도 다져 볼에 담습니다.",
+      "바질페스토 1큰술, 소금 한 꼬집, 참기름을 넣어 한 방향으로 치대 점성을 만듭니다.",
+      "딤섬피에 속을 올리고 주름을 잡아 찜통에 천을 깔아 중불에서 8분간 찝니다.",
+      "바질페스토를 조금 더 올려 냅니다. 2024년 6월 14일 KBS2 편스토랑 버전은 찜 직후 바로 먹는 것이 포인트입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (통새우) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Chop 통새우 and 돼지고기 coarsely.",
+      "Mix in 1 tbsp basil pesto, a pinch of salt, and sesame oil until sticky.",
+      "Fill wrappers, pleat them, and steam 8 minutes.",
+      "Add a little more pesto. Serve immediately, as on KBS2 편스토랑 (2024년 6월 14일)."
     ],
     "usOptionName": "Shrimp Basil Shao Mai Chef Meal Kit",
     "amazonMealkitKeyword": "Shrimp Basil Shao Mai Kit",
@@ -4352,9 +5139,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 25,
     "difficulty": "보통",
-    "description": "KBS2 편스토랑 (2024.07.05) 화제의 메뉴! 찬또배기 이찬원의 어남선생 25분 만원 갈비찜을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.07.05), authentic recreation of 25-Min Braised Pork Ribs with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-056-25minbraisedporkri.jpg",
+    "description": "2024년 7월 5일 KBS2 편스토랑에서 소개된 메뉴입니다. 돼지갈비를 간장과 굴소스로 짧게 졸여 부드러운 갈비찜을 만듭니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.07.05. Braise pork ribs with soy sauce and oyster sauce.",
+    "imageUrl": "/images/menus/tv-006-25minbraisedporkri.jpg",
     "caloriesApprox": 680,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -4392,14 +5179,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(돼지갈비)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "돼지갈비 1팩은 찬물에 20분 담갔다가 끓는 물에 5분 데쳐 씻습니다.",
+      "양조간장 3큰술, 굴소스 1큰술, 다진 마늘, 올리고당 1큰술, 물 200ml를 갈비와 함께 넣습니다.",
+      "중불에서 끓어오르면 약불로 줄여 20분간 졸입니다. 국물이 줄어들면 물을 50ml만 보충합니다.",
+      "대파와 통깨를 올립니다. 2024년 7월 5일 KBS2 편스토랑에서 말한 대로 젓가락이 들어갈 때까지 끓이세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (돼지갈비) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Soak 돼지갈비 for 20 minutes, blanch 5 minutes, and rinse.",
+      "Add 3 tbsp soy sauce, 1 tbsp oyster sauce, garlic, syrup, and 200ml water.",
+      "Simmer on low for 20 minutes, adding a splash of water if it dries out.",
+      "Finish with scallions. Cook until chopsticks slide in, as shown on KBS2 편스토랑 (2024년 7월 5일)."
     ],
     "usOptionName": "25-Min Braised Pork Ribs Chef Meal Kit",
     "amazonMealkitKeyword": "25-Min Braised Pork Ribs Kit",
@@ -4427,9 +5216,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 26,
     "difficulty": "쉬움",
-    "description": "KBS2 편스토랑 (2024.08.02) 화제의 메뉴! 김재중의 평생 떡볶이 황금비율을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.08.02), authentic recreation of Lifetime Gold Standard Tteokbokki with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-057-lifetimegoldstanda.jpg",
+    "description": "2024년 8월 2일 KBS2 편스토랑에서 소개된 메뉴입니다. 밀떡과 어묵을 고추장 양념에 졸여 분식 떡볶이를 만듭니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.08.02. Simmer rice cakes and fish cakes in a gochujang sauce.",
+    "imageUrl": "/images/menus/tv-007-lifetimegoldstanda.jpg",
     "caloriesApprox": 540,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -4467,14 +5256,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(밀떡)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 밀떡 1팩은 굳었으면 물에 10분 담그고, 부산어묵 1팩은 한입 크기로 썹니다.",
+      "팬에 고추장 2큰술, 설탕 1큰술, 간장 1작은술, 물 150ml를 넣어 끓입니다.",
+      "떡과 어묵을 넣고 중불에서 8분간 저어 양념이 코팅되면 불을 줄입니다.",
+      "대파와 참기름으로 마무리합니다. 2024년 8월 2일 KBS2 편스토랑 비율처럼 국물을 너무 많이 남기지 마세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (밀떡) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Soak 밀떡 if firm and cut 부산어묵.",
+      "Boil 2 tbsp gochujang, 1 tbsp sugar, 1 tsp soy sauce, and 150ml water.",
+      "Add the rice cakes and fish cakes and simmer 8 minutes.",
+      "Finish with scallion and sesame oil. Keep the sauce tight, like the 2024년 8월 2일 KBS2 편스토랑 version."
     ],
     "usOptionName": "Lifetime Gold Standard Tteokbokki Chef Meal Kit",
     "amazonMealkitKeyword": "Lifetime Gold Standard Tteokbokki Kit",
@@ -4502,9 +5293,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 27,
     "difficulty": "보통",
-    "description": "유튜브 성시경 먹을텐데 (2024.02.15) 화제의 메뉴! 성시경 추천 노포의 갈아만든배 특제 닭갈비을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 유튜브 성시경 먹을텐데 (2024.02.15), authentic recreation of Crushed Pear Marinated Dakgalbi with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-058-crushedpearmarinat.jpg",
+    "description": "2024년 2월 15일 유튜브 성시경 먹을텐데에서 소개된 메뉴입니다. 닭다리살을 배즙과 양념에 버무려 양배추와 함께 볶습니다.",
+    "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2024.02.15. Marinate chicken thighs with pear juice and stir-fry them with cabbage.",
+    "imageUrl": "/images/menus/tv-008-crushedpearmarinat.jpg",
     "caloriesApprox": 610,
     "tvFeature": {
       "showName": "유튜브 성시경 먹을텐데",
@@ -4542,14 +5333,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(닭다리살)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "닭다리살 1팩은 한입 크기로 썰고, 갈아만든배 1팩 반 컵과 간장 2큰술, 고춧가루 1큰술, 다진 마늘에 10분간 재웁니다.",
+      "양배추 1팩은 한입 크기로 찢어 둡니다.",
+      "달군 팬에 닭을 먼저 5분간 볶아 국물이 줄면 양배추를 넣고 4분 더 볶습니다.",
+      "참기름을 두르고 밥이나 떡과 함께 냅니다. 2024년 2월 15일 유튜브 성시경 먹을텐데에서는 배의 단맛으로 매운맛을 누르는 것이 핵심입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (닭다리살) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Cut 닭다리살 and marinate it for 10 minutes with pear juice, soy sauce, gochugaru, and garlic.",
+      "Tear 양배추 into bite-size pieces.",
+      "Fry the chicken 5 minutes, then the cabbage 4 minutes.",
+      "Finish with sesame oil. The pear sweetness is the point of the 유튜브 성시경 먹을텐데 dish from 2024년 2월 15일."
     ],
     "usOptionName": "Crushed Pear Marinated Dakgalbi Chef Meal Kit",
     "amazonMealkitKeyword": "Crushed Pear Marinated Dakgalbi Kit",
@@ -4577,9 +5370,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 28,
     "difficulty": "쉬움",
-    "description": "유튜브 성시경 먹을텐데 (2024.06.20) 화제의 메뉴! 성시경 추천 노포의 바질페스토 순대볶음을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 유튜브 성시경 먹을텐데 (2024.06.20), authentic recreation of Basil Pesto Sundae Stir-fry with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-059-basilpestosundaest.jpg",
+    "description": "2024년 6월 20일 유튜브 성시경 먹을텐데에서 소개된 메뉴입니다. 찰순대를 바질페스토와 방울토마토에 볶아 기름진 순대볶음을 만듭니다.",
+    "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2024.06.20. Stir-fry Korean blood sausage with basil pesto and cherry tomatoes.",
+    "imageUrl": "/images/menus/tv-009-basilpestosundaest.jpg",
     "caloriesApprox": 480,
     "tvFeature": {
       "showName": "유튜브 성시경 먹을텐데",
@@ -4617,14 +5410,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(찰순대)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "찰순대 1팩은 어슷하게 썰고, 방울토마토 1팩은 반으로 가릅니다.",
+      "팬에 순대를 중불에서 3분간 볶아 겉면을 데운 뒤 바질페스토를 1.5큰술 넣습니다.",
+      "방울토마토를 넣고 2분간 더 볶아 토마토 수분이 페스토와 섞이게 합니다.",
+      "후추를 갈아 바로 먹습니다. 2024년 6월 20일 유튜브 성시경 먹을텐데 버전은 고추장 대신 바질 향이 앞섭니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (찰순대) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Slice 찰순대 on the bias and halve 방울토마토.",
+      "Warm the sausage for 3 minutes, then add 1.5 tbsp pesto.",
+      "Add the tomatoes and cook 2 minutes more.",
+      "Finish with pepper. This 2024년 6월 20일 유튜브 성시경 먹을텐데 version leads with basil instead of gochujang."
     ],
     "usOptionName": "Basil Pesto Sundae Stir-fry Chef Meal Kit",
     "amazonMealkitKeyword": "Basil Pesto Sundae Stir-fry Kit",
@@ -4652,9 +5447,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 29,
     "difficulty": "보통",
-    "description": "유튜브 성시경 먹을텐데 (2023.11.20) 화제의 메뉴! 성시경 추천 노포의 명란 노른자 크림 파스타을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 유튜브 성시경 먹을텐데 (2023.11.20), authentic recreation of Pollock Roe Egg Cream Pasta with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-060-pollockroeeggcream.jpg",
+    "description": "2023년 11월 20일 유튜브 성시경 먹을텐데에서 소개된 메뉴입니다. 저염 명란과 생크림으로 스파게티를 버무리고 노른자를 올립니다.",
+    "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2023.11.20. Toss spaghetti with salted pollock roe and cream, then top it with an egg yolk.",
+    "imageUrl": "/images/menus/tv-010-pollockroeeggcream.jpg",
     "caloriesApprox": 580,
     "tvFeature": {
       "showName": "유튜브 성시경 먹을텐데",
@@ -4692,14 +5487,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(저염백명란)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "스파게티면 1팩은 소금물에 삶아 면수를 남기고, 저염백명란 1팩은 송송 썹니다.",
+      "팬에 생크림를 약불로 1분 데운 뒤 명란의 절반을 넣어 풀습니다. 강불이면 알이 텁텁해집니다.",
+      "불을 끄고 면과 면수를 넣어 섞은 다음 나머지 명란을 올려 알갱이를 살립니다.",
+      "계란 노른자와 김, 후추를 올립니다. 2023년 11월 20일 유튜브 성시경 먹을텐데처럼 노른자는 비비기 직전에 터뜨리세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (저염백명란) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Boil 스파게티면 and chop 저염백명란.",
+      "Warm the cream on low and dissolve half the roe. Do not use high heat.",
+      "Off the heat, toss the pasta and fold in the remaining roe.",
+      "Top with an egg yolk, gim, and pepper, as on 유튜브 성시경 먹을텐데 (2023년 11월 20일)."
     ],
     "usOptionName": "Pollock Roe Egg Cream Pasta Chef Meal Kit",
     "amazonMealkitKeyword": "Pollock Roe Egg Cream Pasta Kit",
@@ -4727,9 +5524,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 10,
     "difficulty": "쉬움",
-    "description": "유튜브 성시경 먹을텐데 (2023.03.07) 화제의 메뉴! 성시경 추천 노포의 차돌박이 부추 숙주찜을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 유튜브 성시경 먹을텐데 (2023.03.07), authentic recreation of Steamed Beef Brisket & Chives with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-061-steamedbeefbrisket.jpg",
+    "description": "2023년 3월 7일 유튜브 성시경 먹을텐데에서 소개된 메뉴입니다. 차돌박이를 부추, 숙주와 짧게 쪄 폰즈소스를 곁들입니다.",
+    "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2023.03.07. Steam brisket briefly with chives and bean sprouts, then serve ponzu.",
+    "imageUrl": "/images/menus/tv-011-steamedbeefbrisket.jpg",
     "caloriesApprox": 410,
     "tvFeature": {
       "showName": "유튜브 성시경 먹을텐데",
@@ -4767,14 +5564,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(차돌박이)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 차돌박이 1팩은 겹친 조각을 떼고, 영양부추 1팩은 4cm로 썹니다. 숙주가 있으면 씻어 둡니다.",
+      "달군 팬에 차돌박이를 깔고 그 위에 부추와 숙주를 올립니다.",
+      "뚜껑을 덮고 중불에서 2분만 쪄 차돌 기름이 채소에 배게 합니다. 더 찌면 고기가 질겨집니다.",
+      "폰즈소스를 곁들여 바로 먹습니다. 2023년 3월 7일 유튜브 성시경 먹을텐데의 핵심은 짧은 찜 시간입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (차돌박이) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Separate 차돌박이 and cut 영양부추. Rinse bean sprouts if you have them.",
+      "Lay the beef in a hot pan and pile the greens on top.",
+      "Cover and steam 2 minutes only.",
+      "Serve with the ponzu. The short steam is the point of the 2023년 3월 7일 유튜브 성시경 먹을텐데 dish."
     ],
     "usOptionName": "Steamed Beef Brisket & Chives Chef Meal Kit",
     "amazonMealkitKeyword": "Steamed Beef Brisket & Chives Kit",
@@ -4802,9 +5601,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 11,
     "difficulty": "보통",
-    "description": "유튜브 성시경 먹을텐데 (2024.01.10) 화제의 메뉴! 성시경 추천 노포의 대전 원조 두부두루치기을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 유튜브 성시경 먹을텐데 (2024.01.10), authentic recreation of Spicy Tofu Duruchigi with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-062-spicytofuduruchigi.jpg",
+    "description": "2024년 1월 10일 유튜브 성시경 먹을텐데에서 소개된 메뉴입니다. 손두부를 매콤한 양념에 부수고 칼국수사리를 넣어 국물 있게 끓입니다.",
+    "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2024.01.10. Break soft tofu into a spicy sauce and finish with knife-cut noodles.",
+    "imageUrl": "/images/menus/tv-012-spicytofuduruchigi.jpg",
     "caloriesApprox": 490,
     "tvFeature": {
       "showName": "유튜브 성시경 먹을텐데",
@@ -4842,14 +5641,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(손두부)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 손두부 1팩은 큼직하게 썰어 두고, 고춧가루양념 1팩은 물 200ml에 풉니다.",
+      "냄비에 양념 국물을 끓인 뒤 두부를 넣고 중불에서 5분간 끓이며 숟가락으로 일부만 부숩니다.",
+      "칼국수사리를 넣고 3분간 더 끓여 면이 양념을 먹게 합니다.",
+      "대파와 계란을 올리면 밥반찬이자 면요리가 됩니다. 2024년 1월 10일 유튜브 성시경 먹을텐데에서는 두부를 완전히 으깨지 않는 것이 포인트입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (손두부) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Cut 손두부 into large pieces and dissolve 고춧가루양념 in 200ml water.",
+      "Boil the sauce, add the tofu, and simmer 5 minutes, breaking only some of it.",
+      "Add the noodles and cook 3 minutes more.",
+      "Finish with scallion and egg. Leave some tofu pieces intact, as on 유튜브 성시경 먹을텐데 (2024년 1월 10일)."
     ],
     "usOptionName": "Spicy Tofu Duruchigi Chef Meal Kit",
     "amazonMealkitKeyword": "Spicy Tofu Duruchigi Kit",
@@ -4877,9 +5678,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 12,
     "difficulty": "쉬움",
-    "description": "tvN 백패커 2 (2024.07.14) 화제의 메뉴! 백종원 출장단의 약수동 명품 순대국을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on tvN 백패커 2 (2024.07.14), authentic recreation of Traditional Pork Soup with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-063-traditionalporksou.jpg",
+    "description": "2024년 7월 14일 tvN 백패커 2에서 소개된 메뉴입니다. 돈골육수에 머릿고기와 찰순대를 데워 순대국을 만듭니다.",
+    "descriptionEn": "From tvN 백패커 2 on 2024.07.14. Heat pork-bone broth with head meat and blood sausage.",
+    "imageUrl": "/images/menus/tv-013-traditionalporksou.jpg",
     "caloriesApprox": 590,
     "tvFeature": {
       "showName": "tvN 백패커 2",
@@ -4917,14 +5718,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(돈골육수)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "돈골육수 1팩은 냄비에 붓고, 머릿고기 1팩과 찰순대 1팩은 한입 크기로 썹니다.",
+      "육수를 중불에서 끓여 거품을 걷은 뒤 머릿고기를 넣고 5분간 데웁니다.",
+      "순대는 마지막 3분에만 넣어 껍질이 터지지 않게 합니다.",
+      "새우젓이나 들깨가루, 대파를 올려 밥과 함께 먹습니다. 2024년 7월 14일 tvN 백패커 2 국물은 뽀얗게 유지하는 것이 중요합니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (돈골육수) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Pour 돈골육수 into a pot and slice 머릿고기 and 찰순대.",
+      "Simmer the broth, skim it, and warm the meat for 5 minutes.",
+      "Add the sausage for only the last 3 minutes.",
+      "Serve with shrimp sauce or perilla powder and scallions. Keep the broth milky, as on tvN 백패커 2 (2024년 7월 14일)."
     ],
     "usOptionName": "Traditional Pork Soup Chef Meal Kit",
     "amazonMealkitKeyword": "Traditional Pork Soup Kit",
@@ -4952,9 +5755,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 13,
     "difficulty": "보통",
-    "description": "tvN 백패커 2 (2024.08.18) 화제의 메뉴! 백종원 출장단의 을지로 노포 감자탕을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on tvN 백패커 2 (2024.08.18), authentic recreation of Euljiro Pork Bone Stew with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-064-euljiroporkboneste.jpg",
+    "description": "2024년 8월 18일 tvN 백패커 2에서 소개된 메뉴입니다. 돼지등뼈와 우거지, 통감자를 얼큰하게 끓입니다.",
+    "descriptionEn": "From tvN 백패커 2 on 2024.08.18. Simmer pork bones with wilted napa and whole potatoes in a spicy broth.",
+    "imageUrl": "/images/menus/tv-014-euljiroporkboneste.jpg",
     "caloriesApprox": 640,
     "tvFeature": {
       "showName": "tvN 백패커 2",
@@ -4992,14 +5795,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(돼지등뼈)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 돼지등뼈 1팩은 찬물에 30분 담갔다가 한 번 데쳐 씻습니다. 통감자 1팩은 반으로 자르고, 삶은우거지 1팩은 물기를 짭니다.",
+      "냄비에 등뼈가 잠길 물을 붓고 된장 1큰술, 고춧가루 1큰술, 다진 마늘을 넣습니다.",
+      "중불에서 20분 끓인 뒤 감자와 우거지를 넣고 10분 더 끓입니다. 이미 익힌 등뼈 제품이면 전체 시간을 13분에 맞춥니다.",
+      "대파와 쑥갓을 올립니다. 2024년 8월 18일 tvN 백패커 2처럼 국물을 한 번 걷어 내고 간을 보세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (돼지등뼈) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Soak 돼지등뼈, blanch it, halve the potatoes, and drain the greens.",
+      "Cover the bones with water, doenjang, gochugaru, and garlic.",
+      "Simmer 20 minutes, then add potatoes and greens for 10 minutes. Shorten this if the bones are pre-cooked.",
+      "Finish with scallions. Skim once before seasoning, as on tvN 백패커 2 (2024년 8월 18일)."
     ],
     "usOptionName": "Euljiro Pork Bone Stew Chef Meal Kit",
     "amazonMealkitKeyword": "Euljiro Pork Bone Stew Kit",
@@ -5027,9 +5832,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 14,
     "difficulty": "쉬움",
-    "description": "tvN 백패커 2 (2024.09.01) 화제의 메뉴! 백종원 출장단의 속초 항아리 활어 물회을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on tvN 백패커 2 (2024.09.01), authentic recreation of Sokcho Sashimi Mulhoe with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-065-sokchosashimimulho.jpg",
+    "description": "2024년 9월 1일 tvN 백패커 2에서 소개된 메뉴입니다. 모둠 활어회를 살얼음 육수와 소면에 말아 물회를 만듭니다.",
+    "descriptionEn": "From tvN 백패커 2 on 2024.09.01. Serve mixed raw fish in ice-cold broth with thin noodles.",
+    "imageUrl": "/images/menus/tv-015-sokchosashimimulho.jpg",
     "caloriesApprox": 380,
     "tvFeature": {
       "showName": "tvN 백패커 2",
@@ -5067,14 +5872,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(모둠활어회)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "모둠활어회 1팩은 키친타월로 닦아 한입 크기로 두고 냉장고에 다시 넣습니다. 회 등급만 사용합니다.",
+      "살얼음물회육수 1팩은 얼음과 함께 아주 차갑게 유지하고, 소면 1팩은 삶아 찬물에 헹굽니다.",
+      "그릇에 소면과 회를 담고 육수를 부어 고추장 1작은술, 식초, 설탕으로 간을 맞춥니다.",
+      "오이채와 참깨를 올립니다. 2024년 9월 1일 tvN 백패커 2처럼 회를 미리 육수에 담가 두지 마세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (모둠활어회) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Pat 모둠활어회 dry, cut it, and keep it cold. Use sashimi-grade fish only.",
+      "Keep 살얼음물회육수 ice-cold and rinse cooked 소면 in cold water.",
+      "Combine noodles and fish, pour over the broth, and season with a little gochujang, vinegar, and sugar.",
+      "Add cucumber and sesame. Do not soak the fish ahead of time, as stressed on tvN 백패커 2 (2024년 9월 1일)."
     ],
     "usOptionName": "Sokcho Sashimi Mulhoe Chef Meal Kit",
     "amazonMealkitKeyword": "Sokcho Sashimi Mulhoe Kit",
@@ -5102,9 +5909,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "보통",
-    "description": "MBC 전지적 참견 시점 (2023.05.27) 화제의 메뉴! 이영자 미식회의 꽃게액젓 파김치 차돌삼합을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on MBC 전지적 참견 시점 (2023.05.27), authentic recreation of Scallion Kimchi Beef Brisket with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-066-scallionkimchibeef.jpg",
+    "description": "2023년 5월 27일 MBC 전지적 참견 시점에서 소개된 메뉴입니다. 쪽파김치를 꽃게액젓으로 무치고 차돌박이와 함께 구워 삼합으로 냅니다.",
+    "descriptionEn": "From MBC 전지적 참견 시점 on 2023.05.27. Season scallion kimchi with crab sauce and serve it with seared brisket.",
+    "imageUrl": "/images/menus/tv-016-scallionkimchibeef.jpg",
     "caloriesApprox": 580,
     "tvFeature": {
       "showName": "MBC 전지적 참견 시점",
@@ -5142,14 +5949,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(쪽파)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 쪽파 1팩은 4cm로 썰고, 꽃게액젓 1팩 1큰술과 고춧가루 1작은술을 넣어 가볍게 무칩니다.",
+      "차돌박이 1팩은 달군 팬에 겹치지 않게 올려 앞뒤로 30초씩 굽습니다.",
+      "접시에 차돌, 파김치, 그리고 쌈장이 있으면 함께 담습니다.",
+      "뜨거울 때 싸 먹습니다. 2023년 5월 27일 MBC 전지적 참견 시점의 포인트는 꽃게액젓의 감칠맛입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (쪽파) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Cut 쪽파 and toss it with 1 tbsp crab sauce and 1 tsp gochugaru.",
+      "Sear 차돌박이 for 30 seconds per side.",
+      "Plate the beef with the kimchi and ssamjang if you have it.",
+      "Eat it hot. The crab sauce is the point of the 2023년 5월 27일 MBC 전지적 참견 시점 dish."
     ],
     "usOptionName": "Scallion Kimchi Beef Brisket Chef Meal Kit",
     "amazonMealkitKeyword": "Scallion Kimchi Beef Brisket Kit",
@@ -5177,9 +5986,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 16,
     "difficulty": "쉬움",
-    "description": "MBC 전지적 참견 시점 (2023.04.15) 화제의 메뉴! 이영자 미식회의 안성휴게소 소떡소떡을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on MBC 전지적 참견 시점 (2023.04.15), authentic recreation of Iconic So-tteok Skewers with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-067-iconicsotteokskewe.jpg",
+    "description": "2023년 4월 15일 MBC 전지적 참견 시점에서 소개된 메뉴입니다. 소시지와 떡 꼬치를 양념치킨소스에 발라 구웁니다. 이영자 미식회 안성휴게소 원조 소떡소떡 편.",
+    "descriptionEn": "From MBC 전지적 참견 시점 on 2023.04.15. Grill sausage-and-rice-cake skewers and brush them with spicy chicken sauce.",
+    "imageUrl": "/images/menus/tv-017-iconicsotteokskewe.jpg",
     "caloriesApprox": 420,
     "tvFeature": {
       "showName": "MBC 전지적 참견 시점",
@@ -5209,14 +6018,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(소떡소떡꼬치)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 소떡소떡꼬치 1팩은 포장을 벗기고, 양념치킨소스 1팩은 볼에 덜어 둡니다.",
+      "마른 팬이나 에어프라이어 180도에서 꼬치를 4분간 돌려 가며 데웁니다.",
+      "양념소스를 바르고 1분만 더 구워 소스만 코팅합니다. 소스를 처음부터 부으면 눌어붙습니다.",
+      "접시에 담고 남은 소스를 찍게 합니다. 2023년 4월 15일 MBC 전지적 참견 시점처럼 겉만 번들거리면 됩니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (소떡소떡꼬치) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Unwrap 소떡소떡꼬치 and set aside 양념치킨소스.",
+      "Heat the skewers in a dry pan or a 180°C air fryer for 4 minutes.",
+      "Brush on the sauce and cook 1 minute more. Do not pour the sauce in at the start.",
+      "Serve with extra sauce. A light glaze is what MBC 전지적 참견 시점 showed on 2023년 4월 15일."
     ],
     "usOptionName": "Iconic So-tteok Skewers Chef Meal Kit",
     "amazonMealkitKeyword": "Iconic So-tteok Skewers Kit",
@@ -5244,9 +6055,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 17,
     "difficulty": "보통",
-    "description": "MBC 나 혼자 산다 (2022.06.10) 화제의 메뉴! 박나래 나래바의 신포시장 눈꽃 온센텐동을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on MBC 나 혼자 산다 (2022.06.10), authentic recreation of Crispy Tempura Tendon with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-068-crispytempuratendo.jpg",
+    "description": "2022년 6월 10일 MBC 나 혼자 산다에서 소개된 메뉴입니다. 모둠튀김을 데워 타레소스를 바르고 온천계란, 밥과 함께 덮밥으로 냅니다.",
+    "descriptionEn": "From MBC 나 혼자 산다 on 2022.06.10. Reheat mixed tempura, glaze it with tare, and serve it over rice with an onsen egg.",
+    "imageUrl": "/images/menus/tv-018-crispytempuratendo.jpg",
     "caloriesApprox": 670,
     "tvFeature": {
       "showName": "MBC 나 혼자 산다",
@@ -5284,14 +6095,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(모둠튀김)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 모둠튀김 1팩은 에어프라이어 180도에서 4분간 데워 튀김옷을 살립니다.",
+      "타레소스 1팩은 약불에서 30초만 데워 튀김에 바릅니다. 소스에 오래 담그지 않습니다.",
+      "밥 위에 튀김을 올리고 온천계란를 곁들입니다.",
+      "김가루와 쪽파를 뿌립니다. 2022년 6월 10일 MBC 나 혼자 산다의 눈꽃 텐동은 튀김을 소스에 익히지 않는 것이 핵심입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (모둠튀김) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Reheat 모둠튀김 in a 180°C air fryer for 4 minutes.",
+      "Warm 타레소스 for 30 seconds and brush it on. Do not soak the tempura.",
+      "Pile it on rice and add 온천계란.",
+      "Finish with gim and scallion. Keep the crust crisp, as on MBC 나 혼자 산다 (2022년 6월 10일)."
     ],
     "usOptionName": "Crispy Tempura Tendon Chef Meal Kit",
     "amazonMealkitKeyword": "Crispy Tempura Tendon Kit",
@@ -5319,9 +6132,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 18,
     "difficulty": "쉬움",
-    "description": "MBC 나 혼자 산다 (2022.11.04) 화제의 메뉴! 샤이니 키의 포방터 연돈식 치즈돈카츠을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on MBC 나 혼자 산다 (2022.11.04), authentic recreation of Molten Cheese Tonkatsu with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-069-moltencheesetonkat.jpg",
+    "description": "2022년 11월 4일 MBC 나 혼자 산다에서 소개된 메뉴입니다. 통모짜렐라를 넣은 돼지등심 커틀릿을 바삭하게 튀겨 돈까스소스와 냅니다.",
+    "descriptionEn": "From MBC 나 혼자 산다 on 2022.11.04. Fry a mozzarella-stuffed pork cutlet and serve it with tonkatsu sauce.",
+    "imageUrl": "/images/menus/tv-019-moltencheesetonkat.jpg",
     "caloriesApprox": 710,
     "tvFeature": {
       "showName": "MBC 나 혼자 산다",
@@ -5359,14 +6172,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(통모짜치즈)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 돼지등심 1팩은 포를 떠 가운데에 통모짜치즈를 넣고 가장자리를 꼬치로 여밉니다.",
+      "밀가루, 계란물, 빵가루 순서로 옷을 입혀 10분 냉장합니다.",
+      "170도 기름에서 4분간 튀긴 뒤 건져 1분 쉬었다가 180도에서 1분 더 튀깁니다.",
+      "돈까스소스를 곁들여 바로 자릅니다. 2022년 11월 4일 MBC 나 혼자 산다처럼 치즈가 흘러나올 때 썰어야 합니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (통모짜치즈) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Butterfly 돼지등심, tuck 통모짜치즈 inside, and seal the edge.",
+      "Coat with flour, egg, and breadcrumbs, then chill 10 minutes.",
+      "Fry at 170°C for 4 minutes, rest 1 minute, then fry 1 minute at 180°C.",
+      "Slice it while the cheese is molten and serve with the sauce, as on MBC 나 혼자 산다 (2022년 11월 4일)."
     ],
     "usOptionName": "Molten Cheese Tonkatsu Chef Meal Kit",
     "amazonMealkitKeyword": "Molten Cheese Tonkatsu Kit",
@@ -5394,9 +6209,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 19,
     "difficulty": "보통",
-    "description": "MBC 나 혼자 산다 (2023.12.15) 화제의 메뉴! 코드 쿤스트의 얼그레이 하이볼 & 구운 브리치즈을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on MBC 나 혼자 산다 (2023.12.15), authentic recreation of Earl Grey Highball & Baked Brie with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-070-earlgreyhighballba.jpg",
+    "description": "2023년 12월 15일 MBC 나 혼자 산다에서 소개된 메뉴입니다. 브리치즈를 구워 얼그레이 하이볼과 함께 냅니다.",
+    "descriptionEn": "From MBC 나 혼자 산다 on 2023.12.15. Bake brie and serve it with an earl-grey highball.",
+    "imageUrl": "/images/menus/tv-020-earlgreyhighballba.jpg",
     "caloriesApprox": 350,
     "tvFeature": {
       "showName": "MBC 나 혼자 산다",
@@ -5434,14 +6249,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(얼그레이시럽)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 브리치즈 1팩은 윗면을 십자로 칼집 내고 180도 오븐에서 8분간 구워 속이 녹게 합니다.",
+      "얼그레이시럽 1팩 30ml와 토닉워터 1팩, 얼음을 잔에 넣어 가볍게 섞습니다. 저어서 탄산을 빼지 않습니다.",
+      "치즈 옆에 크래커나 바게트를 두고, 하이볼은 따로 따릅니다.",
+      "치즈가 식기 전에 먹습니다. 2023년 12월 15일 MBC 나 혼자 산다의 조합은 따뜻한 치즈와 차가운 잔입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (얼그레이시럽) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Score 브리치즈 and bake it at 180°C for 8 minutes until soft.",
+      "Build the highball with 30ml syrup, tonic, and ice. Do not stir out the bubbles.",
+      "Serve crackers beside the cheese and keep the drink separate.",
+      "Eat the cheese warm. The 2023년 12월 15일 MBC 나 혼자 산다 contrast is hot cheese and a cold glass."
     ],
     "usOptionName": "Earl Grey Highball & Baked Brie Chef Meal Kit",
     "amazonMealkitKeyword": "Earl Grey Highball & Baked Brie Kit",
@@ -5469,9 +6286,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 20,
     "difficulty": "쉬움",
-    "description": "tvN 줄 서는 식당 2 (2024.03.04) 화제의 메뉴! 줄식당 핫플의 해장 순두부 열라면을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on tvN 줄 서는 식당 2 (2024.03.04), authentic recreation of Silken Tofu Spicy Yeol Ramen with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-071-silkentofuspicyyeo.jpg",
+    "description": "2024년 3월 4일 tvN 줄 서는 식당 2에서 소개된 메뉴입니다. 열라면 국물에 순두부와 계란을 넣어 해장 라멘처럼 끓입니다.",
+    "descriptionEn": "From tvN 줄 서는 식당 2 on 2024.03.04. Simmer spicy ramen with silken tofu and an egg.",
+    "imageUrl": "/images/menus/asian-0001-richtonkotsuchas.jpg",
     "caloriesApprox": 460,
     "tvFeature": {
       "showName": "tvN 줄 서는 식당 2",
@@ -5517,14 +6334,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(열라면)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "열라면 1팩의 면과 스프를 분리하고, 순두부 1팩은 큰 숟가락으로 뜹니다.",
+      "물 500ml를 끓여 스프와 순두부를 먼저 넣고 2분간 끓입니다.",
+      "면과 계란를 넣고 면 포장 시간만큼 끓입니다. {d}는 마지막에 갈아서 향을 냅니다.",
+      "파를 올립니다. 2024년 3월 4일 tvN 줄 서는 식당 2처럼 순두부는 면보다 먼저 넣어 국물을 부드럽게 하세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (열라면) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Separate the noodles and soup powder. Spoon 순두부.",
+      "Boil 500ml water with the powder and tofu for 2 minutes.",
+      "Add the noodles and egg for the package time, then grind pepper at the end.",
+      "Add scallions. Put the tofu in before the noodles, as on tvN 줄 서는 식당 2 (2024년 3월 4일)."
     ],
     "usOptionName": "Silken Tofu Spicy Yeol Ramen Chef Meal Kit",
     "amazonMealkitKeyword": "Silken Tofu Spicy Yeol Ramen Kit",
@@ -5552,9 +6371,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 21,
     "difficulty": "보통",
-    "description": "tvN 줄 서는 식당 2 (2024.04.15) 화제의 메뉴! 줄식당 핫플의 군고구마 밤 크림스프을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on tvN 줄 서는 식당 2 (2024.04.15), authentic recreation of Sweet Potato Chestnut Soup with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-072-sweetpotatochestnu.jpg",
+    "description": "2024년 4월 15일 tvN 줄 서는 식당 2에서 소개된 메뉴입니다. 꿀고구마와 맛밤을 우유에 갈아 크림수프를 만듭니다.",
+    "descriptionEn": "From tvN 줄 서는 식당 2 on 2024.04.15. Blend sweet potato and chestnuts with milk into a cream soup.",
+    "imageUrl": "/images/menus/tv-022-sweetpotatochestnu.jpg",
     "caloriesApprox": 290,
     "tvFeature": {
       "showName": "tvN 줄 서는 식당 2",
@@ -5592,14 +6411,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(꿀고구마)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 꿀고구마 1팩은 전자레인지에 5분 쪄 껍질을 벗기고, CJ맛밤 1팩은 잘게 썹니다.",
+      "냄비에 고구마, 밤, 신선우유 1팩를 넣고 중불에서 5분간 끓입니다.",
+      "핸드블렌더로 곱게 간 뒤 농도에 따라 우유를 2큰술씩 더합니다. 덩어리가 남으면 한 번 더 갑니다.",
+      "소금 한 꼬집과 후추로 맞추고 밤 조각을 올립니다. 2024년 4월 15일 tvN 줄 서는 식당 2처럼 걸쭉하게 내는 수프입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (꿀고구마) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Microwave 꿀고구마 for 5 minutes, peel it, and chop CJ맛밤.",
+      "Simmer the potato, chestnuts, and milk for 5 minutes.",
+      "Blend until smooth and loosen with milk 2 tbsp at a time.",
+      "Season with salt and pepper. Keep it thick, as served on tvN 줄 서는 식당 2 (2024년 4월 15일)."
     ],
     "usOptionName": "Sweet Potato Chestnut Soup Chef Meal Kit",
     "amazonMealkitKeyword": "Sweet Potato Chestnut Soup Kit",
@@ -5627,9 +6448,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 22,
     "difficulty": "쉬움",
-    "description": "SBS 백종원의 골목식당 (2018.08.10) 화제의 메뉴! 백종원 솔루션의 짚불 훈연 우대갈비을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on SBS 백종원의 골목식당 (2018.08.10), authentic recreation of Smoked Beef Short Ribs with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-073-smokedbeefshortrib.jpg",
+    "description": "2018년 8월 10일 SBS 백종원의 골목식당에서 소개된 메뉴입니다. 우대갈비에 훈연소스를 발라 겉면을 지지고 양파절임을 곁들입니다.",
+    "descriptionEn": "From SBS 백종원의 골목식당 on 2018.08.10. Glaze beef short ribs with smoke sauce and serve pickled onions.",
+    "imageUrl": "/images/menus/tv-023-smokedbeefshortrib.jpg",
     "caloriesApprox": 750,
     "tvFeature": {
       "showName": "SBS 백종원의 골목식당",
@@ -5667,14 +6488,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(우대갈비)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 우대갈비 1팩은 상온에 15분 두고 물기를 닦습니다. 훈연소스와 양파절임는 준비합니다.",
+      "갈비에 소금과 후추를 하고 달군 팬에서 앞뒤로 3분씩 색을 냅니다.",
+      "훈연소스를 발라 약불에서 2분간 코팅한 뒤 호일로 덮어 5분 휴식합니다.",
+      "결 반대로 썰어 양파절임과 함께 냅니다. 2018년 8월 10일 SBS 백종원의 골목식당의 향은 소스보다 고기 겉면의 굽기에서 나옵니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (우대갈비) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Rest 우대갈비 for 15 minutes and pat it dry.",
+      "Season and sear 3 minutes per side.",
+      "Brush on the smoke sauce, cook 2 minutes on low, then rest 5 minutes under foil.",
+      "Slice against the grain and serve with pickled onions. The sear matters more than the sauce, as on SBS 백종원의 골목식당 (2018년 8월 10일)."
     ],
     "usOptionName": "Smoked Beef Short Ribs Chef Meal Kit",
     "amazonMealkitKeyword": "Smoked Beef Short Ribs Kit",
@@ -5702,9 +6525,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 23,
     "difficulty": "보통",
-    "description": "SBS 백종원의 골목식당 (2019.01.02) 화제의 메뉴! 백종원 극찬의 대부도 해물 손칼국수을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on SBS 백종원의 골목식당 (2019.01.02), authentic recreation of Daebudo Seafood Kalguksu with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-074-daebudoseafoodkalg.jpg",
+    "description": "2019년 1월 2일 SBS 백종원의 골목식당에서 소개된 메뉴입니다. 생칼국수를 가리비, 바지락, 새우로 우려낸 국물에 넣습니다.",
+    "descriptionEn": "From SBS 백종원의 골목식당 on 2019.01.02. Simmer fresh knife-cut noodles in a broth built from scallops, clams, and shrimp.",
+    "imageUrl": "/images/menus/tv-024-daebudoseafoodkalg.jpg",
     "caloriesApprox": 520,
     "tvFeature": {
       "showName": "SBS 백종원의 골목식당",
@@ -5750,14 +6573,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(생칼국수)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "가리비 1팩, 바지락 1팩, 새우가 있으면 해감한 뒤 물기를 뺍니다. 생칼국수 1팩은 채반에 펼칩니다.",
+      "냄비에 물 900ml와 해물을 넣고 중불에서 5분간 끓여 국물을 만든 뒤 해물은 건집니다.",
+      "국물에 국간장 1큰술과 다진 마늘을 넣고 칼국수를 넣어 4분간 끓입니다.",
+      "건져 둔 해물과 대파를 다시 올립니다. 2019년 1월 2일 SBS 백종원의 골목식당처럼 면이 퍼지기 전에 불을 끄세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (생칼국수) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Clean the shellfish and separate 생칼국수.",
+      "Simmer the seafood in 900ml water for 5 minutes, then remove it.",
+      "Season the broth and boil the noodles for 4 minutes.",
+      "Return the seafood and add scallions. Stop before the noodles turn soft, as on SBS 백종원의 골목식당 (2019년 1월 2일)."
     ],
     "usOptionName": "Daebudo Seafood Kalguksu Chef Meal Kit",
     "amazonMealkitKeyword": "Daebudo Seafood Kalguksu Kit",
@@ -5785,9 +6610,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 24,
     "difficulty": "쉬움",
-    "description": "넷플릭스 흑백요리사 (2024.10.01) 화제의 메뉴! 나폴리 맛피아의 백종원 숯불 제육덮밥을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.10.01), authentic recreation of Smoky Fire Jeyuk Rice Bowl with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-075-smokyfirejeyukrice.jpg",
+    "description": "2024년 10월 1일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 돼지앞다리살과 제육양념, 대파를 센 불에 볶아 덮밥을 만듭니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.10.01. Stir-fry pork shoulder with spicy sauce and scallions for a rice bowl.",
+    "imageUrl": "/images/menus/tv-025-smokyfirejeyukrice.jpg",
     "caloriesApprox": 620,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -5825,14 +6650,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(돼지앞다리살)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 돼지앞다리살 1팩은 키친타월로 닦아 얇게 썰고, 제육양념 1팩과 대파 1팩를 준비합니다. 대파는 어슷하게 썹니다.",
+      "팬이 충분히 달궈지면 고기를 올려 중강불에서 3분간 볶아 겉면을 먼저 익힙니다.",
+      "제육양념을 넣고 3분간 졸인 뒤 대파를 마지막 1분에 넣습니다.",
+      "밥 위에 올립니다. 2024년 10월 1일 넷플릭스 흑백요리사 버전은 양념을 타기 직전에 불을 끄는 것이 포인트입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (돼지앞다리살) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Dry and slice 돼지앞다리살. Slice the scallions.",
+      "Sear the pork over medium-high heat for 3 minutes.",
+      "Add the sauce, reduce 3 minutes, and add scallions in the last minute.",
+      "Serve over rice. Turn off the heat before the sauce scorches, as on 넷플릭스 흑백요리사 (2024년 10월 1일)."
     ],
     "usOptionName": "Smoky Fire Jeyuk Rice Bowl Chef Meal Kit",
     "amazonMealkitKeyword": "Smoky Fire Jeyuk Rice Bowl Kit",
@@ -5860,9 +6687,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 25,
     "difficulty": "보통",
-    "description": "넷플릭스 흑백요리사 (2024.09.24) 화제의 메뉴! 최강록 셰프의 밤 티라미수을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.09.24), authentic recreation of Chestnut Tiramisu with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-076-chestnuttiramisu.jpg",
+    "description": "2024년 9월 24일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 맛밤 퓨레와 크림치즈를 층층이 쌓아 차게 굳히는 디저트입니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.09.24. Layer chestnut puree and cream cheese, then chill it.",
+    "imageUrl": "/images/menus/tv-001-chestnuttiramisu.jpg",
     "caloriesApprox": 420,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -5900,14 +6727,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(CJ 맛밤)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "CJ 맛밤 1팩은 우유 2큰술과 함께 포크로 으깨 밤 퓨레를 만듭니다.",
+      "크림치즈 1팩은 생크림이나 설탕 1작은술과 섞어 밤 퓨레와 절반만 먼저 합칩니다.",
+      "다이제가 있으면 접시 바닥에 부숴 깔고, 크림을 올려 냉장에서 20분 굳힙니다.",
+      "코코아를 뿌리고 남은 밤을 올립니다. 2024년 9월 24일 넷플릭스 흑백요리사에서 보인 높이로 담으면 됩니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (CJ 맛밤) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Mash CJ 맛밤 (1팩) with 2 tbsp milk.",
+      "Beat 크림치즈 (1팩) and fold in half of the chestnut puree.",
+      "Crumble the biscuits on the bottom, add the cream, and chill 20 minutes.",
+      "Dust with cocoa. Plate it the way it appeared on 넷플릭스 흑백요리사 (2024년 9월 24일)."
     ],
     "usOptionName": "Chestnut Tiramisu Chef Meal Kit",
     "amazonMealkitKeyword": "Chestnut Tiramisu Kit",
@@ -5935,9 +6764,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 26,
     "difficulty": "쉬움",
-    "description": "넷플릭스 흑백요리사 (2024.10.08) 화제의 메뉴! 에드워드 리의 들기름 소고기 미역국을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.10.08), authentic recreation of Perilla Oil Seaweed Soup with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-077-perillaoilseaweeds.jpg",
+    "description": "2024년 10월 8일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 불린 미역과 소고기를 들기름에 볶아 맑게 끓입니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.10.08. Sauté seaweed and beef in perilla oil, then simmer a clear soup.",
+    "imageUrl": "/images/menus/tv-002-perillaoilseaweeds.jpg",
     "caloriesApprox": 390,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -5975,14 +6804,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(건미역)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 건미역 1팩은 물에 10분 불려 손으로 주물러 헹굽니다. 소고기 양지 1팩은 핏물을 닦습니다.",
+      "냄비에 저온압착 들기름를 두르고 소고기를 먼저 볶은 뒤 물기 뺀 미역을 넣어 2분 더 볶습니다.",
+      "물 1L와 국간장 1큰술, 다진 마늘을 넣고 거품을 걷으며 26분 기준으로 10분간 끓입니다.",
+      "파를 올리고 밥과 함께 냅니다. 2024년 10월 8일 넷플릭스 흑백요리사 방송의 들기름 향이 포인트입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (건미역) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Soak 건미역 for 10 minutes and pat 소고기 양지 dry.",
+      "Brown the beef in perilla oil, then fry the seaweed for 2 minutes.",
+      "Add 1L water, soup soy sauce, and garlic. Simmer about 10 minutes.",
+      "Add scallions. The perilla oil is the point of the 넷플릭스 흑백요리사 version from 2024년 10월 8일."
     ],
     "usOptionName": "Perilla Oil Seaweed Soup Chef Meal Kit",
     "amazonMealkitKeyword": "Perilla Oil Seaweed Soup Kit",
@@ -6010,9 +6841,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 27,
     "difficulty": "보통",
-    "description": "넷플릭스 흑백요리사 (2024.10.08) 화제의 메뉴! 트리플스타의 참치 아보카도 비빔밥 롤을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.10.08), authentic recreation of Tuna Avocado Bibimbap Roll with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-078-tunaavocadobibimba.jpg",
+    "description": "2024년 10월 8일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 참치와 아보카도, 비빔밥 나물을 김밥처럼 말아 한입에 냅니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.10.08. Roll tuna, avocado, and seasoned vegetables like a bibimbap roll.",
+    "imageUrl": "/images/menus/tv-003-tunaavocadobibimba.jpg",
     "caloriesApprox": 450,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -6050,14 +6881,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(횟감용 참치)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 횟감용 참치 1팩은 한입 막대로 썰고, 아보카도 1팩은 슬라이스합니다. 회 등급 생선을 사용합니다.",
+      "비빔밥 나물 1팩은 참기름 몇 방울만 무쳐 물기를 짭니다.",
+      "김 위에 밥을 얇게 펴고 나물, 아보카도, 참치 순서로 올려 단단히 말아 한입 크기로 자릅니다.",
+      "고추장 1작은술과 참기름, 설탕 약간을 섞어 찍어 먹습니다. 2024년 10월 8일 넷플릭스 흑백요리사 플레이팅처럼 단면이 보이게 담으세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (횟감용 참치) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Cut 횟감용 참치 into sticks and slice 아보카도. Use sashimi-grade fish.",
+      "Dress the vegetables with a few drops of sesame oil and drain them.",
+      "Spread rice on gim, add the fillings, roll tightly, and slice.",
+      "Dip in gochujang mixed with sesame oil. Show the cut face, as on 넷플릭스 흑백요리사 (2024년 10월 8일)."
     ],
     "usOptionName": "Tuna Avocado Bibimbap Roll Chef Meal Kit",
     "amazonMealkitKeyword": "Tuna Avocado Bibimbap Roll Kit",
@@ -6085,9 +6918,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 28,
     "difficulty": "쉬움",
-    "description": "넷플릭스 흑백요리사 (2024.09.24) 화제의 메뉴! 딤섬여왕 정지선의 랍스터 비스크 링귀니 파스타을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.09.24), authentic recreation of Lobster Bisque Linguine with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-079-lobsterbisquelingu.jpg",
+    "description": "2024년 9월 24일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 랍스터살과 비스크소스에 링귀니를 말아 크리미한 파스타를 만듭니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.09.24. Toss linguine and lobster in a bisque sauce.",
+    "imageUrl": "/images/menus/tv-004-lobsterbisquelingu.jpg",
     "caloriesApprox": 620,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -6125,14 +6958,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(랍스터살)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "링귀니면 1팩은 소금물에 삶아 면수를 남기고, 랍스터살 1팩은 물기를 뺍니다.",
+      "팬에 올리브유와 다진 마늘을 약불로 1분 볶은 뒤 랍스터를 1분만 데웁니다.",
+      "비스크소스를 넣고 약불에서 2분 데운 다음 면과 면수 2큰술을 넣어 소스가 면에 감기게 섞습니다.",
+      "파슬리와 후추로 마무리합니다. 2024년 9월 24일 넷플릭스 흑백요리사에서처럼 소스를 남기지 말고 면에 붙이세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (랍스터살) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Boil 링귀니면 and save pasta water. Dry 랍스터살.",
+      "Warm garlic in olive oil, then the lobster for 1 minute.",
+      "Add the bisque, warm 2 minutes, and toss with the pasta and 2 tbsp pasta water.",
+      "Finish with parsley and pepper, coating the noodles as on 넷플릭스 흑백요리사 (2024년 9월 24일)."
     ],
     "usOptionName": "Lobster Bisque Linguine Chef Meal Kit",
     "amazonMealkitKeyword": "Lobster Bisque Linguine Kit",
@@ -6160,9 +6995,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 29,
     "difficulty": "보통",
-    "description": "넷플릭스 흑백요리사 (2024.10.01) 화제의 메뉴! 철가방 요리사의 통새우 바질 쇼마이 딤섬을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.10.01), authentic recreation of Shrimp Basil Shao Mai with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-080-shrimpbasilshaomai.jpg",
+    "description": "2024년 10월 1일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 통새우와 돼지고기, 바질페스토로 속을 만들어 딤섬피로 빚습니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.10.01. Fill dumpling wrappers with shrimp, pork, and basil pesto.",
+    "imageUrl": "/images/menus/tv-005-shrimpbasilshaomai.jpg",
     "caloriesApprox": 380,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -6200,14 +7035,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(통새우)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 통새우 1팩은 굵게 다지고, 돼지고기 1팩도 다져 볼에 담습니다.",
+      "바질페스토 1큰술, 소금 한 꼬집, 참기름을 넣어 한 방향으로 치대 점성을 만듭니다.",
+      "딤섬피에 속을 올리고 주름을 잡아 찜통에 천을 깔아 중불에서 8분간 찝니다.",
+      "바질페스토를 조금 더 올려 냅니다. 2024년 10월 1일 넷플릭스 흑백요리사 버전은 찜 직후 바로 먹는 것이 포인트입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (통새우) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Chop 통새우 and 돼지고기 coarsely.",
+      "Mix in 1 tbsp basil pesto, a pinch of salt, and sesame oil until sticky.",
+      "Fill wrappers, pleat them, and steam 8 minutes.",
+      "Add a little more pesto. Serve immediately, as on 넷플릭스 흑백요리사 (2024년 10월 1일)."
     ],
     "usOptionName": "Shrimp Basil Shao Mai Chef Meal Kit",
     "amazonMealkitKeyword": "Shrimp Basil Shao Mai Kit",
@@ -6235,9 +7072,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 10,
     "difficulty": "쉬움",
-    "description": "넷플릭스 흑백요리사 (2024.09.24) 화제의 메뉴! 요리하는 돌아이의 어남선생 25분 만원 갈비찜을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.09.24), authentic recreation of 25-Min Braised Pork Ribs with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-081-25minbraisedporkri.jpg",
+    "description": "2024년 9월 24일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 돼지갈비를 간장과 굴소스로 짧게 졸여 부드러운 갈비찜을 만듭니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.09.24. Braise pork ribs with soy sauce and oyster sauce.",
+    "imageUrl": "/images/menus/tv-006-25minbraisedporkri.jpg",
     "caloriesApprox": 680,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -6275,14 +7112,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(돼지갈비)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "돼지갈비 1팩은 찬물에 20분 담갔다가 끓는 물에 5분 데쳐 씻습니다.",
+      "양조간장 3큰술, 굴소스 1큰술, 다진 마늘, 올리고당 1큰술, 물 200ml를 갈비와 함께 넣습니다.",
+      "중불에서 끓어오르면 약불로 줄여 20분간 졸입니다. 국물이 줄어들면 물을 50ml만 보충합니다.",
+      "대파와 통깨를 올립니다. 2024년 9월 24일 넷플릭스 흑백요리사에서 말한 대로 젓가락이 들어갈 때까지 끓이세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (돼지갈비) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Soak 돼지갈비 for 20 minutes, blanch 5 minutes, and rinse.",
+      "Add 3 tbsp soy sauce, 1 tbsp oyster sauce, garlic, syrup, and 200ml water.",
+      "Simmer on low for 20 minutes, adding a splash of water if it dries out.",
+      "Finish with scallions. Cook until chopsticks slide in, as shown on 넷플릭스 흑백요리사 (2024년 9월 24일)."
     ],
     "usOptionName": "25-Min Braised Pork Ribs Chef Meal Kit",
     "amazonMealkitKeyword": "25-Min Braised Pork Ribs Kit",
@@ -6310,9 +7149,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 11,
     "difficulty": "보통",
-    "description": "넷플릭스 흑백요리사 (2024.10.01) 화제의 메뉴! 이모카세 1호의 평생 떡볶이 황금비율을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.10.01), authentic recreation of Lifetime Gold Standard Tteokbokki with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-082-lifetimegoldstanda.jpg",
+    "description": "2024년 10월 1일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 밀떡과 어묵을 고추장 양념에 졸여 분식 떡볶이를 만듭니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.10.01. Simmer rice cakes and fish cakes in a gochujang sauce.",
+    "imageUrl": "/images/menus/tv-007-lifetimegoldstanda.jpg",
     "caloriesApprox": 540,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -6350,14 +7189,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(밀떡)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 밀떡 1팩은 굳었으면 물에 10분 담그고, 부산어묵 1팩은 한입 크기로 썹니다.",
+      "팬에 고추장 2큰술, 설탕 1큰술, 간장 1작은술, 물 150ml를 넣어 끓입니다.",
+      "떡과 어묵을 넣고 중불에서 8분간 저어 양념이 코팅되면 불을 줄입니다.",
+      "대파와 참기름으로 마무리합니다. 2024년 10월 1일 넷플릭스 흑백요리사 비율처럼 국물을 너무 많이 남기지 마세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (밀떡) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Soak 밀떡 if firm and cut 부산어묵.",
+      "Boil 2 tbsp gochujang, 1 tbsp sugar, 1 tsp soy sauce, and 150ml water.",
+      "Add the rice cakes and fish cakes and simmer 8 minutes.",
+      "Finish with scallion and sesame oil. Keep the sauce tight, like the 2024년 10월 1일 넷플릭스 흑백요리사 version."
     ],
     "usOptionName": "Lifetime Gold Standard Tteokbokki Chef Meal Kit",
     "amazonMealkitKeyword": "Lifetime Gold Standard Tteokbokki Kit",
@@ -6385,9 +7226,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 12,
     "difficulty": "쉬움",
-    "description": "넷플릭스 흑백요리사 (2024.09.24) 화제의 메뉴! 장호준 셰프의 갈아만든배 특제 닭갈비을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.09.24), authentic recreation of Crushed Pear Marinated Dakgalbi with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-083-crushedpearmarinat.jpg",
+    "description": "2024년 9월 24일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 닭다리살을 배즙과 양념에 버무려 양배추와 함께 볶습니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.09.24. Marinate chicken thighs with pear juice and stir-fry them with cabbage.",
+    "imageUrl": "/images/menus/tv-008-crushedpearmarinat.jpg",
     "caloriesApprox": 610,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -6425,14 +7266,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(닭다리살)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "닭다리살 1팩은 한입 크기로 썰고, 갈아만든배 1팩 반 컵과 간장 2큰술, 고춧가루 1큰술, 다진 마늘에 10분간 재웁니다.",
+      "양배추 1팩은 한입 크기로 찢어 둡니다.",
+      "달군 팬에 닭을 먼저 5분간 볶아 국물이 줄면 양배추를 넣고 4분 더 볶습니다.",
+      "참기름을 두르고 밥이나 떡과 함께 냅니다. 2024년 9월 24일 넷플릭스 흑백요리사에서는 배의 단맛으로 매운맛을 누르는 것이 핵심입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (닭다리살) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Cut 닭다리살 and marinate it for 10 minutes with pear juice, soy sauce, gochugaru, and garlic.",
+      "Tear 양배추 into bite-size pieces.",
+      "Fry the chicken 5 minutes, then the cabbage 4 minutes.",
+      "Finish with sesame oil. The pear sweetness is the point of the 넷플릭스 흑백요리사 dish from 2024년 9월 24일."
     ],
     "usOptionName": "Crushed Pear Marinated Dakgalbi Chef Meal Kit",
     "amazonMealkitKeyword": "Crushed Pear Marinated Dakgalbi Kit",
@@ -6460,9 +7303,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 13,
     "difficulty": "보통",
-    "description": "넷플릭스 흑백요리사 (2024.10.01) 화제의 메뉴! 파브리 셰프의 바질페스토 순대볶음을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 넷플릭스 흑백요리사 (2024.10.01), authentic recreation of Basil Pesto Sundae Stir-fry with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-084-basilpestosundaest.jpg",
+    "description": "2024년 10월 1일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 찰순대를 바질페스토와 방울토마토에 볶아 기름진 순대볶음을 만듭니다.",
+    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.10.01. Stir-fry Korean blood sausage with basil pesto and cherry tomatoes.",
+    "imageUrl": "/images/menus/tv-009-basilpestosundaest.jpg",
     "caloriesApprox": 480,
     "tvFeature": {
       "showName": "넷플릭스 흑백요리사",
@@ -6500,14 +7343,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(찰순대)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "찰순대 1팩은 어슷하게 썰고, 방울토마토 1팩은 반으로 가릅니다.",
+      "팬에 순대를 중불에서 3분간 볶아 겉면을 데운 뒤 바질페스토를 1.5큰술 넣습니다.",
+      "방울토마토를 넣고 2분간 더 볶아 토마토 수분이 페스토와 섞이게 합니다.",
+      "후추를 갈아 바로 먹습니다. 2024년 10월 1일 넷플릭스 흑백요리사 버전은 고추장 대신 바질 향이 앞섭니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (찰순대) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Slice 찰순대 on the bias and halve 방울토마토.",
+      "Warm the sausage for 3 minutes, then add 1.5 tbsp pesto.",
+      "Add the tomatoes and cook 2 minutes more.",
+      "Finish with pepper. This 2024년 10월 1일 넷플릭스 흑백요리사 version leads with basil instead of gochujang."
     ],
     "usOptionName": "Basil Pesto Sundae Stir-fry Chef Meal Kit",
     "amazonMealkitKeyword": "Basil Pesto Sundae Stir-fry Kit",
@@ -6535,9 +7380,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 14,
     "difficulty": "쉬움",
-    "description": "KBS2 편스토랑 (2024.04.12) 화제의 메뉴! 어남선생 류수영의 명란 노른자 크림 파스타을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.04.12), authentic recreation of Pollock Roe Egg Cream Pasta with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-085-pollockroeeggcream.jpg",
+    "description": "2024년 4월 12일 KBS2 편스토랑에서 소개된 메뉴입니다. 저염 명란과 생크림으로 스파게티를 버무리고 노른자를 올립니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.04.12. Toss spaghetti with salted pollock roe and cream, then top it with an egg yolk.",
+    "imageUrl": "/images/menus/tv-010-pollockroeeggcream.jpg",
     "caloriesApprox": 580,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -6575,14 +7420,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(저염백명란)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 스파게티면 1팩은 소금물에 삶아 면수를 남기고, 저염백명란 1팩은 송송 썹니다.",
+      "팬에 생크림를 약불로 1분 데운 뒤 명란의 절반을 넣어 풀습니다. 강불이면 알이 텁텁해집니다.",
+      "불을 끄고 면과 면수를 넣어 섞은 다음 나머지 명란을 올려 알갱이를 살립니다.",
+      "계란 노른자와 김, 후추를 올립니다. 2024년 4월 12일 KBS2 편스토랑처럼 노른자는 비비기 직전에 터뜨리세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (저염백명란) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Boil 스파게티면 and chop 저염백명란.",
+      "Warm the cream on low and dissolve half the roe. Do not use high heat.",
+      "Off the heat, toss the pasta and fold in the remaining roe.",
+      "Top with an egg yolk, gim, and pepper, as on KBS2 편스토랑 (2024년 4월 12일)."
     ],
     "usOptionName": "Pollock Roe Egg Cream Pasta Chef Meal Kit",
     "amazonMealkitKeyword": "Pollock Roe Egg Cream Pasta Kit",
@@ -6610,9 +7457,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "보통",
-    "description": "KBS2 편스토랑 (2024.03.08) 화제의 메뉴! 어남선생 류수영의 차돌박이 부추 숙주찜을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.03.08), authentic recreation of Steamed Beef Brisket & Chives with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-086-steamedbeefbrisket.jpg",
+    "description": "2024년 3월 8일 KBS2 편스토랑에서 소개된 메뉴입니다. 차돌박이를 부추, 숙주와 짧게 쪄 폰즈소스를 곁들입니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.03.08. Steam brisket briefly with chives and bean sprouts, then serve ponzu.",
+    "imageUrl": "/images/menus/tv-011-steamedbeefbrisket.jpg",
     "caloriesApprox": 410,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -6650,14 +7497,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(차돌박이)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "차돌박이 1팩은 겹친 조각을 떼고, 영양부추 1팩은 4cm로 썹니다. 숙주가 있으면 씻어 둡니다.",
+      "달군 팬에 차돌박이를 깔고 그 위에 부추와 숙주를 올립니다.",
+      "뚜껑을 덮고 중불에서 2분만 쪄 차돌 기름이 채소에 배게 합니다. 더 찌면 고기가 질겨집니다.",
+      "폰즈소스를 곁들여 바로 먹습니다. 2024년 3월 8일 KBS2 편스토랑의 핵심은 짧은 찜 시간입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (차돌박이) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Separate 차돌박이 and cut 영양부추. Rinse bean sprouts if you have them.",
+      "Lay the beef in a hot pan and pile the greens on top.",
+      "Cover and steam 2 minutes only.",
+      "Serve with the ponzu. The short steam is the point of the 2024년 3월 8일 KBS2 편스토랑 dish."
     ],
     "usOptionName": "Steamed Beef Brisket & Chives Chef Meal Kit",
     "amazonMealkitKeyword": "Steamed Beef Brisket & Chives Kit",
@@ -6685,9 +7534,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 16,
     "difficulty": "쉬움",
-    "description": "KBS2 편스토랑 (2024.01.19) 화제의 메뉴! 어남선생 류수영의 대전 원조 두부두루치기을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.01.19), authentic recreation of Spicy Tofu Duruchigi with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-087-spicytofuduruchigi.jpg",
+    "description": "2024년 1월 19일 KBS2 편스토랑에서 소개된 메뉴입니다. 손두부를 매콤한 양념에 부수고 칼국수사리를 넣어 국물 있게 끓입니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.01.19. Break soft tofu into a spicy sauce and finish with knife-cut noodles.",
+    "imageUrl": "/images/menus/tv-012-spicytofuduruchigi.jpg",
     "caloriesApprox": 490,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -6725,14 +7574,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(손두부)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "손두부 1팩은 큼직하게 썰어 두고, 고춧가루양념 1팩은 물 200ml에 풉니다.",
+      "냄비에 양념 국물을 끓인 뒤 두부를 넣고 중불에서 5분간 끓이며 숟가락으로 일부만 부숩니다.",
+      "칼국수사리를 넣고 3분간 더 끓여 면이 양념을 먹게 합니다.",
+      "대파와 계란을 올리면 밥반찬이자 면요리가 됩니다. 2024년 1월 19일 KBS2 편스토랑에서는 두부를 완전히 으깨지 않는 것이 포인트입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (손두부) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Cut 손두부 into large pieces and dissolve 고춧가루양념 in 200ml water.",
+      "Boil the sauce, add the tofu, and simmer 5 minutes, breaking only some of it.",
+      "Add the noodles and cook 3 minutes more.",
+      "Finish with scallion and egg. Leave some tofu pieces intact, as on KBS2 편스토랑 (2024년 1월 19일)."
     ],
     "usOptionName": "Spicy Tofu Duruchigi Chef Meal Kit",
     "amazonMealkitKeyword": "Spicy Tofu Duruchigi Kit",
@@ -6760,9 +7611,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 17,
     "difficulty": "보통",
-    "description": "KBS2 편스토랑 (2024.03.15) 화제의 메뉴! 만능 여신 이정현의 약수동 명품 순대국을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.03.15), authentic recreation of Traditional Pork Soup with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-088-traditionalporksou.jpg",
+    "description": "2024년 3월 15일 KBS2 편스토랑에서 소개된 메뉴입니다. 돈골육수에 머릿고기와 찰순대를 데워 순대국을 만듭니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.03.15. Heat pork-bone broth with head meat and blood sausage.",
+    "imageUrl": "/images/menus/tv-013-traditionalporksou.jpg",
     "caloriesApprox": 590,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -6800,14 +7651,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(돈골육수)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 돈골육수 1팩은 냄비에 붓고, 머릿고기 1팩과 찰순대 1팩은 한입 크기로 썹니다.",
+      "육수를 중불에서 끓여 거품을 걷은 뒤 머릿고기를 넣고 5분간 데웁니다.",
+      "순대는 마지막 3분에만 넣어 껍질이 터지지 않게 합니다.",
+      "새우젓이나 들깨가루, 대파를 올려 밥과 함께 먹습니다. 2024년 3월 15일 KBS2 편스토랑 국물은 뽀얗게 유지하는 것이 중요합니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (돈골육수) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Pour 돈골육수 into a pot and slice 머릿고기 and 찰순대.",
+      "Simmer the broth, skim it, and warm the meat for 5 minutes.",
+      "Add the sausage for only the last 3 minutes.",
+      "Serve with shrimp sauce or perilla powder and scallions. Keep the broth milky, as on KBS2 편스토랑 (2024년 3월 15일)."
     ],
     "usOptionName": "Traditional Pork Soup Chef Meal Kit",
     "amazonMealkitKeyword": "Traditional Pork Soup Kit",
@@ -6835,9 +7688,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 18,
     "difficulty": "쉬움",
-    "description": "KBS2 편스토랑 (2024.02.02) 화제의 메뉴! 만능 여신 이정현의 을지로 노포 감자탕을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.02.02), authentic recreation of Euljiro Pork Bone Stew with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-089-euljiroporkboneste.jpg",
+    "description": "2024년 2월 2일 KBS2 편스토랑에서 소개된 메뉴입니다. 돼지등뼈와 우거지, 통감자를 얼큰하게 끓입니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.02.02. Simmer pork bones with wilted napa and whole potatoes in a spicy broth.",
+    "imageUrl": "/images/menus/tv-014-euljiroporkboneste.jpg",
     "caloriesApprox": 640,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -6875,14 +7728,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(돼지등뼈)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "돼지등뼈 1팩은 찬물에 30분 담갔다가 한 번 데쳐 씻습니다. 통감자 1팩은 반으로 자르고, 삶은우거지 1팩은 물기를 짭니다.",
+      "냄비에 등뼈가 잠길 물을 붓고 된장 1큰술, 고춧가루 1큰술, 다진 마늘을 넣습니다.",
+      "중불에서 20분 끓인 뒤 감자와 우거지를 넣고 10분 더 끓입니다. 이미 익힌 등뼈 제품이면 전체 시간을 18분에 맞춥니다.",
+      "대파와 쑥갓을 올립니다. 2024년 2월 2일 KBS2 편스토랑처럼 국물을 한 번 걷어 내고 간을 보세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (돼지등뼈) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Soak 돼지등뼈, blanch it, halve the potatoes, and drain the greens.",
+      "Cover the bones with water, doenjang, gochugaru, and garlic.",
+      "Simmer 20 minutes, then add potatoes and greens for 10 minutes. Shorten this if the bones are pre-cooked.",
+      "Finish with scallions. Skim once before seasoning, as on KBS2 편스토랑 (2024년 2월 2일)."
     ],
     "usOptionName": "Euljiro Pork Bone Stew Chef Meal Kit",
     "amazonMealkitKeyword": "Euljiro Pork Bone Stew Kit",
@@ -6910,9 +7765,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 19,
     "difficulty": "보통",
-    "description": "KBS2 편스토랑 (2024.01.05) 화제의 메뉴! 차장금 차예련의 속초 항아리 활어 물회을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.01.05), authentic recreation of Sokcho Sashimi Mulhoe with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-090-sokchosashimimulho.jpg",
+    "description": "2024년 1월 5일 KBS2 편스토랑에서 소개된 메뉴입니다. 모둠 활어회를 살얼음 육수와 소면에 말아 물회를 만듭니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.01.05. Serve mixed raw fish in ice-cold broth with thin noodles.",
+    "imageUrl": "/images/menus/tv-015-sokchosashimimulho.jpg",
     "caloriesApprox": 380,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -6950,14 +7805,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(모둠활어회)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "모둠활어회 1팩은 키친타월로 닦아 한입 크기로 두고 냉장고에 다시 넣습니다. 회 등급만 사용합니다.",
+      "살얼음물회육수 1팩은 얼음과 함께 아주 차갑게 유지하고, 소면 1팩은 삶아 찬물에 헹굽니다.",
+      "그릇에 소면과 회를 담고 육수를 부어 고추장 1작은술, 식초, 설탕으로 간을 맞춥니다.",
+      "오이채와 참깨를 올립니다. 2024년 1월 5일 KBS2 편스토랑처럼 회를 미리 육수에 담가 두지 마세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (모둠활어회) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Pat 모둠활어회 dry, cut it, and keep it cold. Use sashimi-grade fish only.",
+      "Keep 살얼음물회육수 ice-cold and rinse cooked 소면 in cold water.",
+      "Combine noodles and fish, pour over the broth, and season with a little gochujang, vinegar, and sugar.",
+      "Add cucumber and sesame. Do not soak the fish ahead of time, as stressed on KBS2 편스토랑 (2024년 1월 5일)."
     ],
     "usOptionName": "Sokcho Sashimi Mulhoe Chef Meal Kit",
     "amazonMealkitKeyword": "Sokcho Sashimi Mulhoe Kit",
@@ -6985,9 +7842,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 20,
     "difficulty": "쉬움",
-    "description": "KBS2 편스토랑 (2024.05.10) 화제의 메뉴! 차장금 차예련의 꽃게액젓 파김치 차돌삼합을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.05.10), authentic recreation of Scallion Kimchi Beef Brisket with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-091-scallionkimchibeef.jpg",
+    "description": "2024년 5월 10일 KBS2 편스토랑에서 소개된 메뉴입니다. 쪽파김치를 꽃게액젓으로 무치고 차돌박이와 함께 구워 삼합으로 냅니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.05.10. Season scallion kimchi with crab sauce and serve it with seared brisket.",
+    "imageUrl": "/images/menus/tv-016-scallionkimchibeef.jpg",
     "caloriesApprox": 580,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -7025,14 +7882,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(쪽파)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 쪽파 1팩은 4cm로 썰고, 꽃게액젓 1팩 1큰술과 고춧가루 1작은술을 넣어 가볍게 무칩니다.",
+      "차돌박이 1팩은 달군 팬에 겹치지 않게 올려 앞뒤로 30초씩 굽습니다.",
+      "접시에 차돌, 파김치, 그리고 쌈장이 있으면 함께 담습니다.",
+      "뜨거울 때 싸 먹습니다. 2024년 5월 10일 KBS2 편스토랑의 포인트는 꽃게액젓의 감칠맛입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (쪽파) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Cut 쪽파 and toss it with 1 tbsp crab sauce and 1 tsp gochugaru.",
+      "Sear 차돌박이 for 30 seconds per side.",
+      "Plate the beef with the kimchi and ssamjang if you have it.",
+      "Eat it hot. The crab sauce is the point of the 2024년 5월 10일 KBS2 편스토랑 dish."
     ],
     "usOptionName": "Scallion Kimchi Beef Brisket Chef Meal Kit",
     "amazonMealkitKeyword": "Scallion Kimchi Beef Brisket Kit",
@@ -7060,9 +7919,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 21,
     "difficulty": "보통",
-    "description": "KBS2 편스토랑 (2024.06.14) 화제의 메뉴! 찬또배기 이찬원의 안성휴게소 소떡소떡을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.06.14), authentic recreation of Iconic So-tteok Skewers with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-092-iconicsotteokskewe.jpg",
+    "description": "2024년 6월 14일 KBS2 편스토랑에서 소개된 메뉴입니다. 소시지와 떡 꼬치를 양념치킨소스에 발라 구웁니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.06.14. Grill sausage-and-rice-cake skewers and brush them with spicy chicken sauce.",
+    "imageUrl": "/images/menus/tv-017-iconicsotteokskewe.jpg",
     "caloriesApprox": 420,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -7092,14 +7951,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(소떡소떡꼬치)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 소떡소떡꼬치 1팩은 포장을 벗기고, 양념치킨소스 1팩은 볼에 덜어 둡니다.",
+      "마른 팬이나 에어프라이어 180도에서 꼬치를 4분간 돌려 가며 데웁니다.",
+      "양념소스를 바르고 1분만 더 구워 소스만 코팅합니다. 소스를 처음부터 부으면 눌어붙습니다.",
+      "접시에 담고 남은 소스를 찍게 합니다. 2024년 6월 14일 KBS2 편스토랑처럼 겉만 번들거리면 됩니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (소떡소떡꼬치) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Unwrap 소떡소떡꼬치 and set aside 양념치킨소스.",
+      "Heat the skewers in a dry pan or a 180°C air fryer for 4 minutes.",
+      "Brush on the sauce and cook 1 minute more. Do not pour the sauce in at the start.",
+      "Serve with extra sauce. A light glaze is what KBS2 편스토랑 showed on 2024년 6월 14일."
     ],
     "usOptionName": "Iconic So-tteok Skewers Chef Meal Kit",
     "amazonMealkitKeyword": "Iconic So-tteok Skewers Kit",
@@ -7127,9 +7988,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 22,
     "difficulty": "쉬움",
-    "description": "KBS2 편스토랑 (2024.07.05) 화제의 메뉴! 찬또배기 이찬원의 신포시장 눈꽃 온센텐동을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.07.05), authentic recreation of Crispy Tempura Tendon with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-093-crispytempuratendo.jpg",
+    "description": "2024년 7월 5일 KBS2 편스토랑에서 소개된 메뉴입니다. 모둠튀김을 데워 타레소스를 바르고 온천계란, 밥과 함께 덮밥으로 냅니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.07.05. Reheat mixed tempura, glaze it with tare, and serve it over rice with an onsen egg.",
+    "imageUrl": "/images/menus/tv-018-crispytempuratendo.jpg",
     "caloriesApprox": 670,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -7167,14 +8028,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(모둠튀김)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 모둠튀김 1팩은 에어프라이어 180도에서 4분간 데워 튀김옷을 살립니다.",
+      "타레소스 1팩은 약불에서 30초만 데워 튀김에 바릅니다. 소스에 오래 담그지 않습니다.",
+      "밥 위에 튀김을 올리고 온천계란를 곁들입니다.",
+      "김가루와 쪽파를 뿌립니다. 2024년 7월 5일 KBS2 편스토랑의 눈꽃 텐동은 튀김을 소스에 익히지 않는 것이 핵심입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (모둠튀김) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Reheat 모둠튀김 in a 180°C air fryer for 4 minutes.",
+      "Warm 타레소스 for 30 seconds and brush it on. Do not soak the tempura.",
+      "Pile it on rice and add 온천계란.",
+      "Finish with gim and scallion. Keep the crust crisp, as on KBS2 편스토랑 (2024년 7월 5일)."
     ],
     "usOptionName": "Crispy Tempura Tendon Chef Meal Kit",
     "amazonMealkitKeyword": "Crispy Tempura Tendon Kit",
@@ -7202,9 +8065,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 23,
     "difficulty": "보통",
-    "description": "KBS2 편스토랑 (2024.08.02) 화제의 메뉴! 김재중의 포방터 연돈식 치즈돈카츠을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on KBS2 편스토랑 (2024.08.02), authentic recreation of Molten Cheese Tonkatsu with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-094-moltencheesetonkat.jpg",
+    "description": "2024년 8월 2일 KBS2 편스토랑에서 소개된 메뉴입니다. 통모짜렐라를 넣은 돼지등심 커틀릿을 바삭하게 튀겨 돈까스소스와 냅니다.",
+    "descriptionEn": "From KBS2 편스토랑 on 2024.08.02. Fry a mozzarella-stuffed pork cutlet and serve it with tonkatsu sauce.",
+    "imageUrl": "/images/menus/tv-019-moltencheesetonkat.jpg",
     "caloriesApprox": 710,
     "tvFeature": {
       "showName": "KBS2 편스토랑",
@@ -7242,14 +8105,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(통모짜치즈)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 돼지등심 1팩은 포를 떠 가운데에 통모짜치즈를 넣고 가장자리를 꼬치로 여밉니다.",
+      "밀가루, 계란물, 빵가루 순서로 옷을 입혀 10분 냉장합니다.",
+      "170도 기름에서 4분간 튀긴 뒤 건져 1분 쉬었다가 180도에서 1분 더 튀깁니다.",
+      "돈까스소스를 곁들여 바로 자릅니다. 2024년 8월 2일 KBS2 편스토랑처럼 치즈가 흘러나올 때 썰어야 합니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (통모짜치즈) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Butterfly 돼지등심, tuck 통모짜치즈 inside, and seal the edge.",
+      "Coat with flour, egg, and breadcrumbs, then chill 10 minutes.",
+      "Fry at 170°C for 4 minutes, rest 1 minute, then fry 1 minute at 180°C.",
+      "Slice it while the cheese is molten and serve with the sauce, as on KBS2 편스토랑 (2024년 8월 2일)."
     ],
     "usOptionName": "Molten Cheese Tonkatsu Chef Meal Kit",
     "amazonMealkitKeyword": "Molten Cheese Tonkatsu Kit",
@@ -7277,9 +8142,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 24,
     "difficulty": "쉬움",
-    "description": "유튜브 성시경 먹을텐데 (2024.02.15) 화제의 메뉴! 성시경 추천 노포의 얼그레이 하이볼 & 구운 브리치즈을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 유튜브 성시경 먹을텐데 (2024.02.15), authentic recreation of Earl Grey Highball & Baked Brie with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-095-earlgreyhighballba.jpg",
+    "description": "2024년 2월 15일 유튜브 성시경 먹을텐데에서 소개된 메뉴입니다. 브리치즈를 구워 얼그레이 하이볼과 함께 냅니다.",
+    "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2024.02.15. Bake brie and serve it with an earl-grey highball.",
+    "imageUrl": "/images/menus/tv-020-earlgreyhighballba.jpg",
     "caloriesApprox": 350,
     "tvFeature": {
       "showName": "유튜브 성시경 먹을텐데",
@@ -7317,14 +8182,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(얼그레이시럽)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "브리치즈 1팩은 윗면을 십자로 칼집 내고 180도 오븐에서 8분간 구워 속이 녹게 합니다.",
+      "얼그레이시럽 1팩 30ml와 토닉워터 1팩, 얼음을 잔에 넣어 가볍게 섞습니다. 저어서 탄산을 빼지 않습니다.",
+      "치즈 옆에 크래커나 바게트를 두고, 하이볼은 따로 따릅니다.",
+      "치즈가 식기 전에 먹습니다. 2024년 2월 15일 유튜브 성시경 먹을텐데의 조합은 따뜻한 치즈와 차가운 잔입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (얼그레이시럽) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Score 브리치즈 and bake it at 180°C for 8 minutes until soft.",
+      "Build the highball with 30ml syrup, tonic, and ice. Do not stir out the bubbles.",
+      "Serve crackers beside the cheese and keep the drink separate.",
+      "Eat the cheese warm. The 2024년 2월 15일 유튜브 성시경 먹을텐데 contrast is hot cheese and a cold glass."
     ],
     "usOptionName": "Earl Grey Highball & Baked Brie Chef Meal Kit",
     "amazonMealkitKeyword": "Earl Grey Highball & Baked Brie Kit",
@@ -7352,9 +8219,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 25,
     "difficulty": "보통",
-    "description": "유튜브 성시경 먹을텐데 (2024.06.20) 화제의 메뉴! 성시경 추천 노포의 해장 순두부 열라면을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 유튜브 성시경 먹을텐데 (2024.06.20), authentic recreation of Silken Tofu Spicy Yeol Ramen with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-096-silkentofuspicyyeo.jpg",
+    "description": "2024년 6월 20일 유튜브 성시경 먹을텐데에서 소개된 메뉴입니다. 열라면 국물에 순두부와 계란을 넣어 해장 라멘처럼 끓입니다.",
+    "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2024.06.20. Simmer spicy ramen with silken tofu and an egg.",
+    "imageUrl": "/images/menus/asian-0001-richtonkotsuchas.jpg",
     "caloriesApprox": 460,
     "tvFeature": {
       "showName": "유튜브 성시경 먹을텐데",
@@ -7400,14 +8267,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(열라면)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 열라면 1팩의 면과 스프를 분리하고, 순두부 1팩은 큰 숟가락으로 뜹니다.",
+      "물 500ml를 끓여 스프와 순두부를 먼저 넣고 2분간 끓입니다.",
+      "면과 계란를 넣고 면 포장 시간만큼 끓입니다. {d}는 마지막에 갈아서 향을 냅니다.",
+      "파를 올립니다. 2024년 6월 20일 유튜브 성시경 먹을텐데처럼 순두부는 면보다 먼저 넣어 국물을 부드럽게 하세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (열라면) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Separate the noodles and soup powder. Spoon 순두부.",
+      "Boil 500ml water with the powder and tofu for 2 minutes.",
+      "Add the noodles and egg for the package time, then grind pepper at the end.",
+      "Add scallions. Put the tofu in before the noodles, as on 유튜브 성시경 먹을텐데 (2024년 6월 20일)."
     ],
     "usOptionName": "Silken Tofu Spicy Yeol Ramen Chef Meal Kit",
     "amazonMealkitKeyword": "Silken Tofu Spicy Yeol Ramen Kit",
@@ -7435,9 +8304,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 26,
     "difficulty": "쉬움",
-    "description": "유튜브 성시경 먹을텐데 (2023.11.20) 화제의 메뉴! 성시경 추천 노포의 군고구마 밤 크림스프을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 유튜브 성시경 먹을텐데 (2023.11.20), authentic recreation of Sweet Potato Chestnut Soup with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-097-sweetpotatochestnu.jpg",
+    "description": "2023년 11월 20일 유튜브 성시경 먹을텐데에서 소개된 메뉴입니다. 꿀고구마와 맛밤을 우유에 갈아 크림수프를 만듭니다.",
+    "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2023.11.20. Blend sweet potato and chestnuts with milk into a cream soup.",
+    "imageUrl": "/images/menus/tv-022-sweetpotatochestnu.jpg",
     "caloriesApprox": 290,
     "tvFeature": {
       "showName": "유튜브 성시경 먹을텐데",
@@ -7475,14 +8344,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(꿀고구마)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "꿀고구마 1팩은 전자레인지에 5분 쪄 껍질을 벗기고, CJ맛밤 1팩은 잘게 썹니다.",
+      "냄비에 고구마, 밤, 신선우유 1팩를 넣고 중불에서 5분간 끓입니다.",
+      "핸드블렌더로 곱게 간 뒤 농도에 따라 우유를 2큰술씩 더합니다. 덩어리가 남으면 한 번 더 갑니다.",
+      "소금 한 꼬집과 후추로 맞추고 밤 조각을 올립니다. 2023년 11월 20일 유튜브 성시경 먹을텐데처럼 걸쭉하게 내는 수프입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (꿀고구마) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Microwave 꿀고구마 for 5 minutes, peel it, and chop CJ맛밤.",
+      "Simmer the potato, chestnuts, and milk for 5 minutes.",
+      "Blend until smooth and loosen with milk 2 tbsp at a time.",
+      "Season with salt and pepper. Keep it thick, as served on 유튜브 성시경 먹을텐데 (2023년 11월 20일)."
     ],
     "usOptionName": "Sweet Potato Chestnut Soup Chef Meal Kit",
     "amazonMealkitKeyword": "Sweet Potato Chestnut Soup Kit",
@@ -7510,9 +8381,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 27,
     "difficulty": "보통",
-    "description": "유튜브 성시경 먹을텐데 (2023.03.07) 화제의 메뉴! 성시경 추천 노포의 짚불 훈연 우대갈비을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 유튜브 성시경 먹을텐데 (2023.03.07), authentic recreation of Smoked Beef Short Ribs with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-098-smokedbeefshortrib.jpg",
+    "description": "2023년 3월 7일 유튜브 성시경 먹을텐데에서 소개된 메뉴입니다. 우대갈비에 훈연소스를 발라 겉면을 지지고 양파절임을 곁들입니다.",
+    "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2023.03.07. Glaze beef short ribs with smoke sauce and serve pickled onions.",
+    "imageUrl": "/images/menus/tv-023-smokedbeefshortrib.jpg",
     "caloriesApprox": 750,
     "tvFeature": {
       "showName": "유튜브 성시경 먹을텐데",
@@ -7550,14 +8421,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(우대갈비)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "우대갈비 1팩은 상온에 15분 두고 물기를 닦습니다. 훈연소스와 양파절임는 준비합니다.",
+      "갈비에 소금과 후추를 하고 달군 팬에서 앞뒤로 3분씩 색을 냅니다.",
+      "훈연소스를 발라 약불에서 2분간 코팅한 뒤 호일로 덮어 5분 휴식합니다.",
+      "결 반대로 썰어 양파절임과 함께 냅니다. 2023년 3월 7일 유튜브 성시경 먹을텐데의 향은 소스보다 고기 겉면의 굽기에서 나옵니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (우대갈비) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Rest 우대갈비 for 15 minutes and pat it dry.",
+      "Season and sear 3 minutes per side.",
+      "Brush on the smoke sauce, cook 2 minutes on low, then rest 5 minutes under foil.",
+      "Slice against the grain and serve with pickled onions. The sear matters more than the sauce, as on 유튜브 성시경 먹을텐데 (2023년 3월 7일)."
     ],
     "usOptionName": "Smoked Beef Short Ribs Chef Meal Kit",
     "amazonMealkitKeyword": "Smoked Beef Short Ribs Kit",
@@ -7585,9 +8458,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 28,
     "difficulty": "쉬움",
-    "description": "유튜브 성시경 먹을텐데 (2024.01.10) 화제의 메뉴! 성시경 추천 노포의 대부도 해물 손칼국수을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on 유튜브 성시경 먹을텐데 (2024.01.10), authentic recreation of Daebudo Seafood Kalguksu with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-099-daebudoseafoodkalg.jpg",
+    "description": "2024년 1월 10일 유튜브 성시경 먹을텐데에서 소개된 메뉴입니다. 생칼국수를 가리비, 바지락, 새우로 우려낸 국물에 넣습니다.",
+    "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2024.01.10. Simmer fresh knife-cut noodles in a broth built from scallops, clams, and shrimp.",
+    "imageUrl": "/images/menus/tv-024-daebudoseafoodkalg.jpg",
     "caloriesApprox": 520,
     "tvFeature": {
       "showName": "유튜브 성시경 먹을텐데",
@@ -7633,14 +8506,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(생칼국수)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "조리 전에 재료를 모두 계량해 둡니다. 가리비 1팩, 바지락 1팩, 새우가 있으면 해감한 뒤 물기를 뺍니다. 생칼국수 1팩은 채반에 펼칩니다.",
+      "냄비에 물 900ml와 해물을 넣고 중불에서 5분간 끓여 국물을 만든 뒤 해물은 건집니다.",
+      "국물에 국간장 1큰술과 다진 마늘을 넣고 칼국수를 넣어 4분간 끓입니다.",
+      "건져 둔 해물과 대파를 다시 올립니다. 2024년 1월 10일 유튜브 성시경 먹을텐데처럼 면이 퍼지기 전에 불을 끄세요."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (생칼국수) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Measure everything first. Clean the shellfish and separate 생칼국수.",
+      "Simmer the seafood in 900ml water for 5 minutes, then remove it.",
+      "Season the broth and boil the noodles for 4 minutes.",
+      "Return the seafood and add scallions. Stop before the noodles turn soft, as on 유튜브 성시경 먹을텐데 (2024년 1월 10일)."
     ],
     "usOptionName": "Daebudo Seafood Kalguksu Chef Meal Kit",
     "amazonMealkitKeyword": "Daebudo Seafood Kalguksu Kit",
@@ -7668,9 +8543,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 29,
     "difficulty": "보통",
-    "description": "tvN 백패커 2 (2024.07.14) 화제의 메뉴! 백종원 출장단의 백종원 숯불 제육덮밥을(를) 집에서 15분 만에 완벽하게 구현하는 검증된 레시피.",
-    "descriptionEn": "Featured on tvN 백패커 2 (2024.07.14), authentic recreation of Smoky Fire Jeyuk Rice Bowl with high quality ingredients.",
-    "imageUrl": "/images/menus/tv-100-smokyfirejeyukrice.jpg",
+    "description": "2024년 7월 14일 tvN 백패커 2에서 소개된 메뉴입니다. 돼지앞다리살과 제육양념, 대파를 센 불에 볶아 덮밥을 만듭니다.",
+    "descriptionEn": "From tvN 백패커 2 on 2024.07.14. Stir-fry pork shoulder with spicy sauce and scallions for a rice bowl.",
+    "imageUrl": "/images/menus/tv-025-smokyfirejeyukrice.jpg",
     "caloriesApprox": 620,
     "tvFeature": {
       "showName": "tvN 백패커 2",
@@ -7708,14 +8583,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "핵심 재료(돼지앞다리살)를 손질하고 팬 또는 냄비를 예열합니다.",
-      "특제 비법 양념과 육수를 붓고 중불에서 5~10분간 뭉근하게 졸여 감칠맛을 끌어올립니다.",
-      "신선한 고명과 소스를 얹어 방송에 나온 완벽한 비주얼로 완성합니다."
+      "돼지앞다리살 1팩은 키친타월로 닦아 얇게 썰고, 제육양념 1팩과 대파 1팩를 준비합니다. 대파는 어슷하게 썹니다.",
+      "팬이 충분히 달궈지면 고기를 올려 중강불에서 3분간 볶아 겉면을 먼저 익힙니다.",
+      "제육양념을 넣고 3분간 졸인 뒤 대파를 마지막 1분에 넣습니다.",
+      "밥 위에 올립니다. 2024년 7월 14일 tvN 백패커 2 버전은 양념을 타기 직전에 불을 끄는 것이 포인트입니다."
     ],
     "simpleRecipeEn": [
-      "Prep main ingredients (돼지앞다리살) and preheat skillet.",
-      "Pour in savory sauce reduction and simmer on medium heat for 8 minutes.",
-      "Garnish with fresh toppings and serve hot just like on the TV show."
+      "Dry and slice 돼지앞다리살. Slice the scallions.",
+      "Sear the pork over medium-high heat for 3 minutes.",
+      "Add the sauce, reduce 3 minutes, and add scallions in the last minute.",
+      "Serve over rice. Turn off the heat before the sauce scorches, as on tvN 백패커 2 (2024년 7월 14일)."
     ],
     "usOptionName": "Smoky Fire Jeyuk Rice Bowl Chef Meal Kit",
     "amazonMealkitKeyword": "Smoky Fire Jeyuk Rice Bowl Kit",
