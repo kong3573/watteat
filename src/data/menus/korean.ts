@@ -1220,5 +1220,164 @@ export const KOREAN_MENUS: MenuItem[] = [
     "usOptionName": "Busan Nak-Gop-Sae Stew Kit",
     "amazonMealkitKeyword": "Busan Nak-Gop-Sae Stew Meal Kit",
     "instacartKeyword": "Octopus, Tripe & Shrimp Glass Noodles"
+  },
+  {
+    "id": "korean-0021-maesaengioysterr",
+    "name": "매생이 굴국밥",
+    "nameEn": "Maesaengi Oyster Rice Soup",
+    "category": "korean",
+    "mealTime": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#든든한국물",
+      "#국물요리",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 25,
+    "difficulty": "보통",
+    "description": "매생이 150g과 생굴 200g을 무 국물에 짧게 끓여 따뜻한 밥에 말아 내는 12월 굴국밥입니다. 난이도는 보통, 조리 시간은 약 25분입니다.",
+    "descriptionEn": "A December oyster rice soup: 150g sea moss and 200g oysters simmered briefly in radish broth and ladled over hot rice. Difficulty: Medium, about 25 minutes.",
+    "imageUrl": "/images/menus/korean-0021-maesaengioysterr.jpg",
+    "caloriesApprox": 800,
+    "coupangMealkitKeyword": "매생이 굴국밥 밀키트 매생이",
+    "ingredients": [
+      {
+        "name": "매생이",
+        "nameEn": "Maesaengi Seaweed",
+        "amount": "150g",
+        "coupangKeyword": "냉동 매생이",
+        "amazonKeyword": "maesaengi seaweed",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "생굴",
+        "nameEn": "Fresh Oysters",
+        "amount": "200g",
+        "coupangKeyword": "생굴",
+        "amazonKeyword": "fresh oysters",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "무",
+        "nameEn": "Korean Radish",
+        "amount": "150g",
+        "coupangKeyword": "세척 무",
+        "amazonKeyword": "korean radish",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "밥",
+        "nameEn": "Cooked Rice",
+        "amount": "2공기",
+        "coupangKeyword": "즉석밥",
+        "amazonKeyword": "cooked white rice",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "매생이 150g은 찬물에 넣어 살살 흔들어 헹군 뒤 체에 밭칩니다. 생굴 200g은 옅은 소금물에 한 번 흔들어 씻고 키친타월로 물기를 닦습니다. 무 150g은 얇게 나박썹니다.",
+      "냄비에 참기름 1작은술과 다진 마늘 1작은술을 넣어 향이 올라오면 무를 넣고 1분간 볶습니다. 물 800ml를 부어 중불에서 8분간 끓이고, 떠오르는 거품은 숟가락으로 걷습니다.",
+      "국물이 끓으면 생굴을 넣고 가장자리가 말려 올라올 때까지만 2분 끓입니다. 굴은 이 시간을 넘겨 끓이면 오그라들고 질겨집니다.",
+      "불을 약하게 줄이고 매생이를 넣어 한 번만 저은 뒤 1분 이내로 익힙니다. 국간장 1큰술과 소금으로 간을 맞춘 다음, 따뜻한 밥 2공기에 국물을 부어 굴과 매생이를 올리고 송송 썬 쪽파와 통깨를 조금 얹습니다."
+    ],
+    "simpleRecipeEn": [
+      "Rinse 150g maesaengi in cold water and drain it. Rinse 200g oysters in lightly salted water, pat them dry, and slice 150g radish thin.",
+      "Warm 1 tsp sesame oil with 1 tsp minced garlic, stir the radish for 1 minute, then add 800ml water and simmer 8 minutes, skimming the foam.",
+      "Add the oysters and cook only 2 minutes, until the edges curl. Cooking them longer makes them shrink and tough.",
+      "Lower the heat, stir in the maesaengi, and cook under 1 minute. Season with 1 tbsp soup soy sauce and salt, ladle the soup over two bowls of hot rice, and finish with scallions and a few sesame seeds."
+    ],
+    "usOptionName": "Maesaengi Oyster Rice Soup Kit",
+    "amazonMealkitKeyword": "Maesaengi Oyster Rice Soup Meal Kit",
+    "instacartKeyword": "Maesaengi Oysters Rice"
+  },
+  {
+    "id": "korean-0022-spicypollackstew",
+    "name": "얼큰 동태찌개",
+    "nameEn": "Spicy Pollack Stew",
+    "category": "korean",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#든든한국물",
+      "#국물요리",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 30,
+    "difficulty": "쉬움",
+    "description": "손질 동태 400g에 무, 두부, 콩나물, 미나리를 넣어 끓이는 겨울 얼큰 찌개입니다. 난이도는 쉬움, 조리 시간은 약 30분입니다.",
+    "descriptionEn": "A spicy winter pollack stew with 400g fish, radish, tofu, bean sprouts, and water parsley. Difficulty: Easy, about 30 minutes.",
+    "imageUrl": "/images/menus/korean-0022-spicypollackstew.jpg",
+    "caloriesApprox": 500,
+    "coupangMealkitKeyword": "얼큰 동태찌개 밀키트 손질동태",
+    "ingredients": [
+      {
+        "name": "손질동태",
+        "nameEn": "Trimmed Pollack",
+        "amount": "400g",
+        "coupangKeyword": "손질 동태",
+        "amazonKeyword": "alaska pollock fillet",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "무",
+        "nameEn": "Korean Radish",
+        "amount": "200g",
+        "coupangKeyword": "세척 무",
+        "amazonKeyword": "korean radish",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "두부",
+        "nameEn": "Tofu",
+        "amount": "1/2모",
+        "coupangKeyword": "찌개용 두부",
+        "amazonKeyword": "firm tofu",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "콩나물",
+        "nameEn": "Bean Sprouts",
+        "amount": "150g",
+        "coupangKeyword": "콩나물",
+        "amazonKeyword": "mung bean sprouts",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "미나리",
+        "nameEn": "Water Parsley",
+        "amount": "1줌",
+        "coupangKeyword": "미나리",
+        "amazonKeyword": "minari",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "손질 동태 400g은 찬물에 헹궈 물기를 빼고 두툼한 토막으로 나눕니다. 무 200g은 나박썰고, 두부 1/2모는 3cm 두께로 썰고, 콩나물 150g은 씻어 꼬리를 다듬습니다. 미나리 1줌은 4cm 길이로 썹니다.",
+      "냄비에 무와 물 700ml, 다진 마늘 1큰술, 국간장 1큰술을 넣고 중불에서 8분간 끓여 무가 반투명해지게 합니다. 거품이 올라오면 걷어 냅니다.",
+      "고춧가루 1.5큰술을 국물에 고루 풀고 동태를 올린 뒤 뚜껑을 덮어 중불에서 8분간 끓입니다. 살이 부서지지 않게 자주 뒤집지 않습니다.",
+      "콩나물과 두부를 넣고 5분 더 끓인 다음 미나리를 올려 1분만 익히고 불을 끕니다. 미나리 대신 쑥갓을 같은 양으로 넣어도 됩니다. 간은 소금으로 마지막에 보고, 얼큰함이 약하면 고춧가루를 반 작은술만 더합니다."
+    ],
+    "simpleRecipeEn": [
+      "Rinse 400g trimmed pollack, pat it dry, and cut it into thick steaks. Slice 200g radish, cut half a block of tofu into thick slabs, trim 150g bean sprouts, and cut a handful of water parsley into 4cm lengths.",
+      "Simmer the radish in 700ml water with 1 tbsp minced garlic and 1 tbsp soup soy sauce for 8 minutes, skimming the foam.",
+      "Stir in 1.5 tbsp gochugaru, lay in the pollack, cover, and cook 8 minutes over medium heat. Do not turn the fish often or it will break.",
+      "Add the bean sprouts and tofu, cook 5 minutes more, then top with the parsley and cook 1 minute. Crown daisy can stand in for the parsley. Season with salt at the end and add a pinch more chili only if you want it hotter."
+    ],
+    "usOptionName": "Spicy Pollack Stew Kit",
+    "amazonMealkitKeyword": "Spicy Pollack Stew Meal Kit",
+    "instacartKeyword": "Pollack Radish Tofu Bean Sprouts"
   }
 ];
