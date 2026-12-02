@@ -3,6 +3,12 @@ import { MENUS_DATA } from '@/data/menus';
 
 export const dynamic = 'force-static';
 
+/** 날짜만 적힌 공개일. Date 객체를 넘기면 lastmod가 ISO 시각으로 나가므로 문자열을 유지한다. */
+const PUBLISHED_ON: Record<string, string> = {
+  'korean-0021-maesaengioysterr': '2026-12-02',
+  'korean-0022-spicypollackstew': '2026-12-02',
+};
+
 function freshLastModified(): Date {
   const raw = process.env.NEXT_PUBLIC_BUILD_TIME;
   if (raw) {
@@ -21,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       menu.tvFeature?.broadcastDate?.startsWith('2026.11') || menu.tags.includes('#2026년11월');
     return {
       url: `${baseUrl}/menu/${menu.id}`,
-      lastModified,
+      lastModified: PUBLISHED_ON[menu.id] ?? lastModified,
       changeFrequency: freshBroadcast ? ('daily' as const) : ('weekly' as const),
       priority: freshBroadcast ? 0.9 : menu.category === 'tv_show' ? 0.85 : 0.8,
     };
