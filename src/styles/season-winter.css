@@ -1,0 +1,476 @@
+/*
+ * Winter / Christmas layer.
+ * Every rule is scoped to html.theme-winter, which layout.tsx adds only when
+ * SEASONAL_THEME in src/config/season.ts is 'winter'.
+ * Token overrides retint existing Tailwind utilities. Do not restyle recipe photos here.
+ */
+
+html.theme-winter {
+  --background: #f3eee4;
+  --foreground: #241910;
+
+  --color-white: #fffdf8;
+  --color-neutral-50: #f3eee4;
+  --color-neutral-900: #1d3329;
+  --color-gray-50: #f7f3ea;
+  --color-gray-900: #1b332b;
+  --color-gray-950: #10241c;
+
+  /* Mid and dark steps only. Lighter steps (50–400) stay bright so icons
+     on dark photo overlays and the footer keep their contrast. */
+  --color-red-500: #9b2332;
+  --color-red-600: #7f1d2a;
+  --color-red-700: #671824;
+
+  --color-rose-500: #9f1239;
+  --color-rose-600: #881337;
+
+  --color-amber-500: #8a5a10;
+  --color-amber-600: #73490d;
+  --color-amber-700: #5c3b0c;
+  --color-amber-800: #4a3009;
+
+  --color-orange-500: #9a3412;
+  --color-orange-600: #7c2d12;
+  --color-orange-700: #6b270f;
+}
+
+html.theme-winter body {
+  background-color: #f3eee4;
+  background-image:
+    radial-gradient(ellipse at 8% -10%, rgba(255, 253, 248, 0.95), transparent 42%),
+    radial-gradient(ellipse at 100% 0%, rgba(155, 35, 50, 0.06), transparent 32%);
+  color: #241910;
+}
+
+/* Header */
+html.theme-winter .site-header {
+  background-color: rgba(255, 253, 248, 0.94);
+  border-bottom-color: transparent;
+}
+
+html.theme-winter .site-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  pointer-events: none;
+  background: linear-gradient(90deg, #1b4332 0%, #1b4332 18%, #c6a15a 18%, #c6a15a 32%, #9b2332 32%, #9b2332 68%, #c6a15a 68%, #c6a15a 82%, #1b4332 82%, #1b4332 100%);
+}
+
+html.theme-winter .season-logo {
+  background-image: linear-gradient(135deg, #9b2332 0%, #1b4332 100%);
+  box-shadow: 0 6px 14px rgba(27, 67, 50, 0.22);
+}
+
+html.theme-winter .season-roulette-btn {
+  background-image: linear-gradient(90deg, #9b2332, #7f1d2a);
+}
+
+html.theme-winter .season-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.12rem 0.4rem;
+  border-radius: 999px;
+  background: #f4efe4;
+  color: #1b4332;
+  border: 1px solid #d9c7a2;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.2;
+  flex-shrink: 0;
+}
+
+html.theme-winter .season-badge__icon {
+  width: 12px;
+  height: 12px;
+}
+
+/* Home hero */
+html.theme-winter .season-hero {
+  position: relative;
+  overflow: hidden;
+  margin-top: 1rem;
+  margin-bottom: 0.25rem;
+  padding: 1.15rem 1.15rem 1.2rem;
+  border-radius: 1.5rem;
+  color: #fffdf8;
+  background:
+    radial-gradient(circle at 92% 12%, rgba(246, 231, 193, 0.2), transparent 28%),
+    linear-gradient(115deg, #163528 0%, #1f4d3a 42%, #7f1d2a 100%);
+  box-shadow: 0 12px 28px rgba(22, 53, 40, 0.16);
+}
+
+html.theme-winter .season-hero__copy {
+  position: relative;
+  z-index: 1;
+  max-width: 40rem;
+}
+
+html.theme-winter .season-hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0 0 0.45rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.12);
+  color: #f6e7c1;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+html.theme-winter .season-hero__eyebrow-icon {
+  width: 14px;
+  height: 14px;
+}
+
+html.theme-winter .season-hero__title {
+  margin: 0;
+  font-size: 1.65rem;
+  line-height: 1.2;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: #fffdf8;
+}
+
+html.theme-winter .season-hero__lead {
+  margin: 0.45rem 0 0;
+  max-width: 36rem;
+  color: #f7f1e6;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  font-weight: 600;
+}
+
+html.theme-winter .season-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+}
+
+html.theme-winter .season-hero__btn {
+  min-height: 44px;
+  padding: 0.55rem 0.95rem;
+  border-radius: 0.9rem;
+  font-size: 0.86rem;
+  font-weight: 800;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+html.theme-winter .season-hero__btn--solid {
+  background: #fffdf8;
+  color: #1b4332;
+  border: 1px solid #fffdf8;
+}
+
+html.theme-winter .season-hero__btn--solid:hover {
+  background: #f6e7c1;
+  border-color: #f6e7c1;
+}
+
+html.theme-winter .season-hero__btn--ghost {
+  background: transparent;
+  color: #fffdf8;
+  border: 1px solid rgba(246, 231, 193, 0.85);
+}
+
+html.theme-winter .season-hero__btn--ghost:hover {
+  background: rgba(255, 253, 248, 0.1);
+}
+
+html.theme-winter .season-hero__btn:focus-visible,
+html.theme-winter .season-pick:focus-visible,
+html.theme-winter .season-picks__group-head button:focus-visible {
+  outline: 2px solid #f6e7c1;
+  outline-offset: 2px;
+}
+
+html.theme-winter .season-hero__ornaments {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+html.theme-winter .season-hero__flake {
+  position: absolute;
+  color: rgba(255, 253, 248, 0.22);
+}
+
+html.theme-winter .season-hero__flake--lg {
+  width: 92px;
+  height: 92px;
+  right: 1.25rem;
+  top: 0.8rem;
+}
+
+html.theme-winter .season-hero__flake--sm {
+  width: 42px;
+  height: 42px;
+  right: 6.5rem;
+  bottom: 0.85rem;
+  color: rgba(246, 231, 193, 0.35);
+}
+
+/* Light text on the deepened morning delivery banner. */
+html.theme-winter .delivery-banner__morning .text-yellow-100,
+html.theme-winter .delivery-banner__morning .text-yellow-200 {
+  color: #fffdf8;
+}
+
+/* Highlighted winter menus */
+html.theme-winter .season-picks {
+  margin: 0 0 1.5rem;
+  padding: 1rem 1rem 1.1rem;
+  border-radius: 1.5rem;
+  background: #fffdf8;
+  border: 1px solid #e4d3b0;
+  box-shadow: 0 8px 24px rgba(36, 25, 16, 0.04);
+}
+
+html.theme-winter .season-picks__head {
+  margin-bottom: 0.85rem;
+  padding: 0 0.15rem;
+}
+
+html.theme-winter .season-picks__title {
+  margin: 0;
+  color: #1b332b;
+  font-size: 1.15rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+html.theme-winter .season-picks__lead {
+  margin: 0.3rem 0 0;
+  color: #5c5148;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+html.theme-winter .season-picks__grid {
+  display: grid;
+  gap: 0.9rem;
+}
+
+html.theme-winter .season-picks__group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.45rem;
+}
+
+html.theme-winter .season-picks__group-head h3 {
+  margin: 0;
+  color: #7f1d2a;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+html.theme-winter .season-picks__group-head button {
+  border: 0;
+  background: transparent;
+  color: #1b4332;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  min-height: 32px;
+  padding: 0 0.15rem;
+}
+
+html.theme-winter .season-picks__list {
+  display: grid;
+  gap: 0.45rem;
+}
+
+html.theme-winter .season-pick {
+  display: flex;
+  gap: 0.7rem;
+  align-items: center;
+  padding: 0.45rem;
+  border-radius: 1rem;
+  background: #fffdf8;
+  border: 1px solid #eadfcd;
+  text-decoration: none;
+  color: inherit;
+}
+
+html.theme-winter .season-pick:hover {
+  border-color: #c6a15a;
+}
+
+html.theme-winter .season-pick__img {
+  width: 4.25rem;
+  height: 4.25rem;
+  border-radius: 0.75rem;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: #f3eee4;
+}
+
+html.theme-winter .season-pick__body {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+}
+
+html.theme-winter .season-pick__kicker {
+  color: #1b4332;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+html.theme-winter .season-pick__name {
+  color: #241910;
+  font-size: 0.92rem;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+html.theme-winter .season-pick__meta {
+  color: #6f6256;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+/* Roulette card: pine, so it stays distinct from the cranberry delivery banner */
+html.theme-winter .season-roulette {
+  background-image: linear-gradient(105deg, #163528 0%, #1f4d3a 58%, #6b2a24 100%);
+}
+
+/* Night delivery banner, when it is the active slot */
+html.theme-winter .delivery-banner__night {
+  background-image: linear-gradient(105deg, #10241c 0%, #1b3a2f 62%, #3f2a24 100%);
+  border-color: rgba(198, 161, 90, 0.35);
+}
+
+html.theme-winter .delivery-banner__night .text-cyan-300,
+html.theme-winter .delivery-banner__night .text-indigo-200,
+html.theme-winter .delivery-banner__night .text-indigo-300 {
+  color: #f6e7c1;
+}
+
+html.theme-winter .delivery-banner__night .bg-indigo-900 {
+  background-color: rgba(16, 36, 28, 0.72);
+  color: #f6e7c1;
+  border-color: rgba(246, 231, 193, 0.35);
+}
+
+html.theme-winter .delivery-banner__night .bg-cyan-400 {
+  background-color: #f6e7c1;
+  color: #143028;
+}
+
+/* Footer */
+html.theme-winter .site-footer {
+  background-color: #143028;
+  border-top: 3px solid #c6a15a;
+  color: #d5e4db;
+}
+
+html.theme-winter .site-footer .site-footer__note {
+  background: rgba(8, 22, 17, 0.45);
+  border-color: rgba(198, 161, 90, 0.38);
+  color: #e7f2eb;
+}
+
+html.theme-winter .site-footer .site-footer__note .font-bold {
+  color: #fffdf8;
+}
+
+html.theme-winter .site-footer .text-gray-400,
+html.theme-winter .site-footer .text-gray-500 {
+  color: #d5e4db;
+}
+
+html.theme-winter .site-footer .text-red-500 {
+  color: #f0d48a;
+}
+
+html.theme-winter .site-footer .fill-red-500 {
+  fill: #f0d48a;
+}
+
+/* Snow. Fixed, non-interactive, under the header (z-40) and modals (z-50). */
+html.theme-winter .season-snow {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 30;
+}
+
+html.theme-winter .season-snow__flake {
+  position: absolute;
+  top: -12px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(198, 161, 90, 0.28);
+  animation-name: season-snow-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes season-snow-fall {
+  0% {
+    transform: translate3d(0, -8vh, 0);
+  }
+  100% {
+    transform: translate3d(var(--drift, 12px), 110vh, 0);
+  }
+}
+
+@media (max-width: 639px) {
+  html.theme-winter .season-hero__flake--lg {
+    width: 52px;
+    height: 52px;
+    right: -0.35rem;
+    top: -0.45rem;
+  }
+
+  html.theme-winter .season-hero__flake--sm {
+    display: none;
+  }
+}
+
+@media (min-width: 640px) {
+  html.theme-winter .season-hero {
+    padding: 1.4rem 1.5rem 1.45rem;
+  }
+
+  html.theme-winter .season-hero__title {
+    font-size: 2.15rem;
+  }
+
+  html.theme-winter .season-hero__lead {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 768px) {
+  html.theme-winter .season-picks__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.1rem;
+  }
+
+  html.theme-winter .season-hero__flake--sm {
+    right: 8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.theme-winter .season-snow {
+    display: none;
+  }
+}

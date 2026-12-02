@@ -10,10 +10,10 @@ interface FooterProps {
 
 export const Footer: React.FC<FooterProps> = ({ countryMode }) => {
   return (
-    <footer className="bg-gray-900 text-gray-400 py-10 border-t border-gray-800 text-xs mt-16">
+    <footer className="site-footer bg-gray-900 text-gray-400 py-10 border-t border-gray-800 text-xs mt-16">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
         {/* 공정거래위원회 파트너스 고지 배너 */}
-        <div className="p-4 rounded-xl bg-gray-800/80 border border-gray-700 text-gray-300 flex items-start gap-3">
+        <div className="site-footer__note p-4 rounded-xl bg-gray-800/80 border border-gray-700 text-gray-300 flex items-start gap-3">
           <ShieldAlert className="w-5 h-5 text-amber-400 flex-shrink-0 mt-0.5" />
           <div className="space-y-1">
             <p className="font-bold text-gray-200">

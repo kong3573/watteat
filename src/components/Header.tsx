@@ -3,7 +3,8 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { CountryMode } from '@/types/menu';
-import { Settings, UtensilsCrossed, Rocket, ShieldCheck } from 'lucide-react';
+import { isWinterTheme } from '@/config/season';
+import { Settings, UtensilsCrossed, Rocket } from 'lucide-react';
 
 interface HeaderProps {
   countryMode?: CountryMode;
@@ -85,14 +86,14 @@ export const Header: React.FC<HeaderProps> = ({
   };
 
   return (
-    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-2xs">
+    <header className="site-header sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-2xs">
       <div className="max-w-6xl mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2">
         {/* 좌측 로고 & 브랜드 타이틀 */}
         <div className="flex items-center space-x-2.5 flex-shrink-0 group min-w-0">
           <button
             type="button"
             onClick={handleLogoClick}
-            className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-gradient-to-tr from-red-500 to-amber-500 flex items-center justify-center text-white shadow-md shadow-red-500/20 group-hover:scale-105 transition-transform flex-shrink-0 cursor-pointer"
+            className="season-logo w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-gradient-to-tr from-red-500 to-amber-500 flex items-center justify-center text-white shadow-md shadow-red-500/20 group-hover:scale-105 transition-transform flex-shrink-0 cursor-pointer"
             title="왓잇 (Watteat) - 매일의 메뉴 고민 해결"
           >
             <UtensilsCrossed className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
@@ -116,6 +117,21 @@ export const Header: React.FC<HeaderProps> = ({
               <Rocket className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-red-500 fill-red-500" />
               <span className="hidden sm:inline">로켓배송</span>
             </span>
+            {isWinterTheme && (
+              <span className="season-badge" title="12월 겨울 에디션">
+                <svg className="season-badge__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.7"
+                    strokeLinecap="round"
+                    d="M12 3v18M5 7.5l14 9M19 7.5l-14 9"
+                  />
+                  <circle cx="12" cy="12" r="1.35" fill="currentColor" />
+                </svg>
+                <span className="hidden sm:inline">겨울 에디션</span>
+              </span>
+            )}
           </Link>
         </div>
 
@@ -125,7 +141,7 @@ export const Header: React.FC<HeaderProps> = ({
           <button
             type="button"
             onClick={onOpenRoulette}
-            className="flex items-center gap-1 px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 text-white font-extrabold text-xs shadow-xs hover:from-amber-600 hover:to-orange-600 active:scale-95 transition-all cursor-pointer flex-shrink-0"
+            className="season-roulette-btn flex items-center gap-1 px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 text-white font-extrabold text-xs shadow-xs hover:from-amber-600 hover:to-orange-600 active:scale-95 transition-all cursor-pointer flex-shrink-0"
             title="메뉴 룰렛 돌리기"
           >
             <span className="text-xs sm:text-sm leading-none">🎲</span>

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { isWinterTheme } from "@/config/season";
+import { Snowfall } from "@/components/Snowfall";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -116,7 +118,7 @@ export default function RootLayout({
     <html
       lang="ko"
       suppressHydrationWarning
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased${isWinterTheme ? " theme-winter" : ""}`}
     >
       <head>
         {/* Static export must include the standard gtag.js snippet in every page's HTML head.
@@ -139,7 +141,10 @@ gtag('config', 'G-EVNL0VPBYB');`,
           dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteJsonLd) }}
         />
       </head>
-      <body className="min-h-full flex flex-col bg-neutral-50 text-neutral-900" suppressHydrationWarning>{children}</body>
+      <body className="min-h-full flex flex-col bg-neutral-50 text-neutral-900" suppressHydrationWarning>
+        <Snowfall />
+        {children}
+      </body>
     </html>
   );
 }
