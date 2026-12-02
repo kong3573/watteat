@@ -12,6 +12,10 @@ import { MenuRoulette } from '@/components/MenuRoulette';
 import { MenuDetailModal } from '@/components/MenuDetailModal';
 import { SettingsModal } from '@/components/SettingsModal';
 import { Footer } from '@/components/Footer';
+import { SeasonHero } from '@/components/SeasonHero';
+import { WinterPicks } from '@/components/WinterPicks';
+import { isWinterTheme } from '@/config/season';
+import { getWinterPicks } from '@/lib/winterPicks';
 import {
   getFavoriteMenuIds,
   toggleFavoriteMenuId,
@@ -168,6 +172,30 @@ export default function Home() {
     setSearchQuery('');
   };
 
+  const winterPicks = isWinterTheme ? getWinterPicks() : { soups: [], parties: [] };
+
+  const showWinterPicks =
+    isWinterTheme &&
+    searchQuery.trim() === '' &&
+    selectedCategory === 'all' &&
+    selectedTag === 'all' &&
+    (winterPicks.soups.length > 0 || winterPicks.parties.length > 0);
+
+  const browseTheme = (themeId: 'soup_warm' | 'party_special') => {
+    setSelectedCategory('all');
+    setSelectedTag(themeId);
+    setSearchQuery('');
+    const reduce =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.requestAnimationFrame(() => {
+      document.getElementById('menu-browser')?.scrollIntoView({
+        behavior: reduce ? 'auto' : 'smooth',
+        block: 'start',
+      });
+    });
+  };
+
   return (
     <div className="min-h-screen bg-neutral-50 flex flex-col selection:bg-red-500 selection:text-white">
       {/* 헤더 */}
@@ -179,6 +207,14 @@ export default function Home() {
       />
 
       <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6">
+        {isWinterTheme && (
+          <SeasonHero
+            countryMode={countryMode}
+            onShowSoups={() => browseTheme('soup_warm')}
+            onShowParty={() => browseTheme('party_special')}
+          />
+        )}
+
         {/* 실시간 배송 타임라인 배너 */}
         <TimeBanner
           countryMode={countryMode}
@@ -187,7 +223,7 @@ export default function Home() {
         />
 
         {/* 메인 룰렛 유도 카드 */}
-        <div className="bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 rounded-3xl p-5 sm:p-6 text-white shadow-lg shadow-orange-500/15 mb-6 sm:mb-8 relative overflow-hidden">
+        <div className="season-roulette bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 rounded-3xl p-5 sm:p-6 text-white shadow-lg shadow-orange-500/15 mb-6 sm:mb-8 relative overflow-hidden">
           <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-5 sm:gap-6">
             <div className="space-y-2 text-center md:text-left">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-xs font-extrabold text-yellow-100">
@@ -218,6 +254,15 @@ export default function Home() {
 
           <div className="absolute -right-8 -bottom-8 w-48 h-48 bg-white/10 rounded-full blur-2xl pointer-events-none" />
         </div>
+
+        {showWinterPicks && (
+          <WinterPicks
+            countryMode={countryMode}
+            soups={winterPicks.soups}
+            parties={winterPicks.parties}
+            onBrowse={browseTheme}
+          />
+        )}
 
         {showLatestBroadcasts && (
           <section className="mb-6 sm:mb-8" aria-labelledby="latest-broadcast-heading">
@@ -276,6 +321,7 @@ export default function Home() {
         )}
 
         {/* 카테고리 & 검색 필터 */}
+        <div id="menu-browser" className="scroll-mt-20">
         <CategoryFilter
           countryMode={countryMode}
           selectedCategory={selectedCategory}
@@ -384,6 +430,7 @@ export default function Home() {
               </button>
             </div>
           )}
+        </div>
         </div>
 
         {/* 메뉴 카드 그리드 (점진적 최적화 렌더링) */}

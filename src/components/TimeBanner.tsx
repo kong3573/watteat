@@ -68,7 +68,7 @@ export const TimeBanner: React.FC<TimeBannerProps> = ({
 
   if (countryMode === 'US') {
     return (
-      <div className="bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 text-white py-4 px-4 sm:px-6 rounded-2xl shadow-lg my-4 sm:my-6">
+      <div className="delivery-banner delivery-banner__us bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 text-white py-4 px-4 sm:px-6 rounded-2xl shadow-lg my-4 sm:my-6">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center space-x-3">
             <div className="p-2.5 sm:p-3 bg-blue-500/20 rounded-xl border border-blue-400/30 text-blue-300">
@@ -102,10 +102,10 @@ export const TimeBanner: React.FC<TimeBannerProps> = ({
   }
 
   return (
-    <div className="relative overflow-hidden rounded-2xl sm:rounded-3xl shadow-md my-4 sm:my-6 transition-all" suppressHydrationWarning>
+    <div className="delivery-banner relative overflow-hidden rounded-2xl sm:rounded-3xl shadow-md my-4 sm:my-6 transition-all" suppressHydrationWarning>
       {isMorningSlot ? (
         /* 오전/새벽 배너: 오늘 저녁 도착 */
-        <div className="bg-gradient-to-r from-amber-500 via-orange-500 to-red-500 text-white p-4 sm:p-6">
+        <div className="delivery-banner__morning bg-gradient-to-r from-amber-500 via-orange-500 to-red-500 text-white p-4 sm:p-6">
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
             <div className="flex items-center space-x-3 sm:space-x-3.5">
               <div className="p-2.5 sm:p-3 bg-white/20 backdrop-blur-md rounded-2xl border border-white/30 text-yellow-100 shadow-inner flex-shrink-0">
@@ -154,7 +154,7 @@ export const TimeBanner: React.FC<TimeBannerProps> = ({
         </div>
       ) : (
         /* 오후/야간 배너: 내일 아침 문 앞 도착 (새벽배송) */
-        <div className="bg-gradient-to-r from-slate-900 via-indigo-950 to-blue-900 text-white p-4 sm:p-6 border border-indigo-800/40">
+        <div className="delivery-banner__night bg-gradient-to-r from-slate-900 via-indigo-950 to-blue-900 text-white p-4 sm:p-6 border border-indigo-800/40">
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
             <div className="flex items-center space-x-3 sm:space-x-3.5">
               <div className="p-2.5 sm:p-3 bg-indigo-500/20 backdrop-blur-md rounded-2xl border border-indigo-400/30 text-indigo-200 shadow-inner flex-shrink-0">
