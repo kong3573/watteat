@@ -394,6 +394,14 @@ html.theme-winter .site-footer .text-gray-500 {
   color: #d5e4db;
 }
 
+html.theme-winter .site-footer .site-footer__privacy {
+  color: #f0d48a;
+}
+
+html.theme-winter .site-footer .site-footer__privacy:hover {
+  color: #fffdf8;
+}
+
 html.theme-winter .site-footer .text-red-500 {
   color: #f0d48a;
 }
