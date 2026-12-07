@@ -40,6 +40,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'daily' as const,
       priority: 1.0,
     },
+    {
+      url: `${baseUrl}/privacy`,
+      lastModified: '2026-12-07',
+      changeFrequency: 'yearly' as const,
+      priority: 0.4,
+    },
     ...menuUrls,
   ];
 }

@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Link from 'next/link';
 import { CountryMode } from '@/types/menu';
 import { ShieldAlert, Heart } from 'lucide-react';
 
@@ -28,12 +29,21 @@ export const Footer: React.FC<FooterProps> = ({ countryMode }) => {
         </div>
 
         {/* 푸터 하단 정보 */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-gray-800 text-[11px]">
+        <div className="flex flex-col sm:flex-row sm:flex-wrap items-center justify-between gap-3 sm:gap-4 pt-4 border-t border-gray-800 text-[11px]">
           <div className="flex items-center space-x-2">
             <span className="font-extrabold text-white">왓잇 (Watteat)</span>
             <span>•</span>
             <span>오늘 뭐먹지? 내일 뭐먹지? 식사 메뉴 큐레이션</span>
           </div>
+
+          <nav aria-label="법적 고지">
+            <Link
+              href="/privacy"
+              className="site-footer__privacy font-bold text-amber-200 hover:text-white underline underline-offset-2"
+            >
+              개인정보처리방침
+            </Link>
+          </nav>
 
           <div className="flex items-center space-x-1 text-gray-500">
             <span>Made with</span>
