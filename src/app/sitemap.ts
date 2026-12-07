@@ -7,6 +7,8 @@ export const dynamic = 'force-static';
 const PUBLISHED_ON: Record<string, string> = {
   'korean-0021-maesaengioysterr': '2026-12-02',
   'korean-0022-spicypollackstew': '2026-12-02',
+  'korean-0023-budaesausagestew': '2026-12-07',
+  'korean-0024-crispyoysterjeon': '2026-12-07',
 };
 
 function freshLastModified(): Date {
