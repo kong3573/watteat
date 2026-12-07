@@ -1379,5 +1379,169 @@ export const KOREAN_MENUS: MenuItem[] = [
     "usOptionName": "Spicy Pollack Stew Kit",
     "amazonMealkitKeyword": "Spicy Pollack Stew Meal Kit",
     "instacartKeyword": "Pollack Radish Tofu Bean Sprouts"
+  },
+  {
+    "id": "korean-0023-budaesausagestew",
+    "name": "부대찌개",
+    "nameEn": "Budae Sausage Stew",
+    "category": "korean",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#든든한국물",
+      "#국물요리",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 30,
+    "difficulty": "쉬움",
+    "description": "햄 150g, 소시지 120g, 잘 익은 김치 200g에 떡과 라면사리를 넣고 치즈를 얹는 집밥 부대찌개입니다. 난이도는 쉬움, 조리 시간은 약 30분입니다.",
+    "descriptionEn": "Home budae jjigae with 150g ham, 120g sausage, and 200g ripe kimchi, plus rice cakes, ramen, and cheese. Difficulty: Easy, about 30 minutes.",
+    "imageUrl": "/images/menus/korean-0023-budaesausagestew.jpg",
+    "caloriesApprox": 860,
+    "coupangMealkitKeyword": "부대찌개 밀키트 햄",
+    "ingredients": [
+      {
+        "name": "햄",
+        "nameEn": "Ham",
+        "amount": "150g",
+        "coupangKeyword": "스팸 햄",
+        "amazonKeyword": "spam classic",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "라면사리",
+        "nameEn": "Ramen Noodles",
+        "amount": "1개",
+        "coupangKeyword": "라면사리",
+        "amazonKeyword": "ramen noodles",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "소시지",
+        "nameEn": "Sausage",
+        "amount": "120g",
+        "coupangKeyword": "비엔나소시지",
+        "amazonKeyword": "vienna sausages",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "잘 익은 배추김치",
+        "nameEn": "Ripe Napa Kimchi",
+        "amount": "200g",
+        "coupangKeyword": "묵은지",
+        "amazonKeyword": "napa kimchi",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "떡국떡",
+        "nameEn": "Rice Cakes",
+        "amount": "120g",
+        "coupangKeyword": "떡국떡",
+        "amazonKeyword": "korean rice cakes",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "슬라이스 치즈",
+        "nameEn": "Sliced Cheese",
+        "amount": "2장",
+        "coupangKeyword": "슬라이스 치즈",
+        "amazonKeyword": "sliced american cheese",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "햄 150g은 키친타월로 표면을 닦아 1cm 두께로 채 썹니다. 소시지 120g은 어슷하게 썰고, 잘 익은 배추김치 200g은 한입 크기로 썬 뒤 국물을 컵에 따로 받아 둡니다. 떡국떡 120g은 찬물에 10분 담가 건지고, 라면사리 1개는 반으로 부러 둡니다.",
+      "냄비에 식용유 1큰술을 두르고 김치를 중불에서 3분간 볶습니다. 다진 마늘 1큰술과 고춧가루 1큰술을 넣어 김치 가장자리가 부드러워지고 붉은 기름이 돌면, 받아 둔 김치 국물과 물 700ml를 붓습니다.",
+      "햄과 소시지를 넣고 뚜껑을 덮어 중불에서 6분간 끓이며 거품을 걷습니다. 햄과 소시지에서 간이 나오므로 라면 스프는 넣지 않습니다. 국물이 싱거우면 국간장 1작은술만 더합니다.",
+      "떡을 먼저 넣고 4분 끓인 다음 라면사리를 올립니다. 면이 풀릴 때까지만 3분 더 끓이고 불을 끕니다. 슬라이스 치즈 2장을 국물 위에 얹어 잔열로 녹이고 송송 썬 대파를 올립니다. 치즈를 끓는 국물에 오래 두면 기름만 뜨고 면이 불어집니다."
+    ],
+    "simpleRecipeEn": [
+      "Pat 150g ham dry and cut it into 1cm strips. Slice 120g sausage on a diagonal, chop 200g ripe kimchi and save the juice. Soak 120g rice cakes in cold water for 10 minutes, and break one block of ramen in half.",
+      "Stir-fry the kimchi in 1 tbsp oil for 3 minutes. Add 1 tbsp minced garlic and 1 tbsp gochugaru until the edges soften and the oil turns red, then pour in the reserved juice and 700ml water.",
+      "Add the ham and sausage, cover, and simmer 6 minutes, skimming the foam. Skip the ramen seasoning packet, since the ham and sausage are already salty. If the broth is bland, add only 1 tsp soup soy sauce.",
+      "Cook the rice cakes for 4 minutes, then add the ramen and boil just 3 minutes, until the strands loosen. Turn off the heat, lay 2 cheese slices on the broth so they melt in the residual heat, and finish with scallions. Boiling the cheese makes the broth greasy and the noodles soggy."
+    ],
+    "usOptionName": "Budae Sausage Stew Kit",
+    "amazonMealkitKeyword": "Budae Sausage Stew Meal Kit",
+    "instacartKeyword": "Ham Sausage Kimchi Ramen Rice Cakes"
+  },
+  {
+    "id": "korean-0024-crispyoysterjeon",
+    "name": "굴전",
+    "nameEn": "Crispy Oyster Jeon",
+    "category": "korean",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 25,
+    "difficulty": "보통",
+    "description": "12월 생굴 200g에 부침가루와 계란을 얇게 입혀 노릇하게 부치는 굴전입니다. 난이도는 보통, 조리 시간은 약 25분입니다.",
+    "descriptionEn": "December oysters, 200g, coated thinly with pancake batter and egg and pan-fried until golden. Difficulty: Medium, about 25 minutes.",
+    "imageUrl": "/images/menus/korean-0024-crispyoysterjeon.jpg",
+    "caloriesApprox": 460,
+    "coupangMealkitKeyword": "굴전 밀키트 생굴",
+    "ingredients": [
+      {
+        "name": "생굴",
+        "nameEn": "Fresh Oysters",
+        "amount": "200g",
+        "coupangKeyword": "생굴",
+        "amazonKeyword": "fresh oysters",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "쪽파",
+        "nameEn": "Scallions",
+        "amount": "2대",
+        "coupangKeyword": "깐 쪽파",
+        "amazonKeyword": "green onions",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "부침가루",
+        "nameEn": "Pancake Mix",
+        "amount": "1컵",
+        "coupangKeyword": "부침가루",
+        "amazonKeyword": "korean pancake mix",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "계란",
+        "nameEn": "Eggs",
+        "amount": "2개",
+        "coupangKeyword": "신선란",
+        "amazonKeyword": "fresh eggs",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "생굴 200g은 옅은 소금물에 한 번만 흔들어 헹군 뒤, 키친타월로 굴마다 물기를 누릅니다. 엄지보다 큰 굴은 반으로 가릅니다. 쪽파 2대는 송송 썰어 반죽은 넣지 말고 옆에 둡니다. 굴에 물이 남아 있으면 옷이 미끄러집니다.",
+      "부침가루 1컵(120g)에 찬물 1/2컵을 넣어 숟가락에 얇게 묻는 농도로 맞춥니다. 계란 2개는 다른 볼에 풀어 소금 한 꼬집을 넣습니다. 굴은 부침 반죽에 얇게 굴린 다음 계란물에 한 번 통과시킵니다. 옷을 두껍게 묻히면 굴은 덜 익고 반죽만 남습니다.",
+      "팬에 식용유를 얇게 두르고 중불로 달군 다음, 굴을 서로 붙지 않게 올립니다. 앞면 2분, 가장자리가 노릇해지면 뒤집어 1분 30초만 더 굽습니다. 팬을 가득 채우면 김이 차서 눅눅해지니 두 차례로 나눕니다.",
+      "키친타월에 올려 기름을 걷습니다. 간장 1큰술, 식초 2작은술, 물 1큰술에 쪽파 절반을 섞어 초간장을 만들고, 남은 쪽파는 전 위에 올립니다. 굴 중심이 불투명해지면 더 굽지 않습니다. 오래 구우면 굴이 오그라들고 질겨집니다."
+    ],
+    "simpleRecipeEn": [
+      "Rinse 200g oysters once in lightly salted water and press each one dry. Halve any oyster larger than a thumb. Slice 2 scallions and keep them out of the batter. Wet oysters shed their coating.",
+      "Stir 1 cup (120g) pancake mix with 1/2 cup cold water until it clings slowly to a spoon. Beat 2 eggs with a pinch of salt in a second bowl. Roll each oyster thinly in the batter, then pass it through the egg. A thick coat leaves the oyster undercooked.",
+      "Film a pan with oil and heat it to medium. Lay the oysters apart. Cook 2 minutes, flip when the edges turn golden, and cook 1 minute 30 seconds more. Fry in two batches so the pan does not steam them soft.",
+      "Drain on a paper towel. Mix 1 tbsp soy sauce, 2 tsp vinegar, 1 tbsp water, and half the scallions for the dip, and scatter the rest over the jeon. Stop when the center of each oyster turns opaque. Longer frying shrinks the oyster and makes it tough."
+    ],
+    "usOptionName": "Crispy Oyster Jeon Kit",
+    "amazonMealkitKeyword": "Crispy Oyster Jeon Meal Kit",
+    "instacartKeyword": "Fresh Oysters Pancake Mix Eggs"
   }
 ];

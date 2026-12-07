@@ -25,6 +25,10 @@ function direction(word: string): string {
   return jong > 0 && jong !== 8 ? '으로' : '로';
 }
 
+function andWith(word: string): string {
+  return jongseong(word) > 0 ? '과' : '와';
+}
+
 function hash(value: string): number {
   let h = 2166136261;
   for (let i = 0; i < value.length; i += 1) {
@@ -61,8 +65,9 @@ export function buildRecipeGuide(menu: MenuItem): RecipeGuide {
     `${main?.name || '주재료'}(${main?.amount || ''})의 물기를 먼저 닦습니다. ${menu.name}${topic(menu.name)} 표면이 젖어 있으면 향이 흐려집니다.`,
     `${menu.name}${topic(menu.name)} ${main?.name || '주재료'}(${main?.amount || ''})부터 계량한 다음 손질하면 간이 안정됩니다.`,
   ];
+  const mainName = main?.name || '주재료';
   const sideTip = side
-    ? `${side.name}(${side.amount})는 팬이 달궈진 뒤에 넣습니다. ${main?.name || '주재료'}와 한꺼번에 올리지 마세요.`
+    ? `${side.name}(${side.amount})는 팬이 달궈진 뒤에 넣습니다. ${mainName}${andWith(mainName)} 한꺼번에 올리지 마세요.`
     : `양념은 한 번에 붓지 말고, ${menu.cookingTimeMinutes}분 일정의 중간에 한 번만 맛을 봅니다.`;
   const heatTip = /다이어트|저칼로리|식단/.test(menu.tags.join(' '))
     ? '기름은 키친타월로 걷어 담고, 소금은 불을 끄기 전에만 더합니다.'
