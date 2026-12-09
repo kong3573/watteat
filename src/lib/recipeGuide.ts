@@ -71,7 +71,7 @@ export function buildRecipeGuide(menu: MenuItem): RecipeGuide {
     : `양념은 한 번에 붓지 말고, ${menu.cookingTimeMinutes}분 일정의 중간에 한 번만 맛을 봅니다.`;
   const heatTip = /다이어트|저칼로리|식단/.test(menu.tags.join(' '))
     ? '기름은 키친타월로 걷어 담고, 소금은 불을 끄기 전에만 더합니다.'
-    : /찌개|탕|국|전골|라면|칼국수/.test(menu.name)
+    : /찌개|탕|국|전골|라면|칼국수|죽/.test(menu.name)
       ? '국물은 끓어오를 때 거품을 걷습니다. 소금은 마지막에 맞춥니다.'
       : `${menu.difficulty} 난이도에서는 팬을 먼저 달군 뒤 재료를 올려야 ${menu.cookingTimeMinutes}분 안에 겉면이 익습니다.`;
 

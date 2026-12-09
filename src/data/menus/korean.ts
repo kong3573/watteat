@@ -1543,5 +1543,137 @@ export const KOREAN_MENUS: MenuItem[] = [
     "usOptionName": "Crispy Oyster Jeon Kit",
     "amazonMealkitKeyword": "Crispy Oyster Jeon Meal Kit",
     "instacartKeyword": "Fresh Oysters Pancake Mix Eggs"
+  },
+  {
+    "id": "korean-0025-dongjiredbeanjuk",
+    "name": "동지 팥죽",
+    "nameEn": "Dongji Red Bean Porridge",
+    "category": "korean",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#든든한국물",
+      "#국물요리",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 70,
+    "difficulty": "보통",
+    "description": "단팥죽이 아니라, 불린 붉은팥 200g을 삶아 반만 으깨고 찹쌀가루 새알심을 넣은 뒤 소금으로 간하는 동지 팥죽입니다. 난이도는 보통, 조리 시간은 약 70분입니다.",
+    "descriptionEn": "Salted winter-solstice red bean porridge, not sweet danpatjuk: 200g soaked adzuki beans mashed only halfway, plus glutinous rice dumplings. Difficulty: Medium, about 70 minutes.",
+    "imageUrl": "/images/menus/korean-0025-dongjiredbeanjuk.jpg",
+    "caloriesApprox": 520,
+    "coupangMealkitKeyword": "동지 팥죽 밀키트 붉은팥",
+    "ingredients": [
+      {
+        "name": "붉은팥",
+        "nameEn": "Red Adzuki Beans",
+        "amount": "200g",
+        "coupangKeyword": "붉은팥",
+        "amazonKeyword": "dried adzuki beans",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "찹쌀가루",
+        "nameEn": "Glutinous Rice Flour",
+        "amount": "120g",
+        "coupangKeyword": "찹쌀가루",
+        "amazonKeyword": "glutinous rice flour",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "붉은팥 200g은 전날 밤 찬물에 8시간 불립니다. 불린 팥을 건져 냄비에 담고 물 1L를 부어 센 불에서 끓어오르면 첫 물은 따라 버립니다. 다시 찬물 1.2L를 붓고 중불에서 35분간 삶습니다. 팥알이 손가락으로 으깨지면 충분하고, 물이 졸아 바닥이 보이면 뜨거운 물 200ml만 보충합니다.",
+      "삶은 팥은 국물째 두고, 국자로 절반만 냄비 안에서 으깹니다. 나머지 절반은 알이 보이게 남겨 단팥 앙금처럼 매끈하게 거르지 않습니다. 중불에서 8분간 더 끓여 숟가락 등에 얇게 감길 농도로 맞춥니다.",
+      "찹쌀가루 120g에 소금 한 꼬집을 섞고, 팔팔 끓인 물 4큰술을 나눠 부어 귓볼처럼 부드러워질 때까지 치댑니다. 반죽이 손에 붙으면 가루를 1작은술, 부서지면 뜨거운 물을 1작은술만 더합니다. 지름 1.5cm 새알심으로 빚어 쟁반에 펼칩니다. 너무 크게 빚으면 속이 설익습니다.",
+      "팥죽을 다시 끓이고 새알심을 넣은 뒤, 떠오를 때까지 중불에서 4분, 떠오른 뒤 1분을 더 익힙니다. 불을 낮추고 소금 1작은술로 간합니다. 이 팥죽은 소금 간이 기본이라 설탕을 먼저 넣지 않습니다. 달게 먹고 싶을 때만 불을 끈 뒤 설탕 1작은술을 취향껏 더합니다."
+    ],
+    "simpleRecipeEn": [
+      "Soak 200g adzuki beans in cold water for 8 hours. Drain, cover with 1L water, and discard that first boil. Add 1.2L fresh water and simmer 35 minutes, until a bean crushes under a finger. If the pot goes dry, add only 200ml hot water.",
+      "Leave the beans in their liquid and mash only half of them in the pot. Keep the rest whole so this stays a porridge, not a smooth sweet paste. Simmer 8 minutes more, until it lightly coats a spoon.",
+      "Mix 120g glutinous rice flour with a pinch of salt and 4 tbsp boiling water, added a little at a time, until the dough feels like an earlobe. If it sticks, add 1 tsp flour; if it cracks, add 1 tsp hot water. Roll 1.5cm dumplings. Larger ones stay raw in the center.",
+      "Return the porridge to a boil, add the dumplings, and cook 4 minutes until they float, then 1 minute more. Lower the heat and season with 1 tsp salt. Salt is the seasoning. Add 1 tsp sugar only after the heat is off, and only if you want it sweeter."
+    ],
+    "usOptionName": "Dongji Red Bean Porridge Kit",
+    "amazonMealkitKeyword": "Red Bean Porridge Meal Kit",
+    "instacartKeyword": "Adzuki Beans Glutinous Rice Flour"
+  },
+  {
+    "id": "korean-0026-quailbeefjangjor",
+    "name": "메추리알 소고기 장조림",
+    "nameEn": "Soy Braised Beef Quail Eggs",
+    "category": "korean",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 45,
+    "difficulty": "보통",
+    "description": "소고기 홍두깨살 300g, 메추리알 12개, 꽈리고추 8개를 간장에 졸인 집밥 반찬입니다. 사태로 바꿔도 됩니다. 난이도는 보통, 조리 시간은 약 45분입니다.",
+    "descriptionEn": "A home banchan of 300g beef eye of round, 12 quail eggs, and 8 shishito peppers braised in soy sauce. Beef shank works too. Difficulty: Medium, about 45 minutes.",
+    "imageUrl": "/images/menus/korean-0026-quailbeefjangjor.jpg",
+    "caloriesApprox": 460,
+    "coupangMealkitKeyword": "메추리알 장조림 밀키트 소고기",
+    "ingredients": [
+      {
+        "name": "소고기 홍두깨살",
+        "nameEn": "Beef Eye of Round",
+        "amount": "300g",
+        "coupangKeyword": "소고기 홍두깨살",
+        "amazonKeyword": "beef eye of round",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "메추리알",
+        "nameEn": "Quail Eggs",
+        "amount": "12개",
+        "coupangKeyword": "메추리알",
+        "amazonKeyword": "quail eggs",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "꽈리고추",
+        "nameEn": "Shishito Peppers",
+        "amount": "8개",
+        "coupangKeyword": "꽈리고추",
+        "amazonKeyword": "shishito peppers",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "진간장",
+        "nameEn": "Soy Sauce",
+        "amount": "5큰술",
+        "coupangKeyword": "진간장",
+        "amazonKeyword": "soy sauce",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "소고기 홍두깨살 300g은 찬물에 20분 담가 핏물을 빼고 키친타월로 닦아 약 4cm 크기로 썹니다. 사태 300g으로 바꿔도 같은 순서로 갑니다. 메추리알 12개는 찬물에서 올려 끓으면 3분만 삶고 바로 찬물에 담근 뒤 껍질을 벗겨 둡니다. 꽈리고추 8개는 씻어 꼭지를 따고, 터지지 않게 꼬챙이로 몸통에 구멍 두 개만 냅니다.",
+      "냄비에 고기, 물 600ml, 대파 흰 부분 1대, 통마늘 3쪽을 넣고 중불에서 끓어오르면 거품을 걷습니다. 약불로 20분간 삶아 젓가락이 고기 중심에 들어가면 건집니다. 육수는 체에 한 번 걸러 250ml만 남겨 둡니다.",
+      "같은 냄비에 삶은 고기, 껍질 벗긴 메추리알, 진간장 5큰술, 설탕 1큰술, 다진 마늘 1작은술, 맛술 1큰술, 남겨 둔 육수 250ml를 넣습니다. 중불에서 끓으면 약불로 줄여 12분간 국물을 끼얹으며 졸입니다. 메추리알을 고기와 처음부터 오래 삶으면 표면이 쪼글쪼글해집니다.",
+      "국물이 3분의 1쯤 남고 윤기가 돌면 꽈리고추를 넣고 3분만 더 졸인 뒤 불을 끕니다. 고추를 먼저 넣으면 색이 탁해집니다. 참기름 1작은술과 통깨를 뿌리고 식혀 둡니다. 식는 동안 간이 고기와 알에 더 배어 다음날 밥반찬으로 좋습니다."
+    ],
+    "simpleRecipeEn": [
+      "Soak 300g beef eye of round for 20 minutes, pat it dry, and cut it into 4cm chunks. Beef shank can replace it in the same steps. Start 12 quail eggs in cold water, boil 3 minutes once it bubbles, then chill and peel them. Wash 8 shishito peppers, trim the stems, and poke two holes in each so they do not burst.",
+      "Put the beef in a pot with 600ml water, the white part of 1 scallion, and 3 garlic cloves. Skim the foam, then simmer 20 minutes on low, until a chopstick meets the center. Strain the broth and keep 250ml.",
+      "Return the beef to the pot with the peeled eggs, 5 tbsp soy sauce, 1 tbsp sugar, 1 tsp minced garlic, 1 tbsp mirin, and the 250ml broth. Boil, then reduce 12 minutes on low, basting as it cooks. Boiling the eggs with the beef from the start wrinkles them.",
+      "When about a third of the sauce remains and it looks glossy, add the peppers and simmer 3 minutes more. Peppers added earlier lose their color. Turn off the heat, finish with 1 tsp sesame oil and sesame seeds, and let it cool. The salt settles into the beef and eggs, so it is better the next day."
+    ],
+    "usOptionName": "Soy Braised Beef Quail Eggs Kit",
+    "amazonMealkitKeyword": "Soy Braised Beef Quail Eggs Meal Kit",
+    "instacartKeyword": "Beef Eye Round Quail Eggs Shishito"
   }
 ];
