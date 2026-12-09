@@ -9,6 +9,8 @@ const PUBLISHED_ON: Record<string, string> = {
   'korean-0022-spicypollackstew': '2026-12-02',
   'korean-0023-budaesausagestew': '2026-12-07',
   'korean-0024-crispyoysterjeon': '2026-12-07',
+  'korean-0025-dongjiredbeanjuk': '2026-12-09',
+  'korean-0026-quailbeefjangjor': '2026-12-09',
 };
 
 function freshLastModified(): Date {
