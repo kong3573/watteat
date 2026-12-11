@@ -1675,5 +1675,170 @@ export const KOREAN_MENUS: MenuItem[] = [
     "usOptionName": "Soy Braised Beef Quail Eggs Kit",
     "amazonMealkitKeyword": "Soy Braised Beef Quail Eggs Meal Kit",
     "instacartKeyword": "Beef Eye Round Quail Eggs Shishito"
+  },
+  {
+    "id": "korean-0027-winterporkmujjim",
+    "name": "돼지고기 무찜",
+    "nameEn": "Soy Braised Pork and Radish",
+    "category": "korean",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#주말특식",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 55,
+    "difficulty": "보통",
+    "description": "돼지 앞다리살 500g과 제철 겨울 무 400g을 집에서 만든 간장 양념에 조린 연말 밥상 메인 반찬입니다. 뼈 있는 소갈비찜이나 맑은 뭇국이 아닙니다. 난이도는 보통, 조리 시간은 약 55분입니다.",
+    "descriptionEn": "A year-end main dish of 500g boneless pork shoulder and 400g winter radish braised in a homemade soy sauce. It is not bone-in beef galbi jjim or a clear radish soup. Difficulty: Medium, about 55 minutes.",
+    "imageUrl": "/images/menus/korean-0027-winterporkmujjim.jpg",
+    "caloriesApprox": 580,
+    "coupangMealkitKeyword": "돼지고기 무찜 밀키트 돼지 앞다리살",
+    "ingredients": [
+      {
+        "name": "돼지 앞다리살",
+        "nameEn": "Pork Shoulder",
+        "amount": "500g",
+        "coupangKeyword": "돼지 앞다리살",
+        "amazonKeyword": "pork shoulder",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "무",
+        "nameEn": "Korean Radish",
+        "amount": "400g",
+        "coupangKeyword": "세척 무",
+        "amazonKeyword": "korean radish",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "양파",
+        "nameEn": "Onion",
+        "amount": "1/2개",
+        "coupangKeyword": "양파",
+        "amazonKeyword": "yellow onion",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "대파",
+        "nameEn": "Scallion",
+        "amount": "1대",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "green onions",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "진간장",
+        "nameEn": "Soy Sauce",
+        "amount": "4큰술",
+        "coupangKeyword": "진간장",
+        "amazonKeyword": "soy sauce",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "돼지 앞다리살 500g은 키친타월로 물기를 닦고 4cm 크기로 썹니다. 찬물에 15분 담가 핏물을 뺀 뒤 다시 닦습니다. 무 400g은 껍질을 벗기고 3cm 두께 사각으로 썬 다음 모서리를 조금 다듬어 끓일 때 부서지지 않게 합니다. 양파 1/2개는 굵게 썰고, 대파 1대는 흰 부분과 초록 부분을 나눕니다. 뼈가 붙은 소갈비나 맑은 양지 국과 달리, 앞다리살은 뼈 없이 덩어리로 조립니다.",
+      "두꺼운 냄비에 식용유 1큰술을 두르고 중불에서 고기를 면마다 약 1분씩 볶아 겉면만 색을 냅니다. 고인 기름이 많으면 키친타월로 한 번 걷습니다. 다진 마늘 1큰술, 다진 생강 1/2작은술, 양파를 넣고 1분 더 볶습니다. 시판 갈비찜 양념은 붓지 않고, 간은 다음 단계의 진간장으로만 맞춥니다.",
+      "진간장 4큰술, 설탕 1.5큰술, 맛술 2큰술, 물 450ml, 대파 흰 부분을 넣습니다. 끓어오르면 거품을 걷고 뚜껑을 덮어 약불에서 25분간 조립니다. 국물이 반 아래로 줄면 뜨거운 물 80ml만 보충합니다. 앞다리살은 압력솥 없이 이 시간이면 젓가락이 들어갑니다. 무는 아직 넣지 않습니다. 처음부터 같이 넣으면 무가 먼저 부스러집니다.",
+      "무를 고기 사이에 두고 중불에서 15분간 국물을 끼얹으며 졸입니다. 무가 반투명해지고 젓가락이 쑥 들어가면 대파 초록 부분을 올리고 1분만 두었다가 불을 끕니다. 국물이 윤기 있게 처음의 3분의 1쯤 남으면 참기름 1작은술과 통깨를 뿌립니다. 설탕을 더 넣으면 색만 검어지니 적힌 양에서 멈춥니다. 식히면 간이 배어 다음날 밥반찬으로 더 좋습니다."
+    ],
+    "simpleRecipeEn": [
+      "Pat 500g pork shoulder dry, cut it into 4cm chunks, soak it in cold water for 15 minutes, and pat it dry again. Peel 400g radish, cut it into 3cm squares, and trim the corners so the pieces hold together. Slice half an onion and split 1 scallion into white and green parts. This is boneless shoulder, not bone-in beef ribs or a clear brisket soup.",
+      "Film a heavy pot with 1 tbsp oil and sear each side of the pork for about 1 minute, just until colored. Blot extra fat with a paper towel. Add 1 tbsp minced garlic, 1/2 tsp minced ginger, and the onion, and cook 1 minute more. Do not pour in a bottled galbi sauce. The soy sauce in the next step is the seasoning.",
+      "Add 4 tbsp soy sauce, 1.5 tbsp sugar, 2 tbsp mirin, 450ml water, and the white scallion. Skim the foam, cover, and braise 25 minutes on low. If the liquid drops below half, add only 80ml hot water. The shoulder turns tender in this time without a pressure cooker. Leave the radish out. Added now, it falls apart before the pork is done.",
+      "Nestle the radish between the pork and reduce 15 minutes on medium, basting as it cooks. When the radish is translucent and a chopstick slips in, add the green scallion, wait 1 minute, and turn off the heat. Finish with 1 tsp sesame oil and sesame seeds once about a third of the glossy sauce remains. Extra sugar only darkens it. It tastes better the next day, after the sauce settles in."
+    ],
+    "usOptionName": "Soy Braised Pork and Radish Kit",
+    "amazonMealkitKeyword": "Soy Braised Pork Radish Meal Kit",
+    "instacartKeyword": "Pork Shoulder Korean Radish"
+  },
+  {
+    "id": "korean-0028-jeonjugukbapsoup",
+    "name": "전주식 콩나물국밥",
+    "nameEn": "Jeonju Bean Sprout Rice Soup",
+    "category": "korean",
+    "mealTime": [
+      "breakfast",
+      "lunch"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#든든한국물",
+      "#국물요리",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 25,
+    "difficulty": "보통",
+    "description": "콩나물 400g만 끓인 맑은 국물에 따뜻한 밥과 수란을 올리는 전주식 해장 국밥입니다. 굴과 매생이는 넣지 않습니다. 난이도는 보통, 조리 시간은 약 25분입니다.",
+    "descriptionEn": "A Jeonju-style hangover rice soup: clear broth from 400g bean sprouts, hot rice, and a poached egg. No oysters and no sea moss. Difficulty: Medium, about 25 minutes.",
+    "imageUrl": "/images/menus/korean-0028-jeonjugukbapsoup.jpg",
+    "caloriesApprox": 480,
+    "coupangMealkitKeyword": "전주식 콩나물국밥 밀키트 콩나물",
+    "ingredients": [
+      {
+        "name": "콩나물",
+        "nameEn": "Bean Sprouts",
+        "amount": "400g",
+        "coupangKeyword": "콩나물",
+        "amazonKeyword": "mung bean sprouts",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "계란",
+        "nameEn": "Eggs",
+        "amount": "2개",
+        "coupangKeyword": "신선란",
+        "amazonKeyword": "fresh eggs",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "밥",
+        "nameEn": "Cooked Rice",
+        "amount": "2공기",
+        "coupangKeyword": "즉석밥",
+        "amazonKeyword": "cooked white rice",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "새우젓",
+        "nameEn": "Salted Shrimp",
+        "amount": "1큰술",
+        "coupangKeyword": "새우젓",
+        "amazonKeyword": "salted shrimp",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "쪽파",
+        "nameEn": "Scallions",
+        "amount": "2대",
+        "coupangKeyword": "깐 쪽파",
+        "amazonKeyword": "green onions",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "콩나물 400g은 흐르는 물에 흔들어 씻고, 떠오르는 껍질만 걷습니다. 머리는 떼지 않습니다. 쪽파 2대는 송송 썰고, 새우젓 1큰술은 다져 종지에 담아 둡니다. 밥 2공기는 전자레인지에 1분 데워 그릇에 나눕니다. 굴, 매생이, 무는 이 국밥에 넣지 않습니다. 국물은 콩나물만으로 냅니다.",
+      "냄비에 콩나물과 물 1.2L를 넣고 뚜껑을 덮어 중불로 올립니다. 끓기 시작하면 뚜껑을 열지 않은 채 12분 더 끓입니다. 중간에 뚜껑을 열면 콩나물 비린내가 남습니다. 줄기가 반투명해지면 거품을 한 번 걷고, 국간장 1작은술과 소금 1/2작은술만 넣습니다. 새우젓은 국에 풀지 않습니다. 미리 풀면 국물이 탁해지고 비린맛이 납니다.",
+      "작은 냄비에 물 600ml와 식초 1큰술을 넣어 끓으면 약불로 줄입니다. 계란 2개는 작은 컵에 하나씩 깨 두고, 국물 가운데에 소용돌이를 만든 뒤 컵을 수면에 가깝게 대고 천천히 미끄러뜨립니다. 흰자가 노른자를 감을 때까지 2분 30초만 익혀 건집니다. 물이 세게 끓으면 흰자가 흩어지니, 거품이 겨우 올라오는 불을 유지합니다.",
+      "데운 밥 위에 콩나물과 국물을 붓고 수란을 올립니다. 쪽파를 얹고 김치는 옆에 냅니다. 새우젓은 먹는 사람이 조금씩 떠 넣게 합니다. 수란 노른자가 밥에 섞이면 완성입니다. 계란을 국에 풀어 계란국처럼 만들지 않고, 굴국밥처럼 해산물을 넣지도 않습니다."
+    ],
+    "simpleRecipeEn": [
+      "Rinse 400g bean sprouts under running water and lift off only the loose skins. Leave the heads on. Slice 2 scallions, chop 1 tbsp salted shrimp into a small dish, and warm 2 bowls of rice for 1 minute. Do not add oysters, sea moss, or radish. The broth is bean sprouts alone.",
+      "Cover the sprouts with 1.2L water and bring them to a boil. Once it boils, keep the lid on for 12 minutes more. Opening the lid leaves a raw sprout smell. When the stems turn translucent, skim once and season with only 1 tsp soup soy sauce and 1/2 tsp salt. Do not stir the salted shrimp into the pot. It clouds the broth and tastes fishy if it boils.",
+      "Boil 600ml water with 1 tbsp vinegar, then lower the heat. Crack each of 2 eggs into a small cup, swirl the water, and slide an egg in close to the surface. Poach 2 minutes 30 seconds, until the white wraps the yolk, and lift it out. A hard boil shreds the white, so keep the water at a bare simmer.",
+      "Ladle sprouts and broth over the hot rice and set a poached egg on top. Add the scallions, and serve kimchi on the side. Each person stirs in a little salted shrimp. It is done when the yolk runs into the rice. Do not beat the egg into the soup, and do not add seafood the way an oyster rice soup would."
+    ],
+    "usOptionName": "Jeonju Bean Sprout Rice Soup Kit",
+    "amazonMealkitKeyword": "Jeonju Bean Sprout Rice Soup Meal Kit",
+    "instacartKeyword": "Bean Sprouts Eggs Rice Salted Shrimp"
   }
 ];
