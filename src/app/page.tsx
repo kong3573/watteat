@@ -144,7 +144,11 @@ export default function Home() {
 
   const latestBroadcasts = useMemo(() => {
     return MENUS_DATA.filter(
-      (item) => item.tvFeature?.broadcastDate?.startsWith('2026.11') || item.tags.includes('#2026년11월')
+      (item) =>
+        item.tvFeature?.broadcastDate?.startsWith('2026.11') ||
+        item.tvFeature?.broadcastDate?.startsWith('2026.12') ||
+        item.tags.includes('#2026년11월') ||
+        item.tags.includes('#2026년12월')
     ).sort((a, b) => (b.tvFeature?.broadcastDate || '').localeCompare(a.tvFeature?.broadcastDate || ''));
   }, []);
 
@@ -289,7 +293,7 @@ export default function Home() {
                   최신 방송 화제 레시피
                 </h2>
                 <p className="text-xs sm:text-sm text-gray-500 mt-1">
-                  2026년 11월 KBS2 신상출시 편스토랑과 MBC 전지적 참견 시점에서 소개된 메뉴입니다.
+                  2026년 12월 MBN 알토란, 11월 KBS2 신상출시 편스토랑과 MBC 전지적 참견 시점에서 소개된 메뉴입니다.
                 </p>
               </div>
             </div>

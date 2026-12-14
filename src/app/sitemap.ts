@@ -13,6 +13,7 @@ const PUBLISHED_ON: Record<string, string> = {
   'korean-0026-quailbeefjangjor': '2026-12-09',
   'korean-0027-winterporkmujjim': '2026-12-11',
   'korean-0028-jeonjugukbapsoup': '2026-12-11',
+  'tv-108-cabbagedoenjangsoup': '2026-12-14',
 };
 
 function freshLastModified(): Date {
@@ -30,7 +31,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const menuUrls = MENUS_DATA.map((menu) => {
     const freshBroadcast =
-      menu.tvFeature?.broadcastDate?.startsWith('2026.11') || menu.tags.includes('#2026년11월');
+      menu.tvFeature?.broadcastDate?.startsWith('2026.11') ||
+      menu.tvFeature?.broadcastDate?.startsWith('2026.12') ||
+      menu.tags.includes('#2026년11월') ||
+      menu.tags.includes('#2026년12월');
     return {
       url: `${baseUrl}/menu/${menu.id}`,
       lastModified: PUBLISHED_ON[menu.id] ?? lastModified,

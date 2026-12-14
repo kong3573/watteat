@@ -126,6 +126,8 @@ export function matchMenuItemTheme(item: MenuItem, themeId: string): boolean {
             '#MBC전참시',
             '#나혼자산다',
             '#2026년11월',
+            '#2026년12월',
+            '#MBN알토란',
           ].includes(t)
         )
       );

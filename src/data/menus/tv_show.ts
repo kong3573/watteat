@@ -2,6 +2,150 @@ import { MenuItem } from '@/types/menu';
 
 export const TV_SHOW_MENUS: MenuItem[] = [
   {
+    "id": "tv-108-cabbagedoenjangsoup",
+    "name": "[MBN 알토란] 이루네표 양배추된장국",
+    "nameEn": "[MBN Altoran] Irune Cabbage Doenjang Soup",
+    "category": "tv_show",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#방송화제",
+      "#최신레시피",
+      "#2026년12월",
+      "#MBN알토란",
+      "#이루네",
+      "#든든한국물",
+      "#국물요리"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#ViralRecipe",
+      "#December2026",
+      "#Soup"
+    ],
+    "cookingTimeMinutes": 25,
+    "difficulty": "쉬움",
+    "description": "2026년 12월 13일 MBN 알토란 623회 「상상 초월 별미 열전」에서 가수 이루네가 선보인 양배추된장국입니다. 멸치육수 1.5L에 된장 3큰술과 고추장 1큰술을 풀고, 양배추 250g을 먼저 끓여 단맛을 낸 뒤 양파와 애호박을 올립니다. 참치액젓은 공식 분량이 없어 기호에 맞게 간합니다.",
+    "descriptionEn": "Cabbage doenjang soup from singer Irune on MBN Altoran episode 623, aired December 13, 2026. Doenjang and gochujang season 1.5L of anchovy broth, and the cabbage goes in first for sweetness. Tuna fish sauce is added to taste.",
+    "imageUrl": "/images/menus/tv-108-cabbagedoenjangsoup.jpg",
+    "tvFeature": {
+      "showName": "MBN 알토란",
+      "broadcastDate": "2026.12.13",
+      "episodeTitle": "623회 상상 초월 별미 열전",
+      "mediaReviewSummary": "된장과 고추장을 배합하고, 양배추를 먼저 끓여 단맛을 낸 국",
+      "deliveryType": "rocket",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "양배추 된장 고추장",
+    "ingredients": [
+      {
+        "name": "양배추",
+        "nameEn": "Cabbage",
+        "amount": "250g",
+        "coupangKeyword": "양배추",
+        "amazonKeyword": "green cabbage",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "양파",
+        "nameEn": "Onion",
+        "amount": "100g",
+        "coupangKeyword": "양파",
+        "amazonKeyword": "onion",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "애호박",
+        "nameEn": "Zucchini",
+        "amount": "1개(조리에는 반 개 정도)",
+        "coupangKeyword": "애호박",
+        "amazonKeyword": "zucchini",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "대파",
+        "nameEn": "Scallion",
+        "amount": "1/2대",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "scallion",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "청양고추",
+        "nameEn": "Green chili",
+        "amount": "2개",
+        "coupangKeyword": "청양고추",
+        "amazonKeyword": "green chili pepper",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "홍고추",
+        "nameEn": "Red chili",
+        "amount": "1개",
+        "coupangKeyword": "홍고추",
+        "amazonKeyword": "red chili pepper",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "멸치육수",
+        "nameEn": "Anchovy broth",
+        "amount": "1.5L",
+        "coupangKeyword": "멸치육수용 멸치",
+        "amazonKeyword": "dried anchovy",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "된장",
+        "nameEn": "Doenjang",
+        "amount": "3큰술",
+        "coupangKeyword": "된장",
+        "amazonKeyword": "doenjang",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "고추장",
+        "nameEn": "Gochujang",
+        "amount": "1큰술",
+        "coupangKeyword": "고추장",
+        "amazonKeyword": "gochujang",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "다진 마늘",
+        "nameEn": "Minced garlic",
+        "amount": "1큰술",
+        "coupangKeyword": "다진 마늘",
+        "amazonKeyword": "minced garlic",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "참치액젓",
+        "nameEn": "Tuna fish sauce",
+        "amount": "기호에 맞게",
+        "coupangKeyword": "참치액젓",
+        "amazonKeyword": "tuna fish sauce",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "양배추 250g과 양파 100g은 한입 크기로 나눕니다. 애호박은 1개를 준비해 두고 그중 반 개 정도만 반달 모양으로 썰며, 대파 1/2대와 청양고추 2개, 홍고추 1개는 어슷하게 썹니다.",
+      "멸치육수 1.5L에 된장 3큰술과 고추장 1큰술을 풀어 골고루 섞은 다음, 양배추만 먼저 넣고 끓입니다. 양배추를 먼저 익혀야 단맛이 국물로 우러납니다.",
+      "국이 끓으면 양파와 반달로 썬 애호박을 넣고 3분 더 끓입니다.",
+      "참치액젓은 공식 분량이 없으므로 기호에 맞게 간을 맞춥니다. 다진 마늘 1큰술과 어슷 썬 대파, 청양고추, 홍고추를 넣고 한소끔 끓여 불을 끕니다."
+    ],
+    "simpleRecipeEn": [
+      "Cut 250g cabbage and 100g onion into bite-size pieces. From 1 zucchini, slice about half into half-moons, and bias-cut 1/2 scallion, 2 green chilies, and 1 red chili.",
+      "Dissolve 3 tbsp doenjang and 1 tbsp gochujang in 1.5L anchovy broth, then add only the cabbage and bring it to a boil so the cabbage sweetens the soup.",
+      "When the soup boils, add the onion and zucchini and cook for 3 minutes more.",
+      "Season to taste with tuna fish sauce, since no amount is given. Add 1 tbsp minced garlic, the scallion, and both chilies, bring the soup just back to a boil, and turn off the heat."
+    ],
+    "usOptionName": "Cabbage Doenjang Soup Kit",
+    "amazonMealkitKeyword": "cabbage doenjang soup",
+    "instacartKeyword": "cabbage doenjang zucchini anchovy"
+  },
+  {
     "id": "tv-101-sichuanjjajangramen",
     "name": "[KBS2 신상출시 편스토랑] 이연복 사천 짜장라면",
     "nameEn": "[KBS2 Pyeonstorang] Lee Yeon-bok Sichuan Jjajang Ramen",
