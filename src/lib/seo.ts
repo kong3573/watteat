@@ -57,7 +57,7 @@ export function recipeCuisine(menu: MenuItem): string {
 }
 
 export function recipeYield(menu: MenuItem): string {
-  if (/김치/.test(menu.name) && !/찌개|볶음|전골/.test(menu.name)) return '반찬 1접시';
+  if (/김치/.test(menu.name) && !/찌개|볶음|전골|전$/.test(menu.name)) return '반찬 1접시';
   return '2인분';
 }
 

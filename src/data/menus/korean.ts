@@ -1840,5 +1840,162 @@ export const KOREAN_MENUS: MenuItem[] = [
     "usOptionName": "Jeonju Bean Sprout Rice Soup Kit",
     "amazonMealkitKeyword": "Jeonju Bean Sprout Rice Soup Meal Kit",
     "instacartKeyword": "Bean Sprouts Eggs Rice Salted Shrimp"
+  },
+  {
+    "id": "korean-0029-tteokmanduguksoup",
+    "name": "떡만둣국",
+    "nameEn": "Rice Cake Dumpling Soup",
+    "category": "korean",
+    "mealTime": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#든든한국물",
+      "#국물요리",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 35,
+    "difficulty": "보통",
+    "description": "사골육수 1L에 떡국떡 200g과 고기만두 8개를 넣고 달걀 지단을 올리는 연말 국입니다. 같은 양의 멸치·다시마 육수로 바꿔도 됩니다. 난이도는 보통, 조리 시간은 약 35분입니다.",
+    "descriptionEn": "A year-end soup of 200g sliced rice cakes and 8 meat dumplings in 1L beef bone broth, finished with egg crepe. The same amount of anchovy-kelp stock can replace the bone broth. Difficulty: Medium, about 35 minutes.",
+    "imageUrl": "/images/menus/korean-0029-tteokmanduguksoup.jpg",
+    "caloriesApprox": 540,
+    "coupangMealkitKeyword": "떡만둣국 밀키트 사골육수",
+    "ingredients": [
+      {
+        "name": "떡국떡",
+        "nameEn": "Sliced Rice Cakes",
+        "amount": "200g",
+        "coupangKeyword": "떡국떡",
+        "amazonKeyword": "korean sliced rice cakes",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "고기만두",
+        "nameEn": "Meat Dumplings",
+        "amount": "8개",
+        "coupangKeyword": "고기만두",
+        "amazonKeyword": "korean meat dumplings",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "사골육수",
+        "nameEn": "Beef Bone Broth",
+        "amount": "1L",
+        "coupangKeyword": "사골육수",
+        "amazonKeyword": "beef bone broth",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "달걀",
+        "nameEn": "Eggs",
+        "amount": "2개",
+        "coupangKeyword": "신선란",
+        "amazonKeyword": "fresh eggs",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "대파",
+        "nameEn": "Scallion",
+        "amount": "1대",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "green onions",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "떡국떡 200g은 찬물에 10분 담갔다가 서로 붙은 조각만 떼어 체에 밭칩니다. 냉동 떡은 이 시간을 건너뛰면 끓는 국에서 금이 갑니다. 고기만두 8개는 달라붙은 자리만 손으로 떼고, 껍질에 얼음 서리가 있으면 키친타월로 눌러 닦습니다. 달걀 2개는 노른자와 흰자를 각각 다른 볼에 풀어 소금 한 꼬집씩만 넣습니다. 대파 1대는 어슷썰기합니다.",
+      "냄비에 사골육수 1L만 붓고 중불로 올립니다. 거품이 하얗게 모이면 기름층만 숟가락으로 걷어 냅니다. 국간장 1큰술, 다진 마늘 1작은술, 소금 1/2작은술로 먼저 간을 맞춥니다. 사골이 없으면 그 1L 자리 전체를 멸치육수로 바꿉니다. 머리와 내장을 떼어 낸 국멸치 12마리와 다시마 8cm 1장을 물 1.2L에 넣고 중불로 12분 끓인 뒤 건더기를 건지고 국물 1L만 남기면 됩니다. 두 육수를 한 냄비에 섞지 않습니다. 고춧가루와 된장은 넣지 않아 국물이 사골의 옅은 갈색, 또는 멸치의 맑은색으로 남게 합니다.",
+      "국물이 보글거리면 만두 8개를 먼저 넣고 뚜껑을 덮어 6분 익힙니다. 만두가 떠오르고 젓가락으로 가운데를 눌렀을 때 속이 따뜻하면, 물기를 턴 떡국떡을 넣습니다. 떡은 3분만 더 끓입니다. 그 이상 두면 떡 녹말이 풀려 국물이 끈적해집니다. 바닥을 한 번만 긁어 떡이 눌지 않게 합니다. 만두와 떡을 동시에 넣으면 떡이 퍼질 때까지 만두 속이 차지 않습니다.",
+      "떡이 익는 사이 다른 팬을 중약불로 달궈 기름을 거의 두르지 않고, 흰자와 노른자를 각각 얇은 지단으로 부칩니다. 식으면 돌돌 말아 채 썹니다. 국에 대파를 올리고 바로 불을 끈 다음 지단을 얹습니다. 파를 넣은 채 더 끓이면 초록색이 죽습니다. 밥은 말지 않습니다. 떡국떡이 이 그릇의 밥 역할을 합니다. 김치는 국에 넣지 않고 종지에 곁들입니다."
+    ],
+    "simpleRecipeEn": [
+      "Soak 200g sliced rice cakes in cold water for 10 minutes, then pull apart only the pieces that stuck and drain them. Skipping this with frozen cakes makes them split in the boil. Separate 8 meat dumplings where they touch, and press off any frost with a paper towel. Crack 2 eggs, beat the whites and yolks in separate bowls, and add a pinch of salt to each. Slice 1 scallion on a diagonal.",
+      "Pour only 1L of beef bone broth into a pot and bring it to medium. When a white foam gathers, lift off just the fat. Season first with 1 tbsp soup soy sauce, 1 tsp minced garlic, and 1/2 tsp salt. If you have no bone broth, replace that whole liter with anchovy stock: simmer 12 dried anchovies, heads and guts removed, and one 8cm piece of kelp in 1.2L water for 12 minutes, discard the solids, and keep 1L. Do not combine the two broths in one pot. Leave out chili powder and doenjang so the soup stays pale brown, or clear if you used anchovies.",
+      "When the broth is bubbling, add the 8 dumplings, cover, and cook 6 minutes. Once they float and the center feels hot when pressed with chopsticks, add the drained rice cakes. Boil the cakes for only 3 minutes more. Longer than that releases their starch and turns the soup sticky. Scrape the bottom once so the cakes do not catch. Adding cakes and dumplings together leaves the dumpling filling cold by the time the cakes fall apart.",
+      "While the cakes finish, heat a second pan over medium-low with almost no oil and cook the white and the yolk into thin crepes. Roll them once they cool and cut them into strips. Add the scallion to the soup, turn the heat off immediately, and lay the egg strips on top. Boiling the scallion any longer dulls the green. Do not add a bowl of rice. The rice cakes are the starch in this bowl. Serve kimchi in a small dish beside the soup, not in it."
+    ],
+    "usOptionName": "Rice Cake Dumpling Soup Kit",
+    "amazonMealkitKeyword": "Rice Cake Dumpling Soup Meal Kit",
+    "instacartKeyword": "Sliced Rice Cakes Korean Dumplings Beef Broth"
+  },
+  {
+    "id": "korean-0030-mukeunjikimchijeon",
+    "name": "김치전",
+    "nameEn": "Aged Kimchi Pancake",
+    "category": "korean",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 25,
+    "difficulty": "쉬움",
+    "description": "묵은지 300g의 신 국물로 반죽을 만들어 두께 1cm로 부치는 집밥 김치전입니다. 해물 파전이나 굴전처럼 오징어·굴을 넣지 않습니다. 난이도는 쉬움, 조리 시간은 약 25분입니다.",
+    "descriptionEn": "A home kimchi pancake made thick, about 1cm, with batter loosened by the juice of 300g aged kimchi. No squid and no oysters, unlike a seafood scallion pancake or oyster jeon. Difficulty: Easy, about 25 minutes.",
+    "imageUrl": "/images/menus/korean-0030-mukeunjikimchijeon.jpg",
+    "caloriesApprox": 440,
+    "coupangMealkitKeyword": "묵은지 김치전 밀키트 묵은지",
+    "ingredients": [
+      {
+        "name": "묵은지",
+        "nameEn": "Aged Kimchi",
+        "amount": "300g",
+        "coupangKeyword": "묵은지",
+        "amazonKeyword": "aged napa kimchi",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "부침가루",
+        "nameEn": "Pancake Mix",
+        "amount": "120g",
+        "coupangKeyword": "부침가루",
+        "amazonKeyword": "korean pancake mix",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "양파",
+        "nameEn": "Onion",
+        "amount": "1/2개",
+        "coupangKeyword": "양파",
+        "amazonKeyword": "yellow onion",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "쪽파",
+        "nameEn": "Scallions",
+        "amount": "3대",
+        "coupangKeyword": "깐 쪽파",
+        "amazonKeyword": "green onions",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "묵은지 300g은 잎을 펼쳐 1.5cm 폭으로 썰고, 볼 위에서 한 번만 쥐어 배어 나온 국물 4큰술을 컵에 받아 둡니다. 물에 씻지 않습니다. 씻으면 신맛이 빠져 전 반죽이 맹물이 됩니다. 양파 1/2개는 얇게 채 썰고, 쪽파 3대는 4cm 길이로 자릅니다. 오징어, 새우, 굴은 손질하지 않습니다. 이 전에는 넣지 않습니다.",
+      "부침가루 120g에 받아 둔 김치 국물 4큰술과 찬물 80ml를 넣어, 주걱을 들었을 때 리본처럼 떨어지는 반죽을 만듭니다. 해물파전 반죽보다 되직해야 김치에서 나중에 나오는 물을 버팁니다. 썬 김치와 양파, 쪽파, 참기름 1작은술, 설탕 1/2작은술을 반죽에 버무립니다. 달걀은 풀지 않습니다. 달걀을 넣으면 김치의 붉은빛이 탁해집니다.",
+      "팬에 식용유 2큰술을 두르고 중약불로 1분 달군 뒤, 반죽을 팬 바닥에 두께 1cm로 한 장만 펼칩니다. 뚜껑을 덮고 4분 굽습니다. 가장자리가 진한 갈색으로 굳고 바닥이 팬에서 떨어지면, 뒤집개 두 개로 통째 뒤집습니다. 뚜껑을 벗기고 3분 더 굽습니다. 뒤집기 전에 손바닥으로 누르지 않습니다. 누르면 김치 국물이 터져 나와 바닥이 쪄집니다. 한 번에 두 장을 붙이면 경계가 찢어지니 한 장으로 끝냅니다.",
+      "구운 전은 겹쳐 쌓지 말고 접시에 1분 두었다가 6등분합니다. 키친타월을 밑에 오래 깔면 바닥 습기가 다시 배어 가장자리가 눅어집니다. 간장 1큰술에 식초 1작은술만 탄 옅은 장을 곁들입니다. 김치 간이 이미 세면 장은 식탁에만 두고 전 위에 붓지 않습니다. 굴전처럼 재료마다 옷을 입히거나, 파전처럼 해물 초간장을 넉넉히 끼얹지 않습니다."
+    ],
+    "simpleRecipeEn": [
+      "Unfold 300g aged kimchi, cut it into 1.5cm strips, and squeeze it once over a bowl so you can save 4 tbsp of the juice. Do not rinse it. Rinsing washes out the sourness and the batter tastes flat. Slice half an onion thin and cut 3 scallions into 4cm lengths. Do not prep squid, shrimp, or oysters. They do not belong in this pancake.",
+      "Stir 120g pancake mix with the 4 tbsp kimchi juice and 80ml cold water until the batter falls from a spatula in a ribbon. It should be thicker than a seafood-scallion batter, because the kimchi will leak more liquid as it cooks. Fold in the chopped kimchi, onion, scallions, 1 tsp sesame oil, and 1/2 tsp sugar. Do not beat in an egg. Egg muddies the red color of the kimchi.",
+      "Film a pan with 2 tbsp oil, heat it on medium-low for 1 minute, and spread the batter into a single layer about 1cm thick. Cover and cook 4 minutes. When the edge is deep brown and the bottom releases, flip the whole pancake with two spatulas. Uncover and cook 3 minutes more. Do not press it with your palm before the flip. Pressing bursts the kimchi juice and steams the crust. Cook only one pancake. Two at once tear where they meet.",
+      "Leave the pancake in a single layer on a plate for 1 minute, then cut it into 6 wedges. A paper towel left underneath pulls moisture back into the crust and softens the edge. Offer a light dip of 1 tbsp soy sauce and 1 tsp vinegar. If the kimchi is already salty, leave the dip on the table and do not pour it over the pancake. Do not coat each piece the way oyster jeon is coated, and do not drench it in a seafood soy dip the way a scallion pancake is."
+    ],
+    "usOptionName": "Aged Kimchi Pancake Kit",
+    "amazonMealkitKeyword": "Aged Kimchi Pancake Meal Kit",
+    "instacartKeyword": "Aged Kimchi Pancake Mix Onion Scallions"
   }
 ];
