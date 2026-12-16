@@ -3,6 +3,7 @@ import type { MenuItem } from '@/types/menu';
 
 /** Existing menus that already match the soup / party theme filters. */
 const SOUP_IDS = [
+  'korean-0029-tteokmanduguksoup',
   'korean-0028-jeonjugukbapsoup',
   'korean-0025-dongjiredbeanjuk',
   'korean-0023-budaesausagestew',
