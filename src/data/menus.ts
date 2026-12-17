@@ -83,7 +83,7 @@ export function matchMenuItemTheme(item: MenuItem, themeId: string): boolean {
         item.tags.some((t) =>
           ['#든든한국물', '#국물요리', '#얼큰감자탕', '#해장라면'].includes(t)
         ) ||
-        /찌개|탕|국|전골|수프|나베|스튜|라멘|우동|짬뽕/.test(item.name) ||
+        /찌개|탕|국(?!민)|전골|수프|나베|스튜|라멘|우동|짬뽕/.test(item.name) ||
         /soup|stew|hot pot|ramen|noodle soup/i.test(item.nameEn)
       );
 

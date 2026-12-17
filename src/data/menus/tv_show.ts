@@ -2,6 +2,234 @@ import { MenuItem } from '@/types/menu';
 
 export const TV_SHOW_MENUS: MenuItem[] = [
   {
+    "id": "tv-109-chaseungwoneggfriedrice",
+    "name": "[KBS2 신상출시 편스토랑] 차승원 계란볶음밥",
+    "nameEn": "[KBS2 Fun-Staurant] Cha Seung-won Egg Fried Rice",
+    "category": "tv_show",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#방송화제",
+      "#최신레시피",
+      "#2026년12월",
+      "#KBS2편스토랑",
+      "#차승원",
+      "#계란볶음밥",
+      "#1인가구집밥"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#ViralRecipe",
+      "#December2026",
+      "#EggFriedRice"
+    ],
+    "cookingTimeMinutes": 10,
+    "difficulty": "쉬움",
+    "description": "2026년 12월 17일 KBS2 신상출시 편스토랑 연말 특집 2탄에서 차승원이 1인 가구 후배 김도훈에게 전수한 계란볶음밥입니다. 대파 1/2대를 볶아 파 향을 낸 뒤 데우지 않은 즉석밥 1개와 계란 2개를 순서대로 볶아 고슬고슬하게 완성합니다. 식용유·미원·맛소금은 공식 레시피 카드에 별도 분량이 없어 기호에 맞게 간합니다.",
+    "descriptionEn": "Egg fried rice that Cha Seung-won taught solo-living junior Kim Do-hoon on the December 17, 2026 KBS2 Fun-Staurant year-end special, part 2. Stir-fry 1/2 green onion for aroma, then cook 1 unheated instant rice pack and 2 eggs in order until the grains stay separate. Cooking oil, MSG, and seasoned salt have no amounts on the official recipe card, so season to taste.",
+    "imageUrl": "/images/menus/tv-109-chaseungwoneggfriedrice.jpg",
+    "tvFeature": {
+      "showName": "KBS2 신상출시 편스토랑",
+      "broadcastDate": "2026.12.17",
+      "episodeTitle": "연말 특집 2탄 (차승원 1인 가구 집밥)",
+      "mediaReviewSummary": "데우지 않은 즉석밥과 파기름·계란물로 고슬고슬하게 완성하는 초간단 1인 가구 집밥",
+      "deliveryType": "rocket",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "즉석밥 계란 대파",
+    "ingredients": [
+      {
+        "name": "대파",
+        "nameEn": "Green Onion",
+        "amount": "1/2대",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "green onion",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "계란",
+        "nameEn": "Egg",
+        "amount": "2개",
+        "coupangKeyword": "계란",
+        "amazonKeyword": "eggs",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "즉석밥",
+        "nameEn": "Instant Cooked Rice",
+        "amount": "1개",
+        "coupangKeyword": "즉석밥",
+        "amazonKeyword": "instant cooked rice",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "식용유",
+        "nameEn": "Cooking Oil",
+        "amount": "적당량",
+        "coupangKeyword": "식용유",
+        "amazonKeyword": "cooking oil",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "미원",
+        "nameEn": "MSG Seasoning (Miwon)",
+        "amount": "적당량",
+        "coupangKeyword": "미원",
+        "amazonKeyword": "MSG seasoning",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "맛소금",
+        "nameEn": "Seasoned Salt",
+        "amount": "적당량",
+        "coupangKeyword": "맛소금",
+        "amazonKeyword": "seasoned salt",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "대파 1/2대는 송송 썰어 준비합니다.",
+      "팬에 식용유를 두르고 대파를 넣어 파 향이 올라올 때까지 볶습니다.",
+      "볼에 계란 2개를 깨 넣고 골고루 저어 계란물을 만듭니다.",
+      "파 향이 올라오면 데우지 않은 즉석밥 1개를 그대로 넣고 볶습니다. (밥을 데우지 않고 넣어야 식감이 고슬고슬해집니다.)",
+      "밥이 어느 정도 볶아지면 계란물을 붓고 밥알에 고루 입혀지도록 볶습니다.",
+      "미원과 맛소금을 기호에 맞게 넣고 한 번 더 볶아 완성합니다."
+    ],
+    "simpleRecipeEn": [
+      "Slice 1/2 green onion.",
+      "Add cooking oil to a pan and stir-fry the green onion until its aroma rises.",
+      "Crack 2 eggs into a bowl and beat them evenly.",
+      "When the green onion is fragrant, add 1 unheated instant rice pack and stir-fry it. (Leave the rice unheated so the grains stay separate.)",
+      "Once the rice is partly fried, pour in the beaten eggs and stir-fry until they coat the grains.",
+      "Add MSG and seasoned salt to taste and stir-fry once more."
+    ],
+    "usOptionName": "Egg Fried Rice Kit",
+    "amazonMealkitKeyword": "egg fried rice",
+    "instacartKeyword": "instant rice eggs green onion"
+  },
+  {
+    "id": "tv-110-chaseungwonhamburg",
+    "name": "[KBS2 신상출시 편스토랑] 차승원 국민함박",
+    "nameEn": "[KBS2 Fun-Staurant] Cha Seung-won Homemade Hamburg Steak",
+    "category": "tv_show",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#방송화제",
+      "#최신레시피",
+      "#2026년12월",
+      "#KBS2편스토랑",
+      "#차승원",
+      "#국민함박",
+      "#1인가구집밥"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#ViralRecipe",
+      "#December2026",
+      "#HamburgSteak"
+    ],
+    "cookingTimeMinutes": 25,
+    "difficulty": "보통",
+    "description": "2026년 12월 17일 KBS2 신상출시 편스토랑 연말 특집 2탄에서 차승원이 선보인 국민함박입니다. 다진 소고기 500g과 다진 돼지고기 500g에 양파 1.5개, 계란 1개, 빵가루를 섞어 반죽한 뒤 마가린을 두른 팬에서 뚜껑을 덮고 노릇하게 굽습니다. 위생 비닐로 소분해 냉동 보관하기 좋으며, 빵가루·후추·소금·마가린은 공식 분량이 없어 기호에 맞게 조절합니다.",
+    "descriptionEn": "Homemade hamburg steak that Cha Seung-won made on the December 17, 2026 KBS2 Fun-Staurant year-end special, part 2. Mix 500g minced beef and 500g minced pork with 1.5 onions, 1 egg, and breadcrumbs, then brown the patties covered in a margarine-greased pan. Portion extras in food-safe bags for the freezer. Breadcrumbs, pepper, salt, and margarine have no official amounts, so adjust to taste.",
+    "imageUrl": "/images/menus/tv-110-chaseungwonhamburg.jpg",
+    "tvFeature": {
+      "showName": "KBS2 신상출시 편스토랑",
+      "broadcastDate": "2026.12.17",
+      "episodeTitle": "연말 특집 2탄 (차승원 1인 가구 집밥)",
+      "mediaReviewSummary": "소고기·돼지고기 반반에 빵가루로 부드러움을 살리고 마가린에 뚜껑 덮어 굽는 집밥 함박",
+      "deliveryType": "rocket",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "다진 소고기 다진 돼지고기 빵가루",
+    "ingredients": [
+      {
+        "name": "다진 소고기",
+        "nameEn": "Minced Beef",
+        "amount": "500g",
+        "coupangKeyword": "다진 소고기",
+        "amazonKeyword": "minced beef",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "다진 돼지고기",
+        "nameEn": "Minced Pork",
+        "amount": "500g",
+        "coupangKeyword": "다진 돼지고기",
+        "amazonKeyword": "minced pork",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "양파",
+        "nameEn": "Onion",
+        "amount": "1.5개",
+        "coupangKeyword": "양파",
+        "amazonKeyword": "onion",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "계란",
+        "nameEn": "Egg",
+        "amount": "1개",
+        "coupangKeyword": "계란",
+        "amazonKeyword": "eggs",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "빵가루",
+        "nameEn": "Breadcrumbs",
+        "amount": "적당량",
+        "coupangKeyword": "빵가루",
+        "amazonKeyword": "breadcrumbs",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "후추",
+        "nameEn": "Black Pepper",
+        "amount": "적당량",
+        "coupangKeyword": "후추",
+        "amazonKeyword": "black pepper",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "소금",
+        "nameEn": "Salt",
+        "amount": "적당량",
+        "coupangKeyword": "소금",
+        "amazonKeyword": "salt",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "마가린",
+        "nameEn": "Margarine",
+        "amount": "적당량",
+        "coupangKeyword": "마가린",
+        "amazonKeyword": "margarine",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "양파 1.5개는 곱게 다집니다.",
+      "볼에 다진 소고기 500g, 다진 돼지고기 500g, 계란 1개, 다진 양파, 후추, 소금, 빵가루를 넣고 골고루 치대 반죽합니다. (빵가루를 넣으면 식감이 더 부드러워집니다.)",
+      "반죽을 주먹 크기만큼 떼어 동그랗고 납작하게 빚습니다. 골고루 익도록 두께를 균일하게 맞추고, 남는 패티는 위생 비닐로 하나씩 소분해 냉동 보관합니다.",
+      "달군 팬에 마가린을 두른 뒤 함박 패티를 올리고 뚜껑을 덮어 앞뒤로 노릇하게 구워 완성합니다."
+    ],
+    "simpleRecipeEn": [
+      "Finely mince 1.5 onions.",
+      "In a bowl, knead 500g minced beef, 500g minced pork, 1 egg, the minced onion, black pepper, salt, and breadcrumbs until evenly combined. (Breadcrumbs make the texture more tender.)",
+      "Divide the mixture into fist-sized pieces and shape them into round, flat patties of even thickness. Wrap leftover patties individually in food-safe bags and freeze them.",
+      "Grease a hot pan with margarine, add the patties, cover, and cook both sides until browned."
+    ],
+    "usOptionName": "Homemade Hamburg Steak Kit",
+    "amazonMealkitKeyword": "hamburg steak",
+    "instacartKeyword": "ground beef ground pork breadcrumbs"
+  },
+  {
     "id": "tv-108-cabbagedoenjangsoup",
     "name": "[MBN 알토란] 이루네표 양배추된장국",
     "nameEn": "[MBN Altoran] Irune Cabbage Doenjang Soup",
