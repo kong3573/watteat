@@ -13,6 +13,7 @@ const SOUP_IDS = [
 ];
 
 const PARTY_IDS = [
+  'korean-0031-millefeuillenabe',
   'korean-0027-winterporkmujjim',
   'western-0001-topbladesteakveg',
   'western-0003-garlicshrimpgamb',
