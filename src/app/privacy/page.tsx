@@ -58,7 +58,7 @@ export default function PrivacyPage() {
           <p className="text-xs font-bold tracking-wide text-amber-700">왓잇 (Watteat)</p>
           <h1 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight">개인정보처리방침</h1>
           <p>
-            시행일: <time dateTime="2026-12-07">2026년 12월 7일</time>
+            시행일: <time dateTime="2026-12-18">2026년 12월 18일</time>
           </p>
           <p>
             왓잇(watteat.shop) 운영자(이하 “운영자”)는 레시피 사이트{' '}
@@ -111,7 +111,10 @@ export default function PrivacyPage() {
             <h3 className="text-base font-extrabold text-gray-900">Google Analytics와 쿠키</h3>
             <p>
               모든 페이지에 Google Analytics(측정 ID <code className="text-[13px]">G-EVNL0VPBYB</code>, gtag.js)가
-              들어 있습니다. 방문한 페이지와 이용 통계가 Google에 전송됩니다. 이 스크립트가 쿠키(예:{' '}
+              들어 있습니다. 방문한 페이지와 이용 통계가 Google에 전송됩니다. 밀키트·식재료 등 상품 버튼을 누르면
+              클릭 이벤트(<code className="text-[13px]">coupang_click</code> 또는{' '}
+              <code className="text-[13px]">affiliate_click</code>)와 함께 플랫폼, 메뉴 이름, 상품 유형, 검색어,
+              이동 주소가 Google Analytics로 전송됩니다. 이 스크립트가 쿠키(예:{' '}
               <code className="text-[13px]">_ga</code>)를 설정합니다. 왓잇 코드는 쿠키를 직접 만들지 않습니다.
             </p>
             <p>
