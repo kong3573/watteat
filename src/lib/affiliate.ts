@@ -37,6 +37,53 @@ const CLICK_LOGS_STORAGE_KEY = 'whattoeat_click_logs';
 const FAVORITES_STORAGE_KEY = 'whattoeat_favorites';
 const MENU_HISTORY_KEY = 'whattoeat_menu_history';
 
+/** GA4 event parameter values are limited to 100 characters. */
+const GA4_PARAM_MAX_LENGTH = 100;
+
+declare global {
+  interface Window {
+    gtag?: (...args: unknown[]) => void;
+    dataLayer?: unknown[];
+  }
+}
+
+function truncateGa4Param(value: string): string {
+  return value.length > GA4_PARAM_MAX_LENGTH ? value.slice(0, GA4_PARAM_MAX_LENGTH) : value;
+}
+
+/**
+ * GA4 상품 클릭 이벤트.
+ * - 쿠팡: `coupang_click` (상품 진입률 집계용, 표준 보고서에서 바로 확인)
+ * - 그 외 제휴(Amazon, Instacart): `affiliate_click`
+ * 한 번의 클릭에 이벤트는 하나만 보내 합산 시 중복 집계되지 않게 한다.
+ */
+function sendGa4AffiliateClickEvent(
+  menuId: string,
+  menuName: string,
+  itemType: ClickLogItem['itemType'],
+  itemName: string,
+  platform: ClickLogItem['platform'],
+  url: string
+): void {
+  if (typeof window === 'undefined') return;
+  try {
+    if (typeof window.gtag !== 'function') return;
+
+    const eventName = platform === 'coupang' ? 'coupang_click' : 'affiliate_click';
+    window.gtag('event', eventName, {
+      platform,
+      menu_id: truncateGa4Param(menuId),
+      menu_name: truncateGa4Param(menuName),
+      item_type: itemType,
+      item_name: truncateGa4Param(itemName),
+      link_url: truncateGa4Param(url),
+      transport_type: 'beacon',
+    });
+  } catch {
+    // 광고 차단·gtag 미로드 시에도 이후 window.open 이동은 막지 않는다.
+  }
+}
+
 export function getStoredAffiliateConfig(): AffiliateConfig {
   if (typeof window === 'undefined') return DEFAULT_AFFILIATE_CONFIG;
   try {
@@ -138,6 +185,10 @@ export function trackAffiliateClick(
   url: string
 ): void {
   if (typeof window === 'undefined') return;
+
+  // localStorage 실패와 무관하게 GA4 이벤트를 먼저 보낸다.
+  sendGa4AffiliateClickEvent(menuId, menuName, itemType, itemName, platform, url);
+
   try {
     const newLog: ClickLogItem = {
       id: `${Date.now()}-${Math.random().toString(36).substr(2, 6)}`,
