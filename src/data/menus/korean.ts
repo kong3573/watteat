@@ -1997,5 +1997,219 @@ export const KOREAN_MENUS: MenuItem[] = [
     "usOptionName": "Aged Kimchi Pancake Kit",
     "amazonMealkitKeyword": "Aged Kimchi Pancake Meal Kit",
     "instacartKeyword": "Aged Kimchi Pancake Mix Onion Scallions"
+  },
+  {
+    "id": "korean-0031-millefeuillenabe",
+    "name": "밀푀유나베",
+    "nameEn": "Mille-Feuille Nabe",
+    "category": "korean",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#주말특식",
+      "#홈파티안주",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 40,
+    "difficulty": "보통",
+    "description": "알배추 1/2통, 깻잎 20장, 샤브샤브용 소고기 300g을 겹쳐 담는 맑은 멸치·다시마 육수 전골입니다. 양념 소불고기 버섯전골과 달리 고기를 재지 않습니다. 난이도는 보통, 조리 시간은 약 40분입니다.",
+    "descriptionEn": "A clear anchovy-kelp hot pot of half a napa cabbage, 20 perilla leaves, and 300g unmarinated shabu beef stacked in layers. Unlike marinated bulgogi mushroom hot pot, the beef is not seasoned first. Difficulty: Medium, about 40 minutes.",
+    "imageUrl": "/images/menus/korean-0031-millefeuillenabe.jpg",
+    "caloriesApprox": 490,
+    "coupangMealkitKeyword": "밀푀유나베 밀키트 샤브샤브용 소고기",
+    "ingredients": [
+      {
+        "name": "알배추",
+        "nameEn": "Napa Cabbage",
+        "amount": "1/2통",
+        "coupangKeyword": "알배추",
+        "amazonKeyword": "napa cabbage",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "샤브샤브용 소고기",
+        "nameEn": "Shabu Beef, Chuck or Brisket",
+        "amount": "300g",
+        "coupangKeyword": "소고기 샤브샤브용",
+        "amazonKeyword": "thinly sliced beef for shabu",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "깻잎",
+        "nameEn": "Perilla Leaves",
+        "amount": "20장",
+        "coupangKeyword": "깻잎",
+        "amazonKeyword": "perilla leaves",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "숙주나물",
+        "nameEn": "Mung Bean Sprouts",
+        "amount": "150g",
+        "coupangKeyword": "숙주나물",
+        "amazonKeyword": "mung bean sprouts",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "청경채",
+        "nameEn": "Bok Choy",
+        "amount": "2포기",
+        "coupangKeyword": "청경채",
+        "amazonKeyword": "baby bok choy",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "표고버섯",
+        "nameEn": "Shiitake Mushrooms",
+        "amount": "4송이",
+        "coupangKeyword": "표고버섯",
+        "amazonKeyword": "shiitake mushrooms",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "팽이버섯",
+        "nameEn": "Enoki Mushrooms",
+        "amount": "1팩",
+        "coupangKeyword": "팽이버섯",
+        "amazonKeyword": "enoki mushrooms",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "멸치다시마육수",
+        "nameEn": "Anchovy Kelp Stock",
+        "amount": "800ml",
+        "coupangKeyword": "멸치다시마육수",
+        "amazonKeyword": "anchovy kelp stock",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "폰즈소스",
+        "nameEn": "Ponzu Sauce",
+        "amount": "3큰술",
+        "coupangKeyword": "폰즈소스",
+        "amazonKeyword": "ponzu sauce",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "칠리소스",
+        "nameEn": "Chili Dipping Sauce",
+        "amount": "3큰술",
+        "coupangKeyword": "스위트칠리소스",
+        "amazonKeyword": "sweet chili sauce",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "알배추 1/2통은 겉잎 한 장만 떼고, 안쪽 잎을 한 장씩 벗겨 흐르는 물에 흙만 헹굽니다. 물에 담가 두지 않습니다. 잎이 물을 머금으면 고기와 깻잎이 미끄러져 겹이 흐트러집니다. 채반에 세워 10분 물기를 뺍니다. 깻잎 20장은 앞뒤를 젖은 행주로 한 번만 닦고 줄기는 자르지 않습니다. 샤브샤브용 소고기 300g은 목심이나 앞다리 얇은 썰기를 쓰고, 냉동이면 겹이 떨어질 때까지만 냉장고에 두었다가 키친타월로 핏물을 누릅니다. 간장이나 불고기 양념에 재우지 않습니다. 재우면 맑은 육수가 양념 국물로 탁해집니다.",
+      "도마에 배추 흰 대를 왼쪽, 잎 끝을 오른쪽으로 두고 한 장 펼칩니다. 그 위에 깻잎 1장, 소고기 2조각을 잎 너비에 맞게 올리고 배추를 다시 덮습니다. 같은 순서로 잎이 바닥날 때까지 쌓아 높이 8cm 정도의 겹을 두 무더기 만듭니다. 전골냄비 안쪽 깊이를 젓가락으로 재고, 그 깊이보다 1cm 낮게 겹을 세로로 자릅니다. 냄비보다 높게 자르면 뚜껑이 들뜨고, 잘게 자르면 결이 무너져 밀푀유 단면이 사라집니다.",
+      "숙주나물 150g은 씻어 물기를 털고, 청경채 2포기는 밑동을 4등분해 냄비 바닥에 펼칩니다. 표고 4송이는 기둥을 떼고 편으로 썰고, 팽이 1팩은 밑동만 잘라 숙주 사이에 나눕니다. 자른 배추 겹은 단면이 위를 보게 세워 냄비 안쪽이 빈틈없이 차도록 붙입니다. 남은 버섯은 겹 사이에 끼웁니다. 느슨하면 육수를 부을 때 겹이 쓰러지니, 손가락으로 눌러 더 이상 들어가지 않을 때까지 채웁니다.",
+      "멸치다시마육수 800ml는 겹 위가 아니라 냄비 가장자리를 따라 천천히 붓습니다. 위에서 쏟으면 고기가 떠오릅니다. 국물은 재료 높이의 70%까지만 차면 됩니다. 모자라면 물 100ml만 더합니다. 중불로 올려 가장자리에 하얀 거품이 모이면 숟가락으로 걷습니다. 거품을 남기면 식었을 때 국물이 뿌옇습니다. 끓기 시작하면 약불로 낮추고 뚜껑을 덮어 8분만 더 익힙니다. 배추 대를 젓가락으로 찔러 투명해지면 불을 끄거나, 식탁에서 약불만 유지합니다. 폰즈소스 3큰술과 칠리소스 3큰술은 각각 종지에 담아 곁들입니다. 냄비에 풀지 않습니다. 풀면 맑은 국물이 한 가지 맛으로 고정됩니다. 소불고기 버섯전골처럼 양념 고기와 국간장을 먼저 넣지 않습니다."
+    ],
+    "simpleRecipeEn": [
+      "Peel half a napa cabbage leaf by leaf and rinse off only the soil. Do not soak the leaves. Wet leaves slip, and the beef and perilla will not stay stacked. Stand them in a colander for 10 minutes. Wipe 20 perilla leaves once on each side and leave the stems on. Use 300g paper-thin chuck or brisket. If it is frozen, thaw it in the fridge only until the slices separate, then press off the blood with a paper towel. Do not marinate it in soy or bulgogi sauce. Marinade turns the clear stock cloudy.",
+      "Lay one cabbage leaf flat, white rib to the left. Cover it with 1 perilla leaf and 2 slices of beef, then another cabbage leaf. Repeat until the leaves are used, making two stacks about 8cm tall. Measure the inside depth of the hot-pot with a chopstick and cut the stacks 1cm shorter than that depth, across the layers. Taller pieces lift the lid. Pieces cut too small lose the layered face.",
+      "Rinse 150g mung bean sprouts, shake them dry, and quarter 2 heads of bok choy through the base. Spread both on the bottom of the pot. Stem 4 shiitakes and slice them. Cut the base off 1 pack of enoki and tuck the mushrooms between the sprouts. Stand the cabbage stacks cut-side up and pack them until the pot has no gaps. Press with your fingers until nothing else fits. A loose pack falls over when the stock goes in.",
+      "Pour 800ml anchovy-kelp stock slowly down the side of the pot, not over the top of the stacks. Pouring on top lifts the beef. The liquid should reach about 70% of the food. Add only 100ml water if it is short. Bring it to medium and skim the white foam at the edge. Left-in foam clouds the broth once it cools. When it boils, lower to a simmer, cover, and cook 8 minutes more. Pierce a cabbage rib. When it is translucent, turn the heat off or leave only a low flame at the table. Serve 3 tbsp ponzu and 3 tbsp chili sauce in separate dishes. Do not stir them into the pot. That locks the clear broth into one flavor. Do not start with marinated beef and soup soy the way a bulgogi mushroom hot pot does."
+    ],
+    "usOptionName": "Mille-Feuille Nabe Kit",
+    "amazonMealkitKeyword": "Mille-Feuille Nabe Meal Kit",
+    "instacartKeyword": "Napa Cabbage Thin Beef Perilla Leaves"
+  },
+  {
+    "id": "korean-0032-ttukbaegigyeranjim",
+    "name": "뚝배기 계란찜",
+    "nameEn": "Korean Steamed Egg in Earthenware Pot",
+    "category": "korean",
+    "mealTime": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#집밥추천",
+      "#초간단자취",
+      "#혼밥메뉴"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 15,
+    "difficulty": "쉬움",
+    "description": "달걀 4개와 멸치·다시마 육수 180ml를 약 1:0.9로 풀어 뚝배기에서 봉긋하게 찌는 집밥 계란찜입니다. 수란을 올린 국밥이나 계란국과 다른 반찬입니다. 난이도는 쉬움, 조리 시간은 약 15분입니다.",
+    "descriptionEn": "A home steamed egg of 4 eggs loosened with 180ml anchovy-kelp stock, about 1 to 0.9, puffed in an earthenware pot. It is a side dish, not a poached-egg rice soup or an egg drop soup. Difficulty: Easy, about 15 minutes.",
+    "imageUrl": "/images/menus/korean-0032-ttukbaegigyeranjim.jpg",
+    "caloriesApprox": 310,
+    "coupangMealkitKeyword": "뚝배기 계란찜 밀키트 신선란",
+    "ingredients": [
+      {
+        "name": "신선란",
+        "nameEn": "Fresh Eggs",
+        "amount": "4개",
+        "coupangKeyword": "신선란",
+        "amazonKeyword": "fresh eggs",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "멸치다시마육수",
+        "nameEn": "Anchovy Kelp Stock",
+        "amount": "180ml",
+        "coupangKeyword": "멸치다시마육수",
+        "amazonKeyword": "anchovy kelp stock",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "새우젓",
+        "nameEn": "Salted Shrimp",
+        "amount": "1/2큰술",
+        "coupangKeyword": "새우젓",
+        "amazonKeyword": "salted shrimp",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "대파",
+        "nameEn": "Scallion",
+        "amount": "1/3대",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "green onions",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "당근",
+        "nameEn": "Carrot",
+        "amount": "20g",
+        "coupangKeyword": "당근",
+        "amazonKeyword": "carrot",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "참기름",
+        "nameEn": "Sesame Oil",
+        "amount": "1작은술",
+        "coupangKeyword": "참기름",
+        "amazonKeyword": "sesame oil",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "신선란 4개는 작은 볼에 깨고, 노른자에 붙은 알끈을 젓가락으로 집어 걷어 냅니다. 알끈을 남기면 찔 때 노란 심이 덩어리로 남습니다. 달걀 한 개의 부피는 약 50ml이니, 네 개에 멸치다시마육수 180ml를 넣으면 부피비가 약 1:0.9입니다. 육수가 없으면 그 180ml 자리 전체를 찬물로 바꿉니다. 육수와 물을 섞어 양을 늘리지 않습니다. 거품이 일 때까지 거품기로 치지 않고, 흰자와 노른자가 한 색이 될 때까지만 젓가락으로 서른 번 젓습니다. 거품이 많으면 표면이 구멍 나며 꺼집니다.",
+      "새우젓 1/2큰술은 칼등으로 으깨어 볼에 넣습니다. 당근 20g은 2mm 채로 썰고, 대파 1/3대는 흰 부분만 잘게 썰어 함께 섞습니다. 파 초록은 접시에 남겨 둡니다. 소금은 넣지 않습니다. 새우젓이 간입니다. 새우젓이 짜면 1/2큰술에서 조금 덜고, 싱거우면 불을 끄기 전에 소금 한 꼬집만 표면에 뿌립니다. 밀가루와 부침가루는 타지 않습니다. 가루를 넣으면 계란찜이 아니라 부침이 됩니다.",
+      "뚝배기는 마른 행주로 닦고, 달걀물을 뚝배기 높이의 70~80%까지만 붓습니다. 가득 채우면 뜸 들일 때 넘칩니다. 중불에 올리고 주걱으로 바닥과 벽을 쉬지 않고 긁습니다. 바닥이 먼저 하얗게 익어 붙기 전에 큰 덩어리를 부수며, 전체의 70~80%가 몽글몽글한 연두부처럼 될 때까지만 젓습니다. 맑은 물이 아직 조금 보여야 합니다. 물이 사라질 때까지 젓면 스크램블이 되고, 뚜껑을 덮어도 봉긋하게 오를 자리가 없습니다.",
+      "불을 약불로 낮추고 뚜껑을 덮습니다. 뚜껑이 없으면 같은 크기 뚝배기를 거꾸로 덮어 김을 가둡니다. 3분 30초에서 4분 뜸 들입니다. 중간에 열지 않습니다. 열면 김이 빠져 솟았던 표면이 꺼집니다. 가장자리가 그릇에서 살짝 떨어지고 가운데가 둥글게 부풀면 불을 끕니다. 참기름 1작은술은 가운데에만 두르고, 남겨 둔 파 초록을 올립니다. 바로 상에 냅니다. 식으면 높이가 줄어드니 덜어 두지 않습니다. 계란국처럼 국물을 많이 남기지 않고, 프라이처럼 팬에 부치지도 않습니다."
+    ],
+    "simpleRecipeEn": [
+      "Crack 4 eggs into a small bowl and lift out the chalaza with chopsticks. Left in, it cooks into a yellow lump. One egg is about 50ml, so 4 eggs plus 180ml anchovy-kelp stock is a volume ratio of about 1 to 0.9. If you have no stock, replace that whole 180ml with cold water. Do not mix stock and water to make more liquid. Do not whip it into a foam. Stir with chopsticks about 30 times, only until the white and yolk are one color. Too much foam opens holes and the custard sinks.",
+      "Mash 1/2 tbsp salted shrimp with the side of a knife and stir it in. Cut 20g carrot into 2mm matchsticks and finely slice only the white of 1/3 scallion into the bowl. Save the green top on a plate. Do not add salt. The salted shrimp is the seasoning. If it tastes too salty, use a little less than 1/2 tbsp. If it is flat, sprinkle one pinch of salt on the surface just before you turn the heat off. Do not add flour or pancake mix. Flour turns this into a pancake.",
+      "Wipe an earthenware pot dry and fill it only 70 to 80 percent full. A full pot boils over while it steams. Set it on medium and scrape the bottom and sides the whole time. Break up large curds before the bottom sets white and sticks, and stop when 70 to 80 percent looks like soft curds. A little clear liquid should still show. Stirring until the liquid is gone makes scrambled eggs, and covering it then will not make it rise.",
+      "Turn the heat to low and cover the pot. If there is no lid, invert a second pot of the same size to trap the steam. Steam 3 minutes 30 seconds to 4 minutes. Do not open it. Opening lets the steam out and the risen top falls. When the edge pulls slightly from the pot and the center domes, turn the heat off. Spoon 1 tsp sesame oil only in the center and add the saved scallion greens. Serve it at once. It loses height as it cools, so do not portion it ahead. Do not leave a bowl of broth the way egg drop soup does, and do not fry it in a pan."
+    ],
+    "usOptionName": "Korean Steamed Egg Kit",
+    "amazonMealkitKeyword": "Korean Steamed Egg Meal Kit",
+    "instacartKeyword": "Eggs Salted Shrimp Scallion Carrot"
   }
 ];
