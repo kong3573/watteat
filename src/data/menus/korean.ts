@@ -2211,5 +2211,219 @@ export const KOREAN_MENUS: MenuItem[] = [
     "usOptionName": "Korean Steamed Egg Kit",
     "amazonMealkitKeyword": "Korean Steamed Egg Meal Kit",
     "instacartKeyword": "Eggs Salted Shrimp Scallion Carrot"
+  },
+  {
+    "id": "korean-0033-patkalguksu",
+    "name": "팥칼국수",
+    "nameEn": "Red Bean Kalguksu",
+    "category": "korean",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#든든한국물",
+      "#국물요리",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 75,
+    "difficulty": "보통",
+    "description": "불린 붉은팥 180g의 첫물을 버리고 삶아 곱게 간 뒤, 덧가루를 턴 생칼국수 400g을 넣어 걸쭉하고 구수한 국물로 끓이는 겨울 팥칼국수입니다. 찹쌀 새알심을 넣는 동지 팥죽과 다른 생면 국수입니다. 난이도는 보통, 조리 시간은 약 75분입니다.",
+    "descriptionEn": "A winter noodle soup of 180g soaked adzuki beans, first boil discarded, simmered and finely ground, then cooked with 400g fresh kalguksu shaken free of dusting flour. It is a noodle soup, not dongji red-bean porridge with rice dumplings. Difficulty: Medium, about 75 minutes.",
+    "imageUrl": "/images/menus/korean-0033-patkalguksu.jpg",
+    "caloriesApprox": 640,
+    "coupangMealkitKeyword": "팥칼국수 밀키트 붉은팥 생칼국수",
+    "ingredients": [
+      {
+        "name": "붉은팥",
+        "nameEn": "Red Adzuki Beans",
+        "amount": "180g",
+        "coupangKeyword": "붉은팥",
+        "amazonKeyword": "dried adzuki beans",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "생칼국수",
+        "nameEn": "Fresh Kalguksu Noodles",
+        "amount": "400g",
+        "coupangKeyword": "생칼국수",
+        "amazonKeyword": "fresh kalguksu noodles",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "대파",
+        "nameEn": "Scallion",
+        "amount": "1/2대",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "green onions",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "다진 마늘",
+        "nameEn": "Minced Garlic",
+        "amount": "1작은술",
+        "coupangKeyword": "다진마늘",
+        "amazonKeyword": "minced garlic",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "소금",
+        "nameEn": "Salt",
+        "amount": "1작은술",
+        "coupangKeyword": "천일염",
+        "amazonKeyword": "sea salt",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "설탕",
+        "nameEn": "Sugar",
+        "amount": "1작은술",
+        "coupangKeyword": "백설탕",
+        "amazonKeyword": "white sugar",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "붉은팥 180g은 씻어 돌과 쭉정이를 골라내고, 찬물에 8시간 불립니다. 불린 팥을 냄비에 담고 물 900ml를 부어 센 불에서 한소끔 끓입니다. 거품이 오르면 그 첫물은 따라 버립니다. 떫은맛과 풋내가 이 물에 녹아 있으니 다시 쓰지 않습니다. 팥을 헹구지 말고 찬물 1.5L를 새로 부어 중불에서 40분 삶습니다. 팥알을 손가락으로 눌러 쉽게 으깨지면 충분하고, 물이 줄어 바닥이 보이면 뜨거운 물 200ml만 보충합니다.",
+      "삶은 팥은 국물째 믹서에 넣고, 알갱이가 거의 안 남을 때까지 40초 곱게 갑니다. 믹서가 없으면 체에 으깨 내려도 됩니다. 간 팥물을 냄비에 다시 담고 중약불에서 5분간 나무 주걱으로 바닥을 긁으며 끓입니다. 숟가락 등에 얇게 감기는 농도이면 불을 줄입니다. 너무 되면 뜨거운 물 100ml만 더하고, 너무 묽으면 뚜껑을 열고 3분 더 졸입니다. 동지 팥죽처럼 알을 반만 남기거나 찹쌀 새알심을 빚지 않습니다.",
+      "생칼국수 400g은 채반에 한 줌씩 펼쳐 덧가루를 살살 털어 냅니다. 가루를 남기면 국물이 텁텁하고 면이 서로 붙습니다. 팥국물을 다시 팔팔 끓인 뒤 면을 넣고, 바닥에 붙지 않게 젓가락으로 풀어 주며 중불에서 4분 30초에서 5분 끓입니다. 면이 떠오르고 한 가닥을 집어 심이 없으면 충분합니다. 면의 전분이 국물을 한층 걸쭉하게 만드니, 이 단계에서 물을 더 붓지 않습니다.",
+      "다진 마늘 1작은술을 넣고 불을 낮춘 뒤 소금 1작은술로 간합니다. 한 숟갈 떠서 맛을 보고, 싱거우면 소금 1/4작은술만 더합니다. 달게 먹고 싶을 때만 설탕 1작은술을 넣고, 더 달게는 1작은술을 한 번만 추가합니다. 설탕을 먼저 많이 넣으면 팥의 구수함이 가려집니다. 대파 1/2대는 송송 썰어 그릇에 올립니다. 바로 먹어야 면이 불지 않습니다. 새알심을 넣거나 소금 없이 설탕만으로 간하지 않습니다."
+    ],
+    "simpleRecipeEn": [
+      "Rinse 180g adzuki beans, pick out stones, and soak them in cold water for 8 hours. Cover the soaked beans with 900ml water and bring them to a hard boil. Discard that first water. The astringent taste sits in it, so do not reuse it. Do not rinse the beans. Add 1.5L fresh cold water and simmer 40 minutes, until a bean crushes easily under a finger. If the pot goes dry, add only 200ml hot water.",
+      "Blend the beans with their cooking liquid for 40 seconds, until almost no grit remains. If you have no blender, press them through a sieve. Return the puree to the pot and simmer 5 minutes on medium-low, scraping the bottom with a wooden spoon. Stop when it lightly coats a spoon. If it is too thick, add only 100ml hot water. If it is thin, simmer 3 minutes more uncovered. Do not leave half the beans whole, and do not roll glutinous rice dumplings the way dongji porridge does.",
+      "Spread 400g fresh kalguksu on a tray and gently shake off the dusting flour. Leftover flour makes the broth muddy and glues the noodles together. Bring the bean broth back to a boil, add the noodles, and cook 4 minutes 30 seconds to 5 minutes on medium, loosening them with chopsticks so they do not stick. They are done when they float and a strand has no raw core. The noodle starch thickens the broth further, so do not add more water now.",
+      "Stir in 1 tsp minced garlic, lower the heat, and season with 1 tsp salt. Taste a spoonful and add only 1/4 tsp more salt if it is flat. Add 1 tsp sugar only if you want it sweeter, and at most 1 tsp more after that. Sugar added first hides the roasted bean flavor. Slice 1/2 scallion over the bowls and serve at once so the noodles do not swell. Do not add rice dumplings, and do not season with sugar alone."
+    ],
+    "usOptionName": "Red Bean Kalguksu Kit",
+    "amazonMealkitKeyword": "Red Bean Kalguksu Meal Kit",
+    "instacartKeyword": "Adzuki Beans Fresh Kalguksu Noodles Scallion"
+  },
+  {
+    "id": "korean-0034-japchae",
+    "name": "잡채",
+    "nameEn": "Japchae",
+    "category": "korean",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#주말특식",
+      "#홈파티안주",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 50,
+    "difficulty": "보통",
+    "description": "당면 150g을 미지근한 물에 불려 밑간하고, 소고기 잡채용 120g과 표고·당근·양파·파프리카·시금치를 따로 볶아 윤기 나게 버무리는 연말 잡채입니다. 당면이 불지 않게 한 번에 삶아 바로 무칩니다. 난이도는 보통, 조리 시간은 약 50분입니다.",
+    "descriptionEn": "Year-end japchae: 150g glass noodles soaked in lukewarm water and seasoned, then tossed glossy with 120g japchae beef and separately stir-fried shiitake, carrot, onion, paprika, and spinach. The noodles are boiled once and dressed immediately so they do not turn mushy. Difficulty: Medium, about 50 minutes.",
+    "imageUrl": "/images/menus/korean-0034-japchae.jpg",
+    "caloriesApprox": 560,
+    "coupangMealkitKeyword": "잡채 밀키트 당면 소고기",
+    "ingredients": [
+      {
+        "name": "당면",
+        "nameEn": "Sweet Potato Glass Noodles",
+        "amount": "150g",
+        "coupangKeyword": "당면",
+        "amazonKeyword": "sweet potato starch noodles",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "소고기 잡채용",
+        "nameEn": "Beef for Japchae",
+        "amount": "120g",
+        "coupangKeyword": "소고기 잡채용",
+        "amazonKeyword": "thinly sliced beef for stir fry",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "표고버섯",
+        "nameEn": "Shiitake Mushrooms",
+        "amount": "4송이",
+        "coupangKeyword": "표고버섯",
+        "amazonKeyword": "shiitake mushrooms",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "당근",
+        "nameEn": "Carrot",
+        "amount": "60g",
+        "coupangKeyword": "당근",
+        "amazonKeyword": "carrot",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "양파",
+        "nameEn": "Onion",
+        "amount": "1/2개",
+        "coupangKeyword": "양파",
+        "amazonKeyword": "yellow onion",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "파프리카",
+        "nameEn": "Paprika",
+        "amount": "1/2개",
+        "coupangKeyword": "파프리카",
+        "amazonKeyword": "bell pepper",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "시금치",
+        "nameEn": "Spinach",
+        "amount": "80g",
+        "coupangKeyword": "시금치",
+        "amazonKeyword": "spinach",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "진간장",
+        "nameEn": "Soy Sauce",
+        "amount": "3큰술",
+        "coupangKeyword": "진간장",
+        "amazonKeyword": "soy sauce",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "참기름",
+        "nameEn": "Sesame Oil",
+        "amount": "2큰술",
+        "coupangKeyword": "참기름",
+        "amazonKeyword": "sesame oil",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "설탕",
+        "nameEn": "Sugar",
+        "amount": "1과 1/2큰술",
+        "coupangKeyword": "백설탕",
+        "amazonKeyword": "white sugar",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "당면 150g은 미지근한 물 1L에 30분 불립니다. 뜨거운 물에 담그면 겉만 먼저 불어 심이 남고, 찬물에 오래 두면 삶는 시간이 들쭉날쭉합니다. 그동안 소고기 잡채용 120g은 키친타월로 핏물을 누르고 진간장 1큰술, 설탕 1/2큰술, 다진 마늘 1/2작은술, 참기름 1/2작은술, 후추 약간으로 밑간합니다. 표고 4송이는 기둥을 떼고 3mm로 채 썰며, 당근 60g과 양파 1/2개, 파프리카 1/2개도 같은 굵기로 맞춥니다. 시금치 80g은 뿌리만 다듬어 씻어 둡니다.",
+      "팬을 센 불로 달구고 식용유 1작은술을 두른 뒤 소고기를 1분 30초만 볶아 접시에 덜합니다. 같은 팬에 표고를 넣고 간장 1작은술을 둘러 1분, 당근은 소금 한 꼬집으로 1분, 양파와 파프리카는 각각 40초만 볶아 따로 식힙니다. 채소를 한꺼번에 올리면 물이 나와 숨이 죽고 색이 탁해집니다. 시금치는 끓는 물에 소금 1/2작은술을 넣고 20초만 데친 뒤 찬물에 헹궈 물기를 꼭 짜고, 참기름 1/2작은술과 소금 한 꼬집으로 무칩니다.",
+      "불린 당면은 끓는 물 2L에 넣고 6분 삶습니다. 젓가락으로 들어 투명하고 심이 없으면 바로 체에 밭쳐 찬물에 헹구지 않습니다. 헹구면 양념이 겉돌고 윤기가 죽습니다. 뜨거운 당면에 진간장 2큰술, 설탕 1큰술, 참기름 1큰술을 넣고 가위로 먹기 좋게 두 번 자른 뒤 재빨리 버무립니다. 이 비율이 당면 밑간의 기준입니다. 면이 한 김 식은 뒤에 양념하면 간이 배지 않고 서로 뭉칩니다.",
+      "큰 볼에 밑간한 당면, 볶은 고기와 채소, 무친 시금치를 넣고 손끝으로 아래에서 위로 뒤집어 가며 30초만 섞습니다. 오래 치대면 당면이 불고 시금치 물이 나와 색이 흐려집니다. 맛을 보고 싱거우면 간장 1작은술, 퍽퍽하면 참기름 1작은술만 더합니다. 통깨 1작은술을 뿌려 바로 담습니다. 남은 잡채는 식혀 밀폐하고, 다시 데울 때는 전자레인지에 물 1큰술을 뿌려 40초만 돌립니다. 당면을 미리 삶아 두지 않습니다."
+    ],
+    "simpleRecipeEn": [
+      "Soak 150g glass noodles in 1L lukewarm water for 30 minutes. Hot water swells the outside and leaves a hard core, and a long cold soak makes the boil uneven. Meanwhile press 120g japchae beef dry and season it with 1 tbsp soy sauce, 1/2 tbsp sugar, 1/2 tsp minced garlic, 1/2 tsp sesame oil, and a little pepper. Stem 4 shiitakes and cut them into 3mm strips. Cut 60g carrot, 1/2 onion, and 1/2 paprika to the same thickness. Trim only the roots of 80g spinach and wash it.",
+      "Heat a pan on high with 1 tsp oil and stir-fry the beef for only 1 minute 30 seconds, then tip it onto a plate. In the same pan, cook the shiitakes with 1 tsp soy sauce for 1 minute, the carrot with a pinch of salt for 1 minute, and the onion and paprika for 40 seconds each, cooling each pile separately. Cooking the vegetables together draws out water, dulls the color, and wilts them. Blanch the spinach for 20 seconds in boiling water with 1/2 tsp salt, rinse it cold, squeeze it dry, and dress it with 1/2 tsp sesame oil and a pinch of salt.",
+      "Boil the soaked noodles in 2L water for 6 minutes. When a strand lifted with chopsticks is translucent with no hard core, drain it. Do not rinse it in cold water. Rinsing keeps the seasoning on the surface and kills the gloss. Toss the hot noodles with 2 tbsp soy sauce, 1 tbsp sugar, and 1 tbsp sesame oil, snip them twice with scissors, and mix at once. That ratio is the noodle seasoning. If you wait until the noodles cool, the sauce will not soak in and the strands clump.",
+      "Put the seasoned noodles, beef, vegetables, and spinach in a large bowl and fold from the bottom for only 30 seconds. Longer mixing makes the noodles swell and the spinach weep. Taste, and add only 1 tsp soy if it is flat or 1 tsp sesame oil if it looks dry. Scatter 1 tsp sesame seeds and plate it at once. Cool leftovers, seal them, and reheat with 1 tbsp water in the microwave for 40 seconds. Do not boil the noodles ahead of time."
+    ],
+    "usOptionName": "Japchae Kit",
+    "amazonMealkitKeyword": "Japchae Meal Kit",
+    "instacartKeyword": "Glass Noodles Beef Shiitake Spinach Paprika"
   }
 ];
