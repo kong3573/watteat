@@ -2211,5 +2211,267 @@ export const KOREAN_MENUS: MenuItem[] = [
     "usOptionName": "Korean Steamed Egg Kit",
     "amazonMealkitKeyword": "Korean Steamed Egg Meal Kit",
     "instacartKeyword": "Eggs Salted Shrimp Scallion Carrot"
+  },
+  {
+    "id": "korean-0035-yukgaejang",
+    "name": "얼큰 소고기 육개장",
+    "nameEn": "Spicy Beef Yukgaejang",
+    "category": "korean",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#든든한국물",
+      "#국물요리",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 70,
+    "difficulty": "보통",
+    "description": "소고기 양지머리 400g을 삶아 결대로 찢고, 대파 4대와 삶은 고사리·숙주·느타리를 넣어 고춧가루로 얼큰하게 끓인 겨울 국입니다. 맑은 소고기 뭇국, 부대찌개, 동태찌개, 매생이 굴국밥과 다른 빨간 소고기 국물입니다. 난이도는 보통, 조리 시간은 약 70분입니다.",
+    "descriptionEn": "A winter red beef soup of 400g brisket simmered and shredded, then cooked with 4 scallions, fernbrake, bean sprouts, and oyster mushrooms in chili broth. It is not clear radish soup, army stew, pollack stew, or seaweed oyster soup. Difficulty: Medium, about 70 minutes.",
+    "imageUrl": "/images/menus/korean-0035-yukgaejang.jpg",
+    "caloriesApprox": 520,
+    "coupangMealkitKeyword": "육개장 밀키트 소고기 양지머리",
+    "ingredients": [
+      {
+        "name": "소고기 양지머리",
+        "nameEn": "Beef Brisket Point",
+        "amount": "400g",
+        "coupangKeyword": "소고기 양지머리",
+        "amazonKeyword": "beef brisket",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "대파",
+        "nameEn": "Scallion",
+        "amount": "4대",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "green onions",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "삶은 고사리",
+        "nameEn": "Boiled Fernbrake",
+        "amount": "150g",
+        "coupangKeyword": "삶은 고사리",
+        "amazonKeyword": "fernbrake gosari",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "숙주나물",
+        "nameEn": "Mung Bean Sprouts",
+        "amount": "150g",
+        "coupangKeyword": "숙주나물",
+        "amazonKeyword": "mung bean sprouts",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "느타리버섯",
+        "nameEn": "Oyster Mushrooms",
+        "amount": "150g",
+        "coupangKeyword": "느타리버섯",
+        "amazonKeyword": "oyster mushrooms",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "달걀",
+        "nameEn": "Eggs",
+        "amount": "2개",
+        "coupangKeyword": "신선란",
+        "amazonKeyword": "fresh eggs",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "국간장",
+        "nameEn": "Soup Soy Sauce",
+        "amount": "2큰술",
+        "coupangKeyword": "국간장",
+        "amazonKeyword": "korean soup soy sauce",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "고춧가루",
+        "nameEn": "Korean Chili Flakes",
+        "amount": "3큰술",
+        "coupangKeyword": "고춧가루",
+        "amazonKeyword": "korean chili flakes gochugaru",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "참기름",
+        "nameEn": "Sesame Oil",
+        "amount": "1큰술",
+        "coupangKeyword": "참기름",
+        "amazonKeyword": "sesame oil",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "식용유",
+        "nameEn": "Cooking Oil",
+        "amount": "1큰술",
+        "coupangKeyword": "식용유",
+        "amazonKeyword": "cooking oil",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "다진마늘",
+        "nameEn": "Minced Garlic",
+        "amount": "1큰술",
+        "coupangKeyword": "다진마늘",
+        "amazonKeyword": "minced garlic",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "후추",
+        "nameEn": "Black Pepper",
+        "amount": "1/4작은술",
+        "coupangKeyword": "후추",
+        "amazonKeyword": "black pepper",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "소고기 양지머리 400g은 찬물에 20분 담가 핏물을 빼고 키친타월로 닦습니다. 냄비에 고기와 물 1.8L, 대파 1대 흰 부분만 넣고 중불로 올립니다. 끓어오르면 회색 거품을 걷고 약불로 40분 삶습니다. 젓가락이 고기 한가운데 들어가면 건져 한 김 식힌 뒤 결을 따라 가늘게 찢습니다. 육수는 체에 걸러 기름만 걷고 1.4L를 남깁니다. 고기를 처음부터 잘게 썰어 넣으면 국물이 탁하고 결이 짧아집니다. 맑은 뭇국처럼 나박 썬 무는 넣지 않습니다.",
+      "찢은 고기는 볼에 담고 고춧가루 3큰술, 참기름 1큰술, 다진마늘 1큰술, 후추 1/4작은술을 넣어 손으로 조물조물 버무립니다. 고춧가루가 고기에 먼저 붙어야 국물이 주황이 아니라 붉은색으로 우러납니다. 남은 대파 3대는 5cm 길이로 썰고, 흰 부분과 초록 부분을 나눕니다. 삶은 고사리 150g은 질긴 밑동만 자르고 5cm로 썰어 물기를 짭니다. 느타리버섯 150g은 밑동을 떼고 결대로 찢고, 숙주나물 150g은 씻어 물기를 뺍니다. 달걀 2개는 알끈을 걷고 소금 없이 풀어 둡니다.",
+      "두꺼운 냄비에 식용유 1큰술을 두르고 중불로 달군 뒤, 양념한 고기와 대파 흰 부분을 넣어 3분 볶습니다. 파 숨이 죽고 고기 겉에 붉은 기름이 돌면 남겨 둔 육수 1.4L와 물 200ml를 붓습니다. 고사리와 느타리를 넣고 중불에서 12분 끓이며 가장자리 거품을 걷습니다. 숙주는 마지막 4분에만 넣습니다. 처음부터 넣으면 아삭함이 사라지고 국물이 비린내가 납니다. 부대찌개처럼 햄·소시지·라면사리를 넣지 않고, 동태찌개처럼 생선 토막을 올리지도 않습니다.",
+      "국간장 2큰술로 먼저 간을 보고, 싱거우면 소금은 불을 끄기 직전에만 더합니다. 풀어 둔 달걀은 국물이 보글거릴 때 원을 그리며 가늘게 흘려 넣고 젓지 않은 채 20초만 둡니다. 저으면 달걀이 국물에 풀어져 탁해집니다. 불을 끄고 남겨 둔 대파 초록을 듬뿍 올립니다. 밥은 국에 말지 않고 따로 냅니다. 매생이 굴국밥처럼 매생이나 굴을 넣지 않아, 대파와 고춧가루 향이 앞에 남는 빨간 소고기 국으로 끝냅니다."
+    ],
+    "simpleRecipeEn": [
+      "Soak 400g beef brisket point in cold water for 20 minutes, then pat it dry. Put the beef in a pot with 1.8L water and only the white of 1 scallion. When it boils, skim the gray foam and simmer 40 minutes on low. When a chopstick slides into the center, lift the beef out, cool it slightly, and shred it with the grain. Strain the broth, skim only the fat, and keep 1.4L. Cutting the raw beef small from the start clouds the soup and shortens the shreds. Do not add sliced radish the way a clear radish soup does.",
+      "Put the shredded beef in a bowl with 3 tbsp gochugaru, 1 tbsp sesame oil, 1 tbsp minced garlic, and 1/4 tsp black pepper, and rub the seasoning in with your hands. The chili has to cling to the beef first or the broth turns orange instead of red. Cut the remaining 3 scallions into 5cm lengths and separate whites from greens. Trim only the tough ends of 150g boiled fernbrake, cut it into 5cm pieces, and squeeze it dry. Tear 150g oyster mushrooms with the grain and rinse 150g mung bean sprouts. Beat 2 eggs with the chalaza removed and no salt.",
+      "Heat 1 tbsp cooking oil in a heavy pot over medium, then stir-fry the seasoned beef and scallion whites for 3 minutes. When the scallion wilts and red oil coats the beef, pour in the 1.4L broth and 200ml water. Add the fernbrake and mushrooms, simmer 12 minutes, and skim the foam at the edge. Add the sprouts only for the last 4 minutes. Earlier than that, they lose their crunch and the broth smells stale. Do not add ham, sausage, or ramen noodles the way army stew does, and do not lay in fish steaks the way pollack stew does.",
+      "Season first with 2 tbsp soup soy sauce. Add salt only just before the heat goes off, and only if it is still flat. When the broth is bubbling, drizzle the beaten egg in a thin circle and leave it 20 seconds without stirring. Stirring clouds the soup. Turn off the heat and pile on the saved scallion greens. Serve rice on the side, not mixed into the bowl. Leave out seaweed and oysters so the soup finishes as a red beef broth of scallion and chili."
+    ],
+    "usOptionName": "Spicy Beef Yukgaejang Kit",
+    "amazonMealkitKeyword": "Spicy Beef Yukgaejang Meal Kit",
+    "instacartKeyword": "Beef Brisket Scallion Fernbrake Bean Sprouts"
+  },
+  {
+    "id": "korean-0036-dubujorim",
+    "name": "두부조림",
+    "nameEn": "Soy Braised Tofu",
+    "category": "korean",
+    "mealTime": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#집밥추천",
+      "#초간단자취",
+      "#혼밥메뉴"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 25,
+    "difficulty": "쉬움",
+    "description": "부침용 두부 1모를 노릇하게 지진 뒤 진간장·고춧가루 양념에 양파와 대파를 넣고 자작하게 조린 집밥 반찬입니다. 칼국수 사리를 넣는 매운 두부두루치기와 다른 밑반찬입니다. 난이도는 쉬움, 조리 시간은 약 25분입니다.",
+    "descriptionEn": "A home side dish of 1 block pan-fried firm tofu simmered in soy sauce and chili flakes with onion and scallion. It is a banchan, not spicy tofu stir-fry served with kalguksu noodles. Difficulty: Easy, about 25 minutes.",
+    "imageUrl": "/images/menus/korean-0036-dubujorim.jpg",
+    "caloriesApprox": 340,
+    "coupangMealkitKeyword": "두부조림 밀키트 부침용 두부",
+    "ingredients": [
+      {
+        "name": "부침용 두부",
+        "nameEn": "Firm Tofu for Pan-Frying",
+        "amount": "1모",
+        "coupangKeyword": "부침용 두부",
+        "amazonKeyword": "firm tofu",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "양파",
+        "nameEn": "Onion",
+        "amount": "1/2개",
+        "coupangKeyword": "양파",
+        "amazonKeyword": "onion",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "대파",
+        "nameEn": "Scallion",
+        "amount": "1대",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "green onions",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "청양고추",
+        "nameEn": "Cheongyang Chili",
+        "amount": "1개(선택)",
+        "coupangKeyword": "청양고추",
+        "amazonKeyword": "korean green chili",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "진간장",
+        "nameEn": "Soy Sauce",
+        "amount": "3큰술",
+        "coupangKeyword": "진간장",
+        "amazonKeyword": "soy sauce",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "고춧가루",
+        "nameEn": "Korean Chili Flakes",
+        "amount": "1큰술",
+        "coupangKeyword": "고춧가루",
+        "amazonKeyword": "korean chili flakes gochugaru",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "다진마늘",
+        "nameEn": "Minced Garlic",
+        "amount": "1작은술",
+        "coupangKeyword": "다진마늘",
+        "amazonKeyword": "minced garlic",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "올리고당",
+        "nameEn": "Oligosaccharide Syrup",
+        "amount": "1큰술",
+        "coupangKeyword": "올리고당",
+        "amazonKeyword": "rice syrup",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "들기름",
+        "nameEn": "Perilla Oil",
+        "amount": "1큰술",
+        "coupangKeyword": "들기름",
+        "amazonKeyword": "perilla oil",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "깨소금",
+        "nameEn": "Sesame Salt",
+        "amount": "1작은술",
+        "coupangKeyword": "깨소금",
+        "amazonKeyword": "sesame salt",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "부침용 두부 1모는 흐르는 물에 한 번만 헹구고, 키친타월 두 장 사이에 끼워 8분 눌러 물기를 뺍니다. 물기가 남으면 팬에서 기름이 튀고 겉이 찢어집니다. 두부는 1cm 두께로 여덟 장 썰고, 앞뒤에 소금 한 꼬집만 뿌려 3분 둡니다. 양파 1/2개는 0.5cm 두께로 채 썰고, 대파 1대는 어슷썰기합니다. 청양고추 1개는 선택입니다. 쓸 때는 씨를 털고 송송 썹니다. 찌개용 연두부는 쓰지 않습니다. 조리다가 쉽게 부서집니다.",
+      "넓은 팬에 식용유 1큰술을 두르고 중불로 달군 뒤 두부 여덟 장을 겹치지 않게 올립니다. 한 면이 노릇해질 때까지 4분 두고, 뒤집개로 한 장씩만 뒤집어 반대면도 3분 지집니다. 한꺼번에 뒤집으면 모서리가 떨어집니다. 지진 두부는 접시에 옮겨 둡니다. 팬에 눌어붙은 두부 부스러기는 키친타월로 닦습니다. 그대로 두면 양념이 쓴맛이 납니다. 들기름은 아직 두르지 않습니다. 처음부터 들기름에 지지면 향이 타고 겉이 딱딱해집니다.",
+      "작은 볼에 진간장 3큰술, 고춧가루 1큰술, 다진마늘 1작은술, 올리고당 1큰술, 물 120ml를 섞습니다. 설탕으로 바꿀 때는 올리고당 1큰술 자리에 설탕 2작은술만 넣습니다. 같은 팬에 양파를 먼저 넣고 중약불로 2분 볶아 단맛을 낸 다음, 지진 두부를 다시 올리고 양념을 가장자리로 붓습니다. 두부 위로 바로 쏟으면 지진 면이 벗겨집니다. 뚜껑을 덮고 약불로 6분 조립니다. 중간에 팬을 기울여 숟가락으로 국물만 떠 두부에 끼얹고, 주걱으로 뒤집지 않습니다.",
+      "국물이 반쯤 줄고 두부 위에 윤기가 돌면 대파와, 쓸 경우 청양고추를 넣고 뚜껑을 연 채 2분만 더 조립니다. 불을 끄고 들기름 1큰술을 두른 뒤 깨소금 1작은술을 뿌립니다. 참기름으로 바꿀 때는 들기름과 같은 1큰술입니다. 바로 뒤집지 말고 2분 두면 간이 두부 속에 조금 더 뱁니다. 칼국수 사리나 멸치육수를 넉넉히 붓지 않습니다. 이 요리는 국물 반찬이 아니라 밥 위에 올리는 밑반찬입니다. 남은 양념은 밥에만 조금 비벼 먹습니다."
+    ],
+    "simpleRecipeEn": [
+      "Rinse 1 block of firm pan-frying tofu once, then press it between two paper towels for 8 minutes. Leftover water makes the oil spit and tears the surface. Cut the tofu into eight 1cm slices, sprinkle a pinch of salt on both sides, and wait 3 minutes. Slice half an onion into 0.5cm strips and cut 1 scallion on a diagonal. One cheongyang chili is optional. If you use it, shake out the seeds and chop it. Do not use soft stew tofu. It breaks while it simmers.",
+      "Heat 1 tbsp cooking oil in a wide pan over medium and lay the eight slices without overlapping. Leave them 4 minutes until the first side is golden, then turn one slice at a time and cook the other side 3 minutes. Turning them all at once knocks off the corners. Move the tofu to a plate. Wipe any stuck crumbs out of the pan. Left in, they make the sauce bitter. Do not use perilla oil yet. Frying in it from the start burns the aroma and hardens the crust.",
+      "Stir 3 tbsp soy sauce, 1 tbsp gochugaru, 1 tsp minced garlic, 1 tbsp oligosaccharide syrup, and 120ml water in a small bowl. If you use sugar instead, put in only 2 tsp sugar for that 1 tbsp syrup. Soften the onion in the same pan for 2 minutes over medium-low, return the tofu, and pour the sauce down the side of the pan. Pouring it over the top peels the fried crust. Cover and simmer 6 minutes on low. Tip the pan and spoon only the sauce over the tofu. Do not flip the slices with a spatula.",
+      "When the sauce is half gone and the tofu looks glossy, add the scallion and the chili if you are using it, uncover, and simmer 2 minutes more. Turn off the heat, spoon over 1 tbsp perilla oil, and sprinkle 1 tsp sesame salt. Sesame oil can replace the perilla oil in the same 1 tbsp. Wait 2 minutes before turning the slices so the seasoning settles in. Do not add kalguksu noodles or a pot of anchovy broth. This is a side dish for rice, not a soupy braise. Spoon only a little leftover sauce onto the rice."
+    ],
+    "usOptionName": "Soy Braised Tofu Kit",
+    "amazonMealkitKeyword": "Soy Braised Tofu Meal Kit",
+    "instacartKeyword": "Firm Tofu Onion Scallion Soy Sauce"
   }
 ];
