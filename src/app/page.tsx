@@ -7,6 +7,7 @@ import { Header } from '@/components/Header';
 import { TimeBanner } from '@/components/TimeBanner';
 import { CategoryFilter } from '@/components/CategoryFilter';
 import { MenuCard } from '@/components/MenuCard';
+import { HomeCategoryPreview } from '@/components/HomeCategoryPreview';
 import { MenuRoulette } from '@/components/MenuRoulette';
 import { MenuDetailModal } from '@/components/MenuDetailModal';
 import { SettingsModal } from '@/components/SettingsModal';
@@ -462,8 +463,9 @@ export default function Home() {
         </div>
         </div>
 
-        {/* 메뉴 카드 그리드 (점진적 최적화 렌더링) */}
-        {visibleMenus.length > 0 ? (
+        {selectedCategory === 'all' && selectedTag === 'all' && searchQuery.trim() === '' ? (
+          <HomeCategoryPreview countryMode={countryMode} onOpenDetail={(menu) => setSelectedMenuDetail(menu)} />
+        ) : visibleMenus.length > 0 ? (
           <>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {visibleMenus.map((menu) => (
