@@ -30,6 +30,9 @@ const PUBLISHED_ON: Record<string, string> = {
   'tv-110-chaseungwonhamburg': '2026-12-18',
   'tv-111-chaseungwonkimchijjigae': '2026-12-25',
   'tv-112-chaseungwonkimchifriedrice': '2026-12-25',
+  'tv-113-kimshinyoungpotatochippizza': '2026-11-20',
+  'tv-114-kimshinyoungbomdongbibimnoodle': '2026-12-25',
+  'tv-115-kimshinyoungbomdongjeon': '2026-12-25',
 };
 
 function freshLastModified(): Date {

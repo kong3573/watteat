@@ -572,7 +572,7 @@ export const MenuDetailView: React.FC<MenuDetailViewProps> = ({ menu, relatedMen
                   </li>
                 ))}
               </ul>
-              <p className="text-sm text-gray-600 leading-relaxed">{pairing}</p>
+              {pairing ? <p className="text-sm text-gray-600 leading-relaxed">{pairing}</p> : null}
             </section>
 
             <section className="space-y-3">

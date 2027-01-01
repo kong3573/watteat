@@ -23,7 +23,7 @@ export const WESTERN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "보통",
-    "description": "냉장 부채살 250g을 강한 불에 시어하고 버터와 아스파라거스로 가니시합니다. 난이도는 보통, 조리 시간은 약 15분입니다.",
+    "description": "냉장 부채살 250g을 센 불에 겉은 바삭하고 속은 촉촉하게 구워 내는 부채살 스테이크예요. 버터를 끼얹어 풍미를 더하고, 같은 팬에 구운 아스파라거스를 곁들여요.",
     "descriptionEn": "Sear a 250g hanger steak and serve it with butter and asparagus. Difficulty: Medium, about 15 minutes.",
     "imageUrl": "/images/menus/western-0001-topbladesteakveg.jpg",
     "caloriesApprox": 590,
@@ -47,10 +47,10 @@ export const WESTERN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "냉장 부채살 250g은 조리 20분 전에 꺼내 상온에 두고, 키친타월로 닦아 소금과 후추를 뿌립니다. 버터와 아스파라거스는 준비해 둡니다.",
-      "팬을 연기가 나기 직전까지 달군 뒤 고기를 올리고 한쪽을 3분, 뒤집어 2분 굽습니다. 중간에 누르지 않습니다.",
-      "불을 낮추고 버터 1큰술을 넣어 녹은 버터를 고기 위에 두 번 끼얹습니다. 아스파라거스는 같은 팬에서 2분만 굽습니다.",
-      "고기를 3분 휴식시킨 뒤 결 반대로 썰어 가니시와 함께 냅니다."
+      "냉장 부채살 250g은 조리 20분 전에 꺼내 실온에 두고, 키친타월로 물기를 닦은 뒤 소금과 후추를 뿌려요. 버터와 아스파라거스도 미리 준비해 둬요.",
+      "팬을 연기가 나기 직전까지 달군 뒤 고기를 올려요. 한쪽 면을 3분 굽고 뒤집어 2분 더 구워요. 굽는 중간에 고기를 누르지 마세요.",
+      "불을 낮추고 버터 1큰술을 넣어, 녹은 버터를 고기 위에 두 번 끼얹어요. 아스파라거스는 같은 팬에서 2분만 구워요.",
+      "고기를 3분 정도 두었다가 결 반대 방향으로 썰고, 구운 아스파라거스를 곁들여 내요."
     ],
     "simpleRecipeEn": [
       "Rest a 250g hanger steak at room temperature for 20 minutes, pat it dry, and season it.",
@@ -84,7 +84,7 @@ export const WESTERN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 13,
     "difficulty": "쉬움",
-    "description": "스파게티면 150g과 크림소스·베이컨으로 꾸덕한 까르보나라 스타일 파스타를 만듭니다. 난이도는 쉬움, 조리 시간은 약 13분입니다.",
+    "description": "스파게티면 150g에 크림소스와 베이컨을 더해 꾸덕하게 만드는 베이컨 까르보나라 파스타예요. 소스는 약불에서 데우고, 면수를 조금씩 넣어 면에 잘 감기게 섞어요.",
     "descriptionEn": "Toss 150g spaghetti with cream sauce and bacon for a creamy carbonara-style pasta. Difficulty: Easy, about 13 minutes.",
     "imageUrl": "/images/menus/western-0002-baconcreamcarbon.jpg",
     "caloriesApprox": 681,
@@ -108,10 +108,10 @@ export const WESTERN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "스파게티면 150g은 소금 간을 한 끓는 물에 포장 시간보다 1분 짧게 삶고, 면수를 한 국자 남깁니다.",
-      "팬에 베이컨을 먼저 볶아 기름을 빼고, 크림소스를 넣어 약불에서 1분간 데웁니다. 강불에 올리면 소스가 분리됩니다.",
-      "불을 끄고 면을 넣은 뒤 면수를 조금씩 더해 소스가 면에 감기게 섞습니다.",
-      "후추를 굵게 갈고 파마산이 있으면 뿌립니다. 계란 노른자를 더할 때는 반드시 불을 끈 상태에서 넣으세요."
+      "스파게티면 150g은 소금을 넣은 끓는 물에 포장에 적힌 시간보다 1분 짧게 삶아요. 면수는 한 국자 남겨 둬요.",
+      "팬에 베이컨을 먼저 볶아 기름을 내고, 크림소스를 넣어 약불에서 1분간 데워요. 센 불에 올리면 소스가 분리돼요.",
+      "불을 끄고 면을 넣은 뒤, 면수를 조금씩 더하면서 소스가 면에 잘 감기도록 섞어요.",
+      "후추를 굵게 갈아 뿌리고, 파마산 치즈가 있으면 함께 뿌려요. 달걀 노른자를 넣을 때는 꼭 불을 끈 다음에 넣으세요."
     ],
     "simpleRecipeEn": [
       "Boil 150g spaghetti in salted water 1 minute short of the package time and save a ladle of pasta water.",
@@ -145,7 +145,7 @@ export const WESTERN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 12,
     "difficulty": "쉬움",
-    "description": "생새우살 15마리를 올리브유에 천천히 익히고 바게트에 찍어 먹습니다. 난이도는 쉬움, 조리 시간은 약 12분입니다.",
+    "description": "생새우살 15마리를 마늘과 함께 올리브유에 천천히 익혀 내는 통새우 감바스 알 아히요예요. 마늘 향이 밴 기름에 바게트를 찍어 먹으면 좋아요.",
     "descriptionEn": "Poach 15 shrimp in olive oil with garlic and chili, and dip baguette into the oil. Difficulty: Easy, about 12 minutes.",
     "imageUrl": "/images/menus/asian-0005-thaishrimppadtha.jpg",
     "caloriesApprox": 492,
@@ -169,10 +169,10 @@ export const WESTERN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "생새우살 15마리는 물기를 완전히 빼고, 바게트는 비스듬히 썹니다.",
-      "작은 팬에 올리브유를 자작하게 붓고 편마늘과 페페론치노를 약불에서 2분간 우려 기름에 향을 냅니다.",
-      "새우를 넣고 중약불에서 2~3분, 색깔이 분홍빛으로 바뀌면 바로 불을 끕니다. 새우를 더 익히면 고무처럼 됩니다.",
-      "파슬리와 소금을 살짝 뿌리고, 바게트를 마늘 기름에 찍어 먹습니다."
+      "생새우살 15마리는 물기를 완전히 빼고, 바게트는 비스듬히 썰어요.",
+      "작은 팬에 올리브유를 넉넉히 붓고 편으로 썬 마늘과 페페론치노를 넣어 약불에서 2분간 향을 내요.",
+      "새우를 넣고 중약불에서 2~3분 익혀요. 새우가 분홍빛으로 바뀌면 바로 불을 꺼요. 더 익히면 질겨져요.",
+      "파슬리와 소금을 살짝 뿌리고, 바게트를 마늘 기름에 찍어 드세요."
     ],
     "simpleRecipeEn": [
       "Dry 15 shrimp well and slice the baguette.",
@@ -206,7 +206,7 @@ export const WESTERN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 18,
     "difficulty": "보통",
-    "description": "아라비아따소스 1병에 계란과 모짜렐라를 올려 에그인헬로 만듭니다. 난이도는 보통, 조리 시간은 약 18분입니다.",
+    "description": "아라비아따소스 1병에 달걀과 모짜렐라 치즈를 올려 끓이는 에그인헬 샥슈카예요. 흰자는 익히고 노른자는 촉촉하게 남겨, 빵에 찍어 먹기 좋아요.",
     "descriptionEn": "Simmer a jar of arrabbiata, then poach eggs and mozzarella in the sauce. Difficulty: Medium, about 18 minutes.",
     "imageUrl": "/images/menus/snack-0005-crispyoiltteokbo.jpg",
     "caloriesApprox": 423,
@@ -230,10 +230,10 @@ export const WESTERN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "팬에 아라비아따소스 1병을 붓고 중불에서 3분간 보글보글 끓입니다. 너무 되직하면 물을 2큰술 넣습니다.",
-      "신선란 2개의 자리를 숟가락으로 파고 계란을 떨어뜨립니다. 노른자가 터지지 않게 그릇 가까이에서 넣습니다.",
-      "뚜껑을 덮고 약불에서 4~5분 익혀 흰자는 익고 노른자는 촉촉하게 남깁니다. 모짜렐라는 마지막 1분에 올립니다.",
-      "바질이나 후추를 뿌리고 빵에 찍어 먹습니다."
+      "팬에 아라비아따소스 1병을 붓고 중불에서 3분간 보글보글 끓여요. 소스가 너무 되직하면 물을 2큰술 넣어요.",
+      "숟가락으로 소스에 달걀 자리를 파고 신선란 2개를 하나씩 깨 넣어요. 노른자가 터지지 않게 그릇을 소스 가까이 대고 넣어요.",
+      "뚜껑을 덮고 약불에서 4~5분 익혀요. 흰자는 익고 노른자는 촉촉하게 남겨요. 모짜렐라 치즈는 마지막 1분에 올려요.",
+      "바질이나 후추를 뿌리고 빵에 찍어 드세요."
     ],
     "simpleRecipeEn": [
       "Simmer one jar of arrabbiata for 3 minutes, loosening it with 2 tbsp water if it is thick.",
@@ -267,7 +267,7 @@ export const WESTERN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 14,
     "difficulty": "쉬움",
-    "description": "푸실리를 차게 식혀 바질페스토와 부라타치즈 1덩이를 올립니다. 난이도는 쉬움, 조리 시간은 약 14분입니다.",
+    "description": "푸실리를 차갑게 식혀 바질페스토에 버무리고 부라타치즈 1덩이를 올린 부라타치즈 바질 냉파스타예요. 부라타를 살짝 눌러 흘러나온 크림을 면과 함께 즐겨요.",
     "descriptionEn": "Chill fusilli, toss it with basil pesto, and top it with a ball of burrata. Difficulty: Easy, about 14 minutes.",
     "imageUrl": "/images/menus/western-0005-burratabasilcold.jpg",
     "caloriesApprox": 484,
@@ -291,10 +291,10 @@ export const WESTERN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "푸실리 면을 소금물에 삶아 찬물에 헹궈 물기를 철저히 뺍니다. 부라타치즈 1덩이는 조리 직전에 냉장고에서 꺼냅니다.",
-      "면에 바질페스토를 넣어 바닥부터 고루 버무립니다. 페스토가 되직하면 올리브유 1작은술을 더합니다.",
-      "접시에 담고 부라타를 가운데 올려 숟가락으로 살짝 눌러 크림이 면에 흐르게 합니다.",
-      "방울토마토와 후추를 뿌려 바로 먹습니다. 면을 따뜻할 때 치즈와 섞으면 크림이 분리되니 반드시 식히세요."
+      "푸실리 면을 소금물에 삶아 찬물에 헹구고 물기를 완전히 빼요. 부라타치즈 1덩이는 먹기 직전에 냉장고에서 꺼내요.",
+      "면에 바질페스토를 넣고 바닥부터 골고루 버무려요. 페스토가 되직하면 올리브유 1작은술을 더해요.",
+      "접시에 담고 부라타치즈를 가운데 올린 뒤, 숟가락으로 살짝 눌러 크림이 면에 흐르게 해요.",
+      "방울토마토와 후추를 뿌려 바로 드세요. 면이 따뜻할 때 치즈와 섞으면 크림이 분리되니 꼭 식혀서 버무리세요."
     ],
     "simpleRecipeEn": [
       "Boil the fusilli, rinse it cold, and drain it well. Keep the burrata chilled until serving.",
@@ -328,7 +328,7 @@ export const WESTERN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 12,
     "difficulty": "쉬움",
-    "description": "해감바지락 350g과 마늘, 스파게티면 150g으로 오일 파스타를 만듭니다. 난이도는 쉬움, 조리 시간은 약 12분입니다.",
+    "description": "해감바지락 350g과 마늘, 스파게티면 150g으로 만드는 생 바지락 봉골레 파스타예요. 바지락 육수와 올리브유로 깔끔하게 마무리하는 오일 파스타예요.",
     "descriptionEn": "Steam 350g purged clams with garlic and toss them with 150g spaghetti. Difficulty: Easy, about 12 minutes.",
     "imageUrl": "/images/menus/snack-0004-clambutterwinepa.jpg",
     "caloriesApprox": 515,
@@ -352,10 +352,10 @@ export const WESTERN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "해감바지락 350g은 껍질이 깨진 것을 골라내고, 스파게티면 150g과 마늘은 편으로 썹니다.",
-      "면은 소금물에 삶아 면수를 남기고, 팬에는 올리브유와 마늘, 페페론치노를 약불에서 1분간 볶습니다.",
-      "바지락과 흰와인 또는 물 50ml를 넣고 뚜껑을 덮어 입이 열릴 때까지 끓인 뒤, 면과 면수를 넣어 1분간 섞습니다.",
-      "열리지 않은 조개는 버리고, 파슬리를 뿌려 바로 먹습니다."
+      "해감바지락 350g은 껍질이 깨진 것을 골라내요. 마늘은 편으로 썰고, 스파게티면 150g을 준비해요.",
+      "면은 소금물에 삶고 면수를 남겨 둬요. 팬에는 올리브유와 마늘, 페페론치노를 넣고 약불에서 1분간 볶아요.",
+      "바지락과 화이트와인 또는 물 50ml를 넣고 뚜껑을 덮어 입이 열릴 때까지 끓여요. 그다음 면과 면수를 넣고 1분간 섞어요.",
+      "끝까지 열리지 않은 조개는 버리고, 파슬리를 뿌려 바로 드세요."
     ],
     "simpleRecipeEn": [
       "Check 350g clams and slice the garlic. Start 150g spaghetti in salted water.",
@@ -389,7 +389,7 @@ export const WESTERN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 13,
     "difficulty": "보통",
-    "description": "감자뇨끼 200g을 생크림과 트러플오일에 굴려 냅니다. 난이도는 보통, 조리 시간은 약 13분입니다.",
+    "description": "감자뇨끼 200g을 생크림 소스에 버무리고 트러플오일로 향을 낸 트러플 감자 크림 뇨끼예요. 크림은 약불에서 데우고 트러플오일은 몇 방울만 넣어요.",
     "descriptionEn": "Warm 200g potato gnocchi in cream and finish with truffle oil. Difficulty: Medium, about 13 minutes.",
     "imageUrl": "/images/menus/western-0007-trufflemushroomc.jpg",
     "caloriesApprox": 566,
@@ -413,10 +413,10 @@ export const WESTERN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "감자뇨끼 200g은 서로 붙지 않게 펼치고, 생크림과 트러플오일은 따로 준비합니다.",
-      "끓는 소금물에 뇨끼를 넣어 떠오르면 건집니다. 포장 지시가 팬 조리면 그 방법을 따릅니다.",
-      "팬에 생크림을 약불로 1분간 데운 뒤 뇨끼를 넣어 소스에 굴립니다. 강불이면 크림이 텁텁해집니다.",
-      "불을 끄고 트러플오일을 몇 방울만 떨어뜨려 섞고, 파마산과 후추를 뿌립니다. 오일을 많이 넣으면 향이 쓰립니다."
+      "감자뇨끼 200g은 서로 붙지 않게 펼쳐 두고, 생크림과 트러플오일은 따로 준비해요.",
+      "끓는 소금물에 뇨끼를 넣고 떠오르면 건져요. 포장에 팬에 굽는 방법이 적혀 있으면 그 방법을 따라요.",
+      "팬에 생크림을 넣고 약불로 1분간 데운 뒤, 뇨끼를 넣어 소스에 골고루 버무려요. 센 불로 끓이면 크림이 텁텁해져요.",
+      "불을 끄고 트러플오일을 몇 방울만 떨어뜨려 섞은 뒤, 파마산 치즈와 후추를 뿌려요. 오일을 많이 넣으면 향이 써져요."
     ],
     "simpleRecipeEn": [
       "Separate 200g gnocchi so they do not stick.",
@@ -450,7 +450,7 @@ export const WESTERN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 17,
     "difficulty": "쉬움",
-    "description": "페투치네면 150g에 새우와 투움바소스를 더해 매콤한 크림 파스타를 만듭니다. 난이도는 쉬움, 조리 시간은 약 17분입니다.",
+    "description": "페투치네면 150g에 새우와 투움바소스를 더해 만드는 매콤 투움바 파스타예요. 소스가 면에 부드럽게 감기도록 면수를 조금씩 넣어 섞어요.",
     "descriptionEn": "Coat 150g fettuccine and shrimp in a spicy rose cream sauce. Difficulty: Easy, about 17 minutes.",
     "imageUrl": "/images/menus/western-0008-spicytoowoombapa.jpg",
     "caloriesApprox": 677,
@@ -474,10 +474,10 @@ export const WESTERN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "페투치네면 150g은 넓은 냄비의 소금물에 삶고 면수를 남깁니다. 새우는 물기를 뺍니다.",
-      "팬에 올리브유를 두르고 새우를 중불에서 1분만 익힌 뒤 한쪽으로 밀어 둡니다.",
-      "투움바소스를 넣고 약불에서 2분간 데운 다음 면과 면수를 넣어 소스가 리본처럼 감기게 섞습니다.",
-      "파슬리와 파마산을 뿌립니다. 소스가 끊기 시작하면 불을 끄고 면수를 더하세요."
+      "페투치네면 150g은 넓은 냄비의 소금물에 삶고 면수를 남겨 둬요. 새우는 물기를 빼요.",
+      "팬에 올리브유를 두르고 새우를 중불에서 1분만 익힌 뒤 한쪽으로 밀어 둬요.",
+      "투움바소스를 넣고 약불에서 2분간 데운 다음, 면과 면수를 넣어 소스가 면에 잘 감기도록 섞어요.",
+      "파슬리와 파마산 치즈를 뿌려요. 소스가 끓기 시작하면 불을 끄고 면수를 더하세요."
     ],
     "simpleRecipeEn": [
       "Boil 150g fettuccine in salted water and save some pasta water. Dry the shrimp.",
@@ -511,7 +511,7 @@ export const WESTERN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 18,
     "difficulty": "쉬움",
-    "description": "라자냐생면과 라구소스, 치즈를 겹쳐 오븐에서 녹입니다. 난이도는 쉬움, 조리 시간은 약 18분입니다.",
+    "description": "라자냐 생면에 라구소스와 치즈를 켜켜이 쌓아 오븐에 구워 내는 볼로네제 치즈 오븐 라자냐예요. 200도에서 15분 구워 치즈가 노릇하게 녹으면 완성이에요.",
     "descriptionEn": "Layer fresh lasagna sheets with ragù and cheese, then bake until bubbling. Difficulty: Easy, about 18 minutes.",
     "imageUrl": "/images/menus/western-0009-bolognesebeeflas.jpg",
     "caloriesApprox": 648,
@@ -535,10 +535,10 @@ export const WESTERN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "라자냐생면은 겹치지 않게 두고, 라구소스와 치즈는 각각 준비합니다. 오븐은 200도로 예열합니다.",
-      "그라탕 용기에 소스를 한 켜 바르고 면, 소스, 치즈 순서로 두 번 반복합니다. 면이 마르지 않게 소스에 잠기게 합니다.",
-      "마지막에 치즈를 덮어 200도에서 15분간 구워 가장자리가 갈색이 되면 꺼냅니다.",
-      "5분 식힌 뒤 자르면 결이 무너지지 않습니다."
+      "라자냐 생면은 겹치지 않게 펼쳐 두고, 라구소스와 치즈도 각각 준비해요. 오븐은 200도로 예열해요.",
+      "그라탕 용기에 소스를 한 겹 깔고 면, 소스, 치즈 순서로 두 번 쌓아요. 면이 마르지 않게 소스에 잠기도록 해요.",
+      "맨 위에 치즈를 덮고 200도에서 15분간 구워요. 가장자리가 갈색이 되면 꺼내요.",
+      "5분 정도 식힌 뒤 자르면 층이 무너지지 않아요."
     ],
     "simpleRecipeEn": [
       "Heat the oven to 200°C and separate the lasagna sheets, ragù, and cheese.",
@@ -572,7 +572,7 @@ export const WESTERN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 19,
     "difficulty": "보통",
-    "description": "양념폭립 500g을 달궈 겉면을 바삭하게 하고 코울슬로 1팩과 냅니다. 난이도는 보통, 조리 시간은 약 19분입니다.",
+    "description": "양념폭립 500g을 오븐에 데운 뒤 겉면을 바삭하게 구워 내는 텍사스 훈제 바베큐 폭립이에요. 아삭한 코울슬로 1팩을 곁들여 먹어요.",
     "descriptionEn": "Heat 500g seasoned pork ribs until the glaze sets, and serve them with coleslaw. Difficulty: Medium, about 19 minutes.",
     "imageUrl": "/images/menus/diet-0003-smokedduckkaboch.jpg",
     "caloriesApprox": 739,
@@ -596,10 +596,10 @@ export const WESTERN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "양념폭립 500g은 포장을 벗겨 실온에 10분 두고, 코울슬로 1팩은 차갑게 유지합니다.",
-      "오븐은 180도로 예열하고, 립은 쿠킹호일 위에 올려 양념이 마르지 않게 뚜껑처럼 덮어 12분간 데웁니다.",
-      "호일을 열고 220도로 올려 4분간 겉면을 바삭하게 굽습니다. 타르처럼 검게 타면 바로 꺼냅니다.",
-      "3분 휴식 후 뼈 사이로 잘라 코울슬로와 함께 냅니다."
+      "양념폭립 500g은 포장을 벗겨 실온에 10분 두고, 코울슬로 1팩은 차갑게 보관해요.",
+      "오븐은 180도로 예열해요. 폭립을 쿠킹호일 위에 올리고 양념이 마르지 않게 호일로 덮어 12분간 데워요.",
+      "호일을 열고 오븐을 220도로 올려 4분간 겉면을 바삭하게 구워요. 겉이 검게 타기 시작하면 바로 꺼내요.",
+      "3분 정도 두었다가 뼈 사이로 잘라 코울슬로와 함께 내요."
     ],
     "simpleRecipeEn": [
       "Rest 500g sauced ribs for 10 minutes and keep the coleslaw cold.",
