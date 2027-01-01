@@ -36,7 +36,19 @@ export const Footer: React.FC<FooterProps> = ({ countryMode }) => {
             <span>오늘 뭐먹지? 내일 뭐먹지? 식사 메뉴 큐레이션</span>
           </div>
 
-          <nav aria-label="법적 고지">
+          <nav aria-label="사이트 안내" className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+            <Link
+              href="/about"
+              className="site-footer__about font-bold text-amber-200 hover:text-white underline underline-offset-2"
+            >
+              왓잇 소개
+            </Link>
+            <Link
+              href="/contact"
+              className="site-footer__contact font-bold text-amber-200 hover:text-white underline underline-offset-2"
+            >
+              문의하기
+            </Link>
             <Link
               href="/privacy"
               className="site-footer__privacy font-bold text-amber-200 hover:text-white underline underline-offset-2"

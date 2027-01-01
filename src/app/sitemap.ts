@@ -72,6 +72,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'yearly' as const,
       priority: 0.4,
     },
+    {
+      url: `${baseUrl}/about`,
+      lastModified: '2027-01-01',
+      changeFrequency: 'yearly' as const,
+      priority: 0.5,
+    },
+    {
+      url: `${baseUrl}/contact`,
+      lastModified: '2027-01-01',
+      changeFrequency: 'yearly' as const,
+      priority: 0.4,
+    },
     ...menuUrls,
   ];
 }
