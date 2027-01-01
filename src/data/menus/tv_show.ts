@@ -2,6 +2,338 @@ import { MenuItem } from '@/types/menu';
 
 export const TV_SHOW_MENUS: MenuItem[] = [
   {
+    "id": "tv-111-chaseungwonkimchijjigae",
+    "name": "[KBS2 신상출시 편스토랑] 차승원 김치찌개",
+    "nameEn": "[KBS2 Fun-Staurant] Cha Seung-won Kimchi Stew",
+    "category": "tv_show",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#방송화제",
+      "#최신레시피",
+      "#2026년12월",
+      "#KBS2편스토랑",
+      "#차승원",
+      "#김치찌개",
+      "#집밥"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#ViralRecipe",
+      "#December2026",
+      "#KimchiStew"
+    ],
+    "cookingTimeMinutes": 25,
+    "difficulty": "쉬움",
+    "description": "2026년 12월 24일 KBS2 신상출시 편스토랑 연말 특집 3부에서 차승원이 게스트 김설현과 함께 선보인 집밥 김치찌개입니다. 묵은지와 목살, 삼겹살을 다진 마늘 1T, 설탕 약간과 함께 볶은 뒤 김칫국물 1국자를 넣어 끓이고, 청양고추와 대파를 올려 완성합니다. 묵은지·고기·고춧가루·다시다·미원·순후추 등은 공식 레시피 카드에 별도 분량이 없어 기호에 맞게 넣습니다.",
+    "descriptionEn": "Home-style kimchi stew that Cha Seung-won made with guest Kim Seol-hyun on the December 24, 2026 KBS2 Fun-Staurant year-end special, part 3. Stir-fry aged kimchi, pork shoulder, and pork belly with 1T minced garlic and a pinch of sugar, simmer with 1 ladle of kimchi brine, then finish with cheongyang chili and green onion. Aged kimchi, meat, chili powder, stock powder, MSG, and pepper have no amounts on the official recipe card, so add them to taste.",
+    "imageUrl": "/images/menus/tv-111-chaseungwonkimchijjigae.jpg",
+    "tvFeature": {
+      "showName": "KBS2 신상출시 편스토랑",
+      "broadcastDate": "2026.12.24",
+      "episodeTitle": "연말 특집 3부 (차승원 집밥 마스터, 게스트 김설현)",
+      "mediaReviewSummary": "묵은지와 목살·삼겹살을 마늘·설탕에 볶아 김칫국물로 끓이는 차승원 집밥 김치찌개",
+      "deliveryType": "rocket",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "묵은지 목살 삼겹살",
+    "ingredients": [
+      {
+        "name": "묵은지",
+        "nameEn": "Aged Kimchi",
+        "amount": "적당량",
+        "coupangKeyword": "묵은지",
+        "amazonKeyword": "aged kimchi",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "목살",
+        "nameEn": "Pork Shoulder",
+        "amount": "적당량",
+        "coupangKeyword": "목살",
+        "amazonKeyword": "pork shoulder",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "삼겹살",
+        "nameEn": "Pork Belly",
+        "amount": "적당량",
+        "coupangKeyword": "삼겹살",
+        "amazonKeyword": "pork belly",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "청양고추",
+        "nameEn": "Cheongyang Chili Pepper",
+        "amount": "적당량",
+        "coupangKeyword": "청양고추",
+        "amazonKeyword": "cheongyang chili pepper",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "대파",
+        "nameEn": "Green Onion",
+        "amount": "적당량",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "green onion",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "다진 마늘",
+        "nameEn": "Minced Garlic",
+        "amount": "1T",
+        "coupangKeyword": "다진 마늘",
+        "amazonKeyword": "minced garlic",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "설탕",
+        "nameEn": "Sugar",
+        "amount": "약간",
+        "coupangKeyword": "설탕",
+        "amazonKeyword": "sugar",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "식용유",
+        "nameEn": "Cooking Oil",
+        "amount": "적당량",
+        "coupangKeyword": "식용유",
+        "amazonKeyword": "cooking oil",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "고운 고춧가루",
+        "nameEn": "Fine Gochugaru",
+        "amount": "적당량",
+        "coupangKeyword": "고운 고춧가루",
+        "amazonKeyword": "fine Korean chili powder",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "매운 고춧가루",
+        "nameEn": "Hot Gochugaru",
+        "amount": "적당량",
+        "coupangKeyword": "매운 고춧가루",
+        "amazonKeyword": "hot Korean chili powder",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "소고기 다시다",
+        "nameEn": "Beef Stock Powder",
+        "amount": "적당량",
+        "coupangKeyword": "소고기 다시다",
+        "amazonKeyword": "beef stock powder",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "미원",
+        "nameEn": "MSG Seasoning (Miwon)",
+        "amount": "적당량",
+        "coupangKeyword": "미원",
+        "amazonKeyword": "MSG seasoning",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "김칫국물",
+        "nameEn": "Kimchi Brine",
+        "amount": "1국자",
+        "coupangKeyword": "묵은지",
+        "amazonKeyword": "kimchi brine",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "순후추",
+        "nameEn": "Ground Black Pepper",
+        "amount": "적당량",
+        "coupangKeyword": "순후추",
+        "amazonKeyword": "ground black pepper",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "묵은지와 목살, 삼겹살을 먹기 좋은 크기로 썹니다.",
+      "냄비에 다진 마늘 1T, 설탕 약간을 넣고 식용유를 한 바퀴 두릅니다.",
+      "손질한 묵은지와 목살, 삼겹살을 넣고 볶습니다. (마늘과 설탕이 타지 않도록 계속 뒤적여 주세요!)",
+      "재료가 잠길 만큼 물을 붓고 고운 고춧가루, 매운 고춧가루, 소고기 다시다, 미원, 김칫국물 1국자, 순후추를 넣어 한소끔 끓입니다. (양념은 기호에 따라 넣어 주세요!)",
+      "송송 썬 청양고추와 대파를 넣어 완성합니다."
+    ],
+    "simpleRecipeEn": [
+      "Cut the aged kimchi, pork shoulder, and pork belly into bite-size pieces.",
+      "Add 1T minced garlic and a pinch of sugar to a pot, then swirl in cooking oil.",
+      "Add the prepared kimchi, pork shoulder, and pork belly and stir-fry. (Keep stirring so the garlic and sugar do not burn.)",
+      "Pour in enough water to cover the ingredients, then add fine gochugaru, hot gochugaru, beef stock powder, MSG, 1 ladle of kimchi brine, and ground black pepper. Bring to a boil. (Season to taste.)",
+      "Finish with chopped cheongyang chili and green onion."
+    ],
+    "usOptionName": "Kimchi Stew Kit",
+    "amazonMealkitKeyword": "kimchi stew",
+    "instacartKeyword": "aged kimchi pork shoulder pork belly"
+  },
+  {
+    "id": "tv-112-chaseungwonkimchifriedrice",
+    "name": "[KBS2 신상출시 편스토랑] 차승원 초간단 김치볶음밥",
+    "nameEn": "[KBS2 Fun-Staurant] Cha Seung-won Easy Kimchi Fried Rice",
+    "category": "tv_show",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#방송화제",
+      "#최신레시피",
+      "#2026년12월",
+      "#KBS2편스토랑",
+      "#차승원",
+      "#김치볶음밥",
+      "#집밥"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#ViralRecipe",
+      "#December2026",
+      "#KimchiFriedRice"
+    ],
+    "cookingTimeMinutes": 15,
+    "difficulty": "쉬움",
+    "description": "2026년 12월 24일 KBS2 신상출시 편스토랑 연말 특집 3부에서 차승원이 게스트 김설현과 함께 선보인 초간단 김치볶음밥입니다. 묵은지 1/4포기와 일반 김치 1/4포기, 스팸 1통을 볶은 뒤 찬밥 3공기를 넣고, 김가루와 달걀 2개로 낸 반숙 달걀프라이를 올립니다. 식용유·굴소스·소금·고춧가루·맛소금·미원·김가루는 공식 레시피 카드에 별도 분량이 없어 기호에 맞게 넣습니다.",
+    "descriptionEn": "Easy kimchi fried rice that Cha Seung-won made with guest Kim Seol-hyun on the December 24, 2026 KBS2 Fun-Staurant year-end special, part 3. Stir-fry 1/4 head of aged kimchi, 1/4 head of regular kimchi, and 1 can of Spam, then add 3 bowls of cold rice and finish with seaweed flakes and 2 fried eggs cooked sunny-side up. Cooking oil, oyster sauce, salt, gochugaru, seasoned salt, MSG, and seaweed flakes have no amounts on the official recipe card, so add them to taste.",
+    "imageUrl": "/images/menus/tv-112-chaseungwonkimchifriedrice.jpg",
+    "tvFeature": {
+      "showName": "KBS2 신상출시 편스토랑",
+      "broadcastDate": "2026.12.24",
+      "episodeTitle": "연말 특집 3부 (차승원 집밥 마스터, 게스트 김설현)",
+      "mediaReviewSummary": "묵은지와 일반 김치를 섞고 찬밥을 데우지 않은 채 볶아 반숙 달걀을 올리는 초간단 김치볶음밥",
+      "deliveryType": "rocket",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "묵은지 김치 스팸",
+    "ingredients": [
+      {
+        "name": "묵은지",
+        "nameEn": "Aged Kimchi",
+        "amount": "1/4포기",
+        "coupangKeyword": "묵은지",
+        "amazonKeyword": "aged kimchi",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "일반 김치",
+        "nameEn": "Regular Kimchi",
+        "amount": "1/4포기",
+        "coupangKeyword": "배추김치",
+        "amazonKeyword": "napa cabbage kimchi",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "스팸",
+        "nameEn": "Spam",
+        "amount": "1통",
+        "coupangKeyword": "스팸",
+        "amazonKeyword": "Spam",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "대파",
+        "nameEn": "Green Onion",
+        "amount": "한 줌",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "green onion",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "찬밥",
+        "nameEn": "Cold Cooked Rice",
+        "amount": "3공기",
+        "coupangKeyword": "즉석밥",
+        "amazonKeyword": "cooked rice",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "식용유",
+        "nameEn": "Cooking Oil",
+        "amount": "적당량",
+        "coupangKeyword": "식용유",
+        "amazonKeyword": "cooking oil",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "굴소스",
+        "nameEn": "Oyster Sauce",
+        "amount": "적당량",
+        "coupangKeyword": "굴소스",
+        "amazonKeyword": "oyster sauce",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "소금",
+        "nameEn": "Salt",
+        "amount": "적당량",
+        "coupangKeyword": "소금",
+        "amazonKeyword": "salt",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "고춧가루",
+        "nameEn": "Gochugaru",
+        "amount": "적당량",
+        "coupangKeyword": "고춧가루",
+        "amazonKeyword": "Korean chili powder",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "맛소금",
+        "nameEn": "Seasoned Salt",
+        "amount": "적당량",
+        "coupangKeyword": "맛소금",
+        "amazonKeyword": "seasoned salt",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "미원",
+        "nameEn": "MSG Seasoning (Miwon)",
+        "amount": "적당량",
+        "coupangKeyword": "미원",
+        "amazonKeyword": "MSG seasoning",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "김가루",
+        "nameEn": "Seaweed Flakes",
+        "amount": "적당량",
+        "coupangKeyword": "김가루",
+        "amazonKeyword": "seaweed flakes",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "달걀",
+        "nameEn": "Egg",
+        "amount": "2개",
+        "coupangKeyword": "달걀",
+        "amazonKeyword": "eggs",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "묵은지와 일반 김치는 먹기 좋은 크기로 썰고, 스팸은 잘게 깍둑 썹니다. (묵은지와 일반 김치를 섞으면 풍미와 식감을 살릴 수 있습니다! 한 가지 김치만 사용해도 됩니다!)",
+      "팬에 식용유를 두르고 김치, 스팸, 굴소스를 넣어 볶습니다. (김치의 수분이 날아갈 때까지 충분히 볶아 주세요!)",
+      "송송 썬 대파와 찬밥 3공기를 넣고 볶습니다. (밥을 데우지 않고 넣어야 식감이 고슬고슬해집니다!)",
+      "소금, 고춧가루, 맛소금, 미원을 넣고 골고루 볶습니다. (양념은 기호에 따라 넣어 주세요!)",
+      "김가루와 반숙 달걀프라이를 올려 완성합니다."
+    ],
+    "simpleRecipeEn": [
+      "Cut the aged kimchi and regular kimchi into bite-size pieces, and finely dice the Spam. (Mixing aged and regular kimchi keeps both flavor and texture. Using only one kimchi also works.)",
+      "Add cooking oil to a pan and stir-fry the kimchi, Spam, and oyster sauce. (Cook until the kimchi moisture is gone.)",
+      "Add chopped green onion and 3 bowls of cold rice and stir-fry. (Leave the rice unheated so the grains stay separate.)",
+      "Add salt, gochugaru, seasoned salt, and MSG and stir-fry evenly. (Season to taste.)",
+      "Finish with seaweed flakes and sunny-side-up fried eggs with runny yolks."
+    ],
+    "usOptionName": "Kimchi Fried Rice Kit",
+    "amazonMealkitKeyword": "kimchi fried rice",
+    "instacartKeyword": "kimchi spam cooked rice eggs"
+  },
+  {
     "id": "tv-109-chaseungwoneggfriedrice",
     "name": "[KBS2 신상출시 편스토랑] 차승원 계란볶음밥",
     "nameEn": "[KBS2 Fun-Staurant] Cha Seung-won Egg Fried Rice",
