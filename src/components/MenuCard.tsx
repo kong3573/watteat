@@ -105,7 +105,7 @@ export const MenuCard: React.FC<MenuCardProps> = ({
           </div>
 
           {/* 방송 방영일 표시 */}
-          {isTvFeatured && menu.tvFeature && (
+          {isTvFeatured && menu.tvFeature?.broadcastDate && (
             <span className="px-2 py-0.5 rounded-md bg-black/60 backdrop-blur-xs text-[9px] font-semibold text-yellow-200">
               방영일: {menu.tvFeature.broadcastDate}
             </span>

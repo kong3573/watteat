@@ -141,7 +141,7 @@ export const MenuDetailModal: React.FC<MenuDetailModalProps> = ({
   const handleCopyShoppingList = () => {
     const chosen = menu.ingredients.filter((i) => selectedIngredients.includes(i.name));
     const text = `🛒 [${menu.name}] 장보기 목록\n` +
-      (menu.tvFeature ? `📺 ${menu.tvFeature.showName} (${menu.tvFeature.broadcastDate} 방영)\n` : '') +
+      (menu.tvFeature ? `📺 ${menu.tvFeature.showName}${menu.tvFeature.broadcastDate ? ` (${menu.tvFeature.broadcastDate} 방영)` : ''}\n` : '') +
       chosen.map((i, idx) => `${idx + 1}. ${i.name} (${i.amount})`).join('\n') +
       `\n\n📌 바로 확인하기: ${window.location.origin}/menu/${menu.id}`;
 
@@ -264,10 +264,12 @@ export const MenuDetailModal: React.FC<MenuDetailModalProps> = ({
                     <span className="text-purple-600 font-normal">({menu.tvFeature.episodeTitle})</span>
                   )}
                 </div>
-                <div className="flex items-center gap-1 text-[11px] text-gray-500 font-medium">
-                  <Calendar className="w-3 h-3" />
-                  <span>방영일: {menu.tvFeature.broadcastDate}</span>
-                </div>
+                {menu.tvFeature.broadcastDate && (
+                  <div className="flex items-center gap-1 text-[11px] text-gray-500 font-medium">
+                    <Calendar className="w-3 h-3" />
+                    <span>방영일: {menu.tvFeature.broadcastDate}</span>
+                  </div>
+                )}
               </div>
 
               {menu.tvFeature.mediaReviewSummary && (

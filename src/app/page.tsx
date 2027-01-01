@@ -312,7 +312,7 @@ export default function Home() {
                   />
                   <span className="min-w-0">
                     <span className="block text-[11px] font-bold text-purple-700">
-                      {item.tvFeature?.showName} · {item.tvFeature?.broadcastDate}
+                      {[item.tvFeature?.showName, item.tvFeature?.broadcastDate].filter(Boolean).join(' · ')}
                     </span>
                     <span className="block text-sm font-black text-gray-900 group-hover:text-red-600 line-clamp-2 mt-1">
                       {countryMode === 'KR' ? item.name : item.nameEn}
