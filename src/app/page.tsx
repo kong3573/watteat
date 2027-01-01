@@ -293,7 +293,7 @@ export default function Home() {
                   최신 방송 화제 레시피
                 </h2>
                 <p className="text-xs sm:text-sm text-gray-500 mt-1">
-                  2026년 12월 17일 KBS2 신상출시 편스토랑 연말 특집과 MBN 알토란, 11월 KBS2 신상출시 편스토랑과 MBC 전지적 참견 시점에서 소개된 메뉴입니다.
+                  2026년 12월 24일 KBS2 신상출시 편스토랑 연말 특집 3부와 12월 17일 연말 특집, MBN 알토란, 11월 KBS2 신상출시 편스토랑과 MBC 전지적 참견 시점에서 소개된 메뉴입니다.
                 </p>
               </div>
             </div>
