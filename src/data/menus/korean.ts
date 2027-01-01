@@ -2687,5 +2687,429 @@ export const KOREAN_MENUS: MenuItem[] = [
     "usOptionName": "Soy Braised Tofu Kit",
     "amazonMealkitKeyword": "Soy Braised Tofu Meal Kit",
     "instacartKeyword": "Firm Tofu Onion Scallion Soy Sauce"
+  },
+  {
+    "id": "korean-0037-basictteokguk",
+    "name": "기본 떡국",
+    "nameEn": "Classic Beef Rice Cake Soup",
+    "category": "korean",
+    "mealTime": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#든든한국물",
+      "#국물요리",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 55,
+    "difficulty": "보통",
+    "description": "설날 떡국 끓이는법. 소고기 양지나 사태 250g으로 맑은 육수를 내고 떡국떡 300g을 넣은 뒤 계란지단과 김가루를 올립니다. 만두를 넣는 떡만둣국, 사골뼈로 뽀얗게 끓이는 사골떡국과 다른 기본 떡국입니다. 난이도는 보통, 조리 시간은 약 55분입니다.",
+    "descriptionEn": "How to boil Lunar New Year tteokguk: simmer 250g beef brisket or shank for a clear broth, add 300g rice cakes, and finish with egg crepe and seaweed flakes. It is not dumpling soup or milky bone-broth tteokguk. Difficulty: Medium, about 55 minutes.",
+    "imageUrl": "/images/menus/korean-0037-basictteokguk.jpg",
+    "caloriesApprox": 490,
+    "coupangMealkitKeyword": "기본 떡국 밀키트 소고기 양지 떡국떡",
+    "ingredients": [
+      {
+        "name": "소고기 양지 또는 사태",
+        "nameEn": "Beef Brisket or Shank",
+        "amount": "250g",
+        "coupangKeyword": "소고기 양지 사태",
+        "amazonKeyword": "beef brisket shank soup meat",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "떡국떡",
+        "nameEn": "Sliced Rice Cakes",
+        "amount": "300g",
+        "coupangKeyword": "떡국떡",
+        "amazonKeyword": "korean sliced rice cakes",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "달걀",
+        "nameEn": "Eggs",
+        "amount": "2개",
+        "coupangKeyword": "신선란",
+        "amazonKeyword": "fresh eggs",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "김가루",
+        "nameEn": "Seasoned Seaweed Flakes",
+        "amount": "2큰술",
+        "coupangKeyword": "김가루",
+        "amazonKeyword": "korean roasted seaweed flakes",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "대파",
+        "nameEn": "Scallion",
+        "amount": "1대",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "green onions",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "국간장",
+        "nameEn": "Soup Soy Sauce",
+        "amount": "1큰술",
+        "coupangKeyword": "국간장",
+        "amazonKeyword": "korean soup soy sauce",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "다진마늘",
+        "nameEn": "Minced Garlic",
+        "amount": "1작은술",
+        "coupangKeyword": "다진마늘",
+        "amazonKeyword": "minced garlic",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "통마늘",
+        "nameEn": "Whole Garlic",
+        "amount": "4쪽",
+        "coupangKeyword": "깐마늘",
+        "amazonKeyword": "peeled garlic",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "떡국떡 300g은 찬물에 10분 담갔다가 붙은 조각만 떼어 체에 밭칩니다. 소고기 양지 또는 사태 250g은 찬물에 20분 담가 핏물을 빼고 키친타월로 닦습니다. 고기는 처음부터 얇게 썰지 않습니다. 얇게 썰어 넣으면 국물이 탁하고 결이 질겨집니다. 달걀 2개는 노른자와 흰자를 다른 볼에 풀어 소금 한 꼬집씩만 넣습니다. 대파 1대는 송송 썰고, 통마늘 4쪽은 칼등으로 살짝 눌러 둡니다. 김가루 2큰술은 그릇에 미리 덜어 둡니다. 만두와 사골뼈는 이 냄비에 넣지 않습니다.",
+      "냄비에 핏물을 뺀 고기, 물 1.6L, 누른 마늘 4쪽, 대파 흰 부분만 넣고 중불로 올립니다. 끓어오르면 회색 거품을 걷고 약불로 35분 삶습니다. 젓가락이 고기 한가운데 들어가면 건져 한 김 식힌 뒤 결 반대 방향으로 0.3cm 두께로 썹니다. 육수는 체에 걸러 기름만 걷고 1.2L를 남깁니다. 사골육수처럼 뽀얗게 우리지 않고, 멸치·다시마 육수로 바꾸지도 않습니다. 이 기본 떡국은 양지나 사태를 삶아 낸 맑은 갈색 육수가 기준입니다.",
+      "걸러 둔 육수 1.2L를 다시 중불로 올리고 국간장 1큰술, 다진마늘 1작은술로 먼저 간을 맞춥니다. 국물이 보글거리면 물기를 턴 떡국떡을 넣고 4분만 끓입니다. 그 이상 두면 떡 녹말이 풀려 국물이 끈적해집니다. 바닥을 한 번만 긁어 떡이 눌지 않게 합니다. 싱거우면 소금은 불을 끄기 직전에만 더합니다. 밥은 말지 않습니다. 떡국떡이 이 그릇의 밥 역할을 합니다.",
+      "떡이 익는 사이 다른 팬을 중약불로 달궈 기름을 거의 두르지 않고, 흰자와 노른자를 각각 얇은 지단으로 부칩니다. 식으면 돌돌 말아 채 썹니다. 국에 대파를 올리고 바로 불을 끈 다음, 썬 고기와 지단을 얹고 김가루 2큰술을 뿌립니다. 파를 넣은 채 더 끓이면 초록색이 죽습니다. 김가루는 국에 미리 넣지 않습니다. 미리 넣으면 눅눅해지고 향이 죽습니다. 김치는 국에 넣지 않고 종지에 곁들입니다."
+    ],
+    "simpleRecipeEn": [
+      "Soak 300g sliced rice cakes in cold water for 10 minutes, pull apart only the pieces that stuck, and drain them. Soak 250g beef brisket or shank in cold water for 20 minutes, then pat it dry. Do not slice the raw beef thin. Thin raw slices cloud the broth and turn chewy. Beat 2 eggs, whites and yolks in separate bowls, with a pinch of salt in each. Chop 1 scallion, bruise 4 garlic cloves, and measure 2 tbsp seaweed flakes into a small dish. Leave dumplings and beef bones out of this pot.",
+      "Put the soaked beef, 1.6L water, the bruised garlic, and only the scallion white in a pot over medium. When it boils, skim the gray foam and simmer 35 minutes on low. When a chopstick slides into the center, lift the beef out, cool it slightly, and slice it 0.3cm thick against the grain. Strain the broth, skim only the fat, and keep 1.2L. Do not simmer bones until the broth turns milky, and do not swap in anchovy-kelp stock. This classic tteokguk uses a clear brown broth from brisket or shank.",
+      "Return the 1.2L broth to medium and season first with 1 tbsp soup soy sauce and 1 tsp minced garlic. When it bubbles, add the drained rice cakes and boil only 4 minutes. Longer than that releases starch and turns the soup sticky. Scrape the bottom once so the cakes do not catch. Add salt only just before the heat goes off, and only if it is still flat. Do not add a bowl of rice. The rice cakes are the starch in this bowl.",
+      "While the cakes finish, heat a second pan over medium-low with almost no oil and cook the white and the yolk into thin crepes. Roll them once they cool and cut them into strips. Add the scallion, turn the heat off immediately, lay on the sliced beef and egg strips, and scatter 2 tbsp seaweed flakes. Boiling the scallion any longer dulls the green. Do not stir the seaweed into the pot ahead of time. It turns soggy and loses its aroma. Serve kimchi in a small dish beside the soup, not in it."
+    ],
+    "usOptionName": "Classic Beef Rice Cake Soup Kit",
+    "amazonMealkitKeyword": "Classic Beef Tteokguk Meal Kit",
+    "instacartKeyword": "Beef Brisket Sliced Rice Cakes Eggs Seaweed"
+  },
+  {
+    "id": "korean-0038-sagoltteokguk",
+    "name": "사골떡국",
+    "nameEn": "Milky Beef Bone Rice Cake Soup",
+    "category": "korean",
+    "mealTime": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#든든한국물",
+      "#국물요리",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 120,
+    "difficulty": "보통",
+    "description": "사골떡국. 사골뼈 1kg을 두 번 삶아 뽀얀 육수 1.3L를 내고, 떡국떡 300g과 사태 150g을 넣어 끓입니다. 시판 사골육수에 만두를 넣는 떡만둣국, 양지를 맑게 삶는 기본 떡국과 다른 설날 떡국입니다. 난이도는 보통, 조리 시간은 약 120분입니다.",
+    "descriptionEn": "Sagol tteokguk: simmer 1kg beef bones twice for 1.3L milky broth, then cook 300g rice cakes with 150g shank. It is not packaged-broth dumpling soup or clear brisket tteokguk. Difficulty: Medium, about 120 minutes.",
+    "imageUrl": "/images/menus/korean-0038-sagoltteokguk.jpg",
+    "caloriesApprox": 560,
+    "coupangMealkitKeyword": "사골떡국 밀키트 사골뼈 떡국떡",
+    "ingredients": [
+      {
+        "name": "사골뼈",
+        "nameEn": "Beef Leg Bones",
+        "amount": "1kg",
+        "coupangKeyword": "사골뼈",
+        "amazonKeyword": "beef marrow bones",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "소고기 사태",
+        "nameEn": "Beef Shank",
+        "amount": "150g",
+        "coupangKeyword": "소고기 사태",
+        "amazonKeyword": "beef shank",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "떡국떡",
+        "nameEn": "Sliced Rice Cakes",
+        "amount": "300g",
+        "coupangKeyword": "떡국떡",
+        "amazonKeyword": "korean sliced rice cakes",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "대파",
+        "nameEn": "Scallion",
+        "amount": "1대",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "green onions",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "통마늘",
+        "nameEn": "Whole Garlic",
+        "amount": "6쪽",
+        "coupangKeyword": "깐마늘",
+        "amazonKeyword": "peeled garlic",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "국간장",
+        "nameEn": "Soup Soy Sauce",
+        "amount": "1큰술",
+        "coupangKeyword": "국간장",
+        "amazonKeyword": "korean soup soy sauce",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "후추",
+        "nameEn": "Black Pepper",
+        "amount": "약간",
+        "coupangKeyword": "후추",
+        "amazonKeyword": "black pepper",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "사골뼈 1kg은 찬물에 1시간 담가 핏물을 빼고, 중간에 물을 한 번 갈습니다. 큰 냄비에 뼈와 잠길 만큼의 물을 붓고 센 불로 10분 끓여 첫물을 버립니다. 뼈를 찬물에 헹구고 냄비도 씻습니다. 첫물을 그대로 쓰면 누린내와 회색 거품이 국물에 남습니다. 소고기 사태 150g은 찬물에 20분 담가 핏물을 뺍니다. 떡국떡 300g은 찬물에 10분 담갔다가 체에 밭칩니다. 대파 1대는 송송 썰고, 통마늘 6쪽은 껍질만 벗깁니다. 시판 사골육수 팩과 고기만두는 이 레시피의 기준이 아닙니다.",
+      "씻은 냄비에 데친 뼈, 사태, 마늘 6쪽, 물 3L를 넣고 중불로 올립니다. 끓으면 거품을 걷고 뚜껑을 조금 연 채 약불로 70분 삶습니다. 뼈를 건져 두고 육수는 체에 거릅니다. 건진 뼈에 물 1.5L를 다시 붓고 약불로 30분 더 삶아 두 번째 국물을 받습니다. 두 국물을 합쳐 기름만 걷고 1.3L를 남깁니다. 국물이 뽀얗고 숟가락에 옅은 막이 남아야 합니다. 맑은 양지 육수처럼 투명하면 뼈를 삶은 시간이 모자란 것입니다. 삶은 사태는 한 김 식혀 0.3cm로 썹니다.",
+      "뽀얀 육수 1.3L를 중불로 올리고 국간장 1큰술로 먼저 간을 맞춥니다. 고춧가루와 된장은 넣지 않습니다. 국물이 보글거리면 물기를 턴 떡국떡을 넣고 4분만 끓입니다. 바닥을 한 번만 긁습니다. 떡을 넣고 오래 두면 사골의 뽀얀 빛이 탁한 풀처럼 변합니다. 싱거우면 소금은 불을 끄기 직전에만 더합니다. 만두는 넣지 않습니다. 만두를 넣는 국은 떡만둣국이고, 이 사골떡국은 뼈 육수와 떡만으로 끝냅니다.",
+      "불을 끄고 썬 사태와 대파를 올린 뒤 후추를 조금 뿌립니다. 김가루는 올리지 않습니다. 김가루는 기본 떡국의 고명이고, 사골떡국은 뽀얀 국물과 파 향이 앞에 남아야 합니다. 달걀 지단도 필수가 아닙니다. 밥은 국에 말지 않고 따로 냅니다. 남은 육수는 한 김 식혀 밀폐해 냉장 2일, 냉동 2주 안에 씁니다. 다시 끓일 때는 떡만 새로 넣고, 이미 퍼진 떡은 넣지 않습니다."
+    ],
+    "simpleRecipeEn": [
+      "Soak 1kg beef bones in cold water for 1 hour, changing the water once. Cover the bones with water, boil hard for 10 minutes, and discard that first water. Rinse the bones and wash the pot. Keeping the first water leaves a stale smell and gray foam. Soak 150g beef shank in cold water for 20 minutes. Soak 300g rice cakes for 10 minutes and drain them. Chop 1 scallion and peel 6 garlic cloves. Packaged bone broth and meat dumplings are not the base of this recipe.",
+      "Put the blanched bones, shank, 6 garlic cloves, and 3L water in the clean pot over medium. When it boils, skim, leave the lid slightly ajar, and simmer 70 minutes on low. Lift out the bones and strain the broth. Cover the bones again with 1.5L water, simmer 30 minutes more, and strain that second broth. Combine both, skim only the fat, and keep 1.3L. The broth should look milky and leave a thin film on a spoon. If it stays clear like brisket broth, the bones have not simmered long enough. Cool the shank slightly and slice it 0.3cm thick.",
+      "Bring the 1.3L milky broth to medium and season first with 1 tbsp soup soy sauce. Leave out chili powder and doenjang. When it bubbles, add the drained rice cakes and boil only 4 minutes. Scrape the bottom once. Cooking the cakes too long turns the milky broth pasty. Add salt only just before the heat goes off, and only if it is still flat. Do not add dumplings. Dumpling soup is a different bowl. This sagol tteokguk finishes with bone broth and rice cakes.",
+      "Turn off the heat, add the sliced shank and scallion, and dust with a little pepper. Do not add seaweed flakes. Those belong on the classic tteokguk. This bowl should taste of milky broth and scallion. Egg crepe is optional, not required. Serve rice on the side, not mixed in. Cool leftover broth, seal it, and use it within 2 days in the fridge or 2 weeks in the freezer. When you reheat it, add fresh rice cakes only."
+    ],
+    "usOptionName": "Milky Beef Bone Rice Cake Soup Kit",
+    "amazonMealkitKeyword": "Sagol Tteokguk Meal Kit",
+    "instacartKeyword": "Beef Bones Beef Shank Sliced Rice Cakes"
+  },
+  {
+    "id": "korean-0039-oystertteokguk",
+    "name": "굴떡국",
+    "nameEn": "Oyster Rice Cake Soup",
+    "category": "korean",
+    "mealTime": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#든든한국물",
+      "#국물요리",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 30,
+    "difficulty": "쉬움",
+    "description": "굴떡국 레시피. 멸치·다시마 육수 1L에 떡국떡 250g을 넣고, 생굴 180g은 가장자리가 말릴 때까지만 2분 익힙니다. 매생이를 올리는 매생이 떡국, 밥에 마는 매생이 굴국밥, 소고기 기본 떡국과 다른 설날 떡국입니다. 난이도는 쉬움, 조리 시간은 약 30분입니다.",
+    "descriptionEn": "Oyster tteokguk recipe: cook 250g rice cakes in 1L anchovy-kelp broth, then add 180g oysters for only 2 minutes. It is not maesaengi tteokguk, oyster rice soup, or beef tteokguk. Difficulty: Easy, about 30 minutes.",
+    "imageUrl": "/images/menus/korean-0039-oystertteokguk.jpg",
+    "caloriesApprox": 430,
+    "coupangMealkitKeyword": "굴떡국 밀키트 생굴 떡국떡",
+    "ingredients": [
+      {
+        "name": "생굴",
+        "nameEn": "Fresh Oysters",
+        "amount": "180g",
+        "coupangKeyword": "생굴",
+        "amazonKeyword": "fresh oysters",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "떡국떡",
+        "nameEn": "Sliced Rice Cakes",
+        "amount": "250g",
+        "coupangKeyword": "떡국떡",
+        "amazonKeyword": "korean sliced rice cakes",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "국멸치",
+        "nameEn": "Dried Soup Anchovies",
+        "amount": "12마리",
+        "coupangKeyword": "국멸치",
+        "amazonKeyword": "dried anchovies for soup",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "다시마",
+        "nameEn": "Dried Kelp",
+        "amount": "8cm 1장",
+        "coupangKeyword": "다시마",
+        "amazonKeyword": "dried kelp dashima",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "달걀",
+        "nameEn": "Egg",
+        "amount": "1개",
+        "coupangKeyword": "신선란",
+        "amazonKeyword": "fresh eggs",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "대파",
+        "nameEn": "Scallion",
+        "amount": "1대",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "green onions",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "국간장",
+        "nameEn": "Soup Soy Sauce",
+        "amount": "1큰술",
+        "coupangKeyword": "국간장",
+        "amazonKeyword": "korean soup soy sauce",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "다진마늘",
+        "nameEn": "Minced Garlic",
+        "amount": "1작은술",
+        "coupangKeyword": "다진마늘",
+        "amazonKeyword": "minced garlic",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "생굴 180g은 옅은 소금물에 한 번만 흔들어 씻고, 체에 밭쳐 물기를 뺍니다. 여러 번 헹구면 살이 물러지고 바다 향이 빠집니다. 떡국떡 250g은 찬물에 10분 담갔다가 체에 밭칩니다. 국멸치 12마리는 머리와 내장을 떼고, 다시마 8cm 1장은 가위로 칼집 두 번만 내고 먼지를 털습니다. 다시마를 물에 오래 담가 씻으면 감칠맛이 빠집니다. 달걀 1개는 알끈을 걷고 풀어 둡니다. 대파 1대는 송송 썹니다. 매생이와 밥은 이 냄비에 넣지 않습니다. 매생이가 주인공인 국은 매생이 떡국이고, 밥을 마는 국은 매생이 굴국밥입니다.",
+      "냄비에 물 1.2L, 손질한 멸치, 다시마를 넣고 중불로 올립니다. 끓기 시작하면 다시마만 먼저 건집니다. 다시마를 그대로 두면 국물이 미끈해집니다. 멸치는 8분 더 끓인 뒤 건지고, 국물 1L만 남깁니다. 국간장 1큰술과 다진마늘 1작은술로 먼저 간을 맞춥니다. 소고기 양지나 사골뼈는 넣지 않습니다. 굴 향이 앞에 남아야 해서, 이 굴떡국은 맑은 멸치·다시마 육수가 기준입니다. 고춧가루는 넣지 않아 국물이 맑게 남게 합니다.",
+      "육수가 보글거리면 물기를 턴 떡국떡을 넣고 4분 끓입니다. 떡이 떠오르고 가장자리가 투명해지면 생굴을 넣습니다. 굴은 가장자리가 말려 올라올 때까지만 2분 익힙니다. 이 시간을 넘기면 오그라들고 질겨집니다. 떡과 굴을 처음부터 같이 넣으면 떡이 익을 때까지 굴이 쪼그라듭니다. 바닥을 한 번만 긁어 떡이 눌지 않게 합니다. 싱거우면 소금은 불을 끄기 직전에만 더합니다.",
+      "풀어 둔 달걀은 국물이 보글거릴 때 원을 그리며 가늘게 흘려 넣고 젓지 않은 채 15초만 둡니다. 저으면 달걀이 국물에 풀어져 탁해집니다. 불을 끄고 대파를 올립니다. 파를 넣은 채 더 끓이면 굴이 더 줄어듭니다. 밥은 말지 않습니다. 떡국떡이 이 그릇의 밥 역할을 합니다. 김치는 국에 넣지 않고 종지에 곁들입니다. 남은 굴떡국을 다시 끓일 때는 굴을 건져 두고 국물과 떡만 데운 다음, 굴은 마지막에 다시 올립니다."
+    ],
+    "simpleRecipeEn": [
+      "Swish 180g oysters once in lightly salted water and drain them. Extra rinsing softens the meat and washes away the sea smell. Soak 250g rice cakes in cold water for 10 minutes and drain them. Remove the heads and guts from 12 soup anchovies, and snip two cuts in one 8cm piece of kelp, brushing off only the dust. Soaking kelp washes out its savor. Beat 1 egg with the chalaza removed. Chop 1 scallion. Leave maesaengi and rice out of this pot. Maesaengi tteokguk is a different soup, and oyster rice soup is ladled over rice.",
+      "Put 1.2L water, the cleaned anchovies, and the kelp in a pot over medium. When it starts to boil, lift out only the kelp. Leaving kelp in turns the broth slick. Simmer the anchovies 8 minutes more, discard them, and keep 1L. Season first with 1 tbsp soup soy sauce and 1 tsp minced garlic. Do not add beef brisket or bones. This oyster tteokguk uses clear anchovy-kelp broth so the oyster flavor stays in front. Leave out chili powder so the broth stays clear.",
+      "When the broth bubbles, add the drained rice cakes and boil 4 minutes. When the cakes float and the edges look translucent, add the oysters. Cook them only 2 minutes, until the edges curl. Longer than that, they shrink and toughen. Adding cakes and oysters together leaves the oysters shriveled by the time the cakes are done. Scrape the bottom once so the cakes do not catch. Add salt only just before the heat goes off, and only if it is still flat.",
+      "When the broth is bubbling, drizzle the beaten egg in a thin circle and leave it 15 seconds without stirring. Stirring clouds the soup. Turn off the heat and add the scallion. Boiling the scallion any longer shrinks the oysters further. Do not add a bowl of rice. The rice cakes are the starch in this bowl. Serve kimchi in a small dish beside the soup. To reheat leftovers, lift out the oysters, warm only the broth and cakes, and return the oysters at the end."
+    ],
+    "usOptionName": "Oyster Rice Cake Soup Kit",
+    "amazonMealkitKeyword": "Oyster Tteokguk Meal Kit",
+    "instacartKeyword": "Fresh Oysters Sliced Rice Cakes Anchovies Kelp"
+  },
+  {
+    "id": "korean-0040-maesaengitteokguk",
+    "name": "매생이 떡국",
+    "nameEn": "Maesaengi Rice Cake Soup",
+    "category": "korean",
+    "mealTime": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#든든한한식",
+      "#든든한국물",
+      "#국물요리",
+      "#집밥추천"
+    ],
+    "tagsEn": [
+      "#Recommended"
+    ],
+    "cookingTimeMinutes": 30,
+    "difficulty": "쉬움",
+    "description": "매생이 떡국, 매생이떡국 끓이는법. 멸치·다시마 육수 1L에 떡국떡 250g을 익힌 뒤 냉동 매생이 블럭 8개, 약 160g을 해동 없이 넣고 1분만 풀어 줍니다. 생굴을 넣는 굴떡국, 밥에 마는 매생이 굴국밥과 다른 설날 떡국입니다. 난이도는 쉬움, 조리 시간은 약 30분입니다.",
+    "descriptionEn": "Maesaengi tteokguk, how to boil it: cook 250g rice cakes in 1L anchovy-kelp broth, then drop in 8 frozen maesaengi blocks, about 160g, without thawing and loosen them for 1 minute. It is not oyster tteokguk or maesaengi oyster rice soup. Difficulty: Easy, about 30 minutes.",
+    "imageUrl": "/images/menus/korean-0040-maesaengitteokguk.jpg",
+    "caloriesApprox": 410,
+    "coupangMealkitKeyword": "매생이 떡국 밀키트 냉동 매생이 블럭",
+    "ingredients": [
+      {
+        "name": "냉동 매생이 블럭",
+        "nameEn": "Frozen Maesaengi Blocks",
+        "amount": "8개 블럭, 약 160g",
+        "coupangKeyword": "냉동 매생이 블럭",
+        "amazonKeyword": "frozen maesaengi seaweed blocks",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "떡국떡",
+        "nameEn": "Sliced Rice Cakes",
+        "amount": "250g",
+        "coupangKeyword": "떡국떡",
+        "amazonKeyword": "korean sliced rice cakes",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "국멸치",
+        "nameEn": "Dried Soup Anchovies",
+        "amount": "12마리",
+        "coupangKeyword": "국멸치",
+        "amazonKeyword": "dried anchovies for soup",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "다시마",
+        "nameEn": "Dried Kelp",
+        "amount": "8cm 1장",
+        "coupangKeyword": "다시마",
+        "amazonKeyword": "dried kelp dashima",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "달걀",
+        "nameEn": "Egg",
+        "amount": "1개",
+        "coupangKeyword": "신선란",
+        "amazonKeyword": "fresh eggs",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "대파",
+        "nameEn": "Scallion",
+        "amount": "1대",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "green onions",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "국간장",
+        "nameEn": "Soup Soy Sauce",
+        "amount": "1큰술",
+        "coupangKeyword": "국간장",
+        "amazonKeyword": "korean soup soy sauce",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "다진마늘",
+        "nameEn": "Minced Garlic",
+        "amount": "1작은술",
+        "coupangKeyword": "다진마늘",
+        "amazonKeyword": "minced garlic",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "냉동 매생이 블럭은 한 개에 약 20g인 제품이 흔합니다. 2인분이면 8개 블럭, 약 160g을 씁니다. 100g씩 소분된 냉동 매생이면 2개(약 200g)로 바꿔도 됩니다. 블럭은 해동하지 않고 냉동실에서 바로 꺼내 개수만 셉니다. 미리 녹이면 물이 생기고 풋내가 올라오며, 국에 넣었을 때 쉽게 퍼지지 않습니다. 생매생이로 바꿀 때는 같은 160g을 찬물에 살살 흔들어 헹군 뒤 체에 밭칩니다. 생매생이를 세게 주무르면 풋내가 나고 국물이 탁해집니다. 떡국떡 250g은 찬물에 10분 담갔다가 체에 밭칩니다. 국멸치 12마리는 머리와 내장을 떼고, 다시마 8cm 1장은 먼지만 털습니다. 달걀 1개는 풀어 두고, 대파 1대는 송송 썹니다. 생굴과 밥은 넣지 않습니다. 굴이 주인공인 국은 굴떡국이고, 밥을 마는 국은 매생이 굴국밥입니다.",
+      "냄비에 물 1.2L, 손질한 멸치, 다시마를 넣고 중불로 올립니다. 끓기 시작하면 다시마만 먼저 건집니다. 멸치는 8분 더 끓인 뒤 건지고, 국물 1L만 남깁니다. 국간장 1큰술과 다진마늘 1작은술로 먼저 간을 맞춥니다. 소고기 양지나 사골뼈는 넣지 않습니다. 매생이 향이 앞에 남아야 해서, 이 매생이 떡국은 맑은 멸치·다시마 육수가 기준입니다. 고춧가루는 넣지 않아 초록빛이 탁해지지 않게 합니다. 남은 냉동 블럭은 지퍼백에 공기를 빼고 다시 냉동합니다. 한 번 녹인 블럭은 다시 얼리지 않습니다. 녹았다가 언 매생이는 물이 생기고 향이 빠집니다.",
+      "육수가 보글거리면 물기를 턴 떡국떡을 넣고 4분 끓입니다. 떡이 떠오르고 가장자리가 투명해지면, 풀어 둔 달걀을 원을 그리며 가늘게 흘려 넣고 젓지 않은 채 15초만 둡니다. 그다음 불을 중약불로 줄이고, 얼어 있는 매생이 블럭 8개를 한꺼번에 넣습니다. 해동이 필요하면 찬물에 3분만 담가 겉만 살짝 녹입니다. 완전히 녹일 필요는 없습니다. 매생이는 젓가락으로 살살 풀어 주며 1분만 익힙니다. 오래 끓이면 초록빛이 누렇게 죽고 향이 빠집니다. 처음부터 떡과 같이 넣으면 떡이 익을 때까지 매생이가 물러집니다. 생굴은 기본으로 넣지 않습니다. 굳이 곁들일 때만 굴 80g을 달걀보다 먼저 넣고 2분 익힌 뒤, 달걀과 매생이를 이어서 넣습니다.",
+      "매생이를 넣은 뒤에 달걀을 풀면 초록 국물이 탁해지니, 달걀은 앞 순서에서 이미 끝냅니다. 불을 끄고 대파를 올립니다. 싱거우면 소금은 불을 끄기 직전에만 더합니다. 밥은 말지 않습니다. 떡국떡이 이 그릇의 밥 역할을 합니다. 김치는 국에 넣지 않고 종지에 곁들입니다. 남은 매생이 떡국은 다시 오래 끓이지 않습니다. 약불로 데우기만 하고, 매생이가 누렇게 변했으면 새 블럭을 조금 더 넣어 향만 살립니다."
+    ],
+    "simpleRecipeEn": [
+      "Frozen maesaengi blocks are often about 20g each. For two servings, use 8 blocks, about 160g. If your pack is portioned at 100g, 2 pieces (about 200g) can stand in. Count the blocks straight from the freezer and do not thaw them. Thawing ahead draws out water and a grassy smell, and the seaweed then fails to loosen cleanly in the pot. If you use fresh maesaengi instead, take the same 160g, swish it gently in cold water, and drain it. Rubbing fresh maesaengi hard clouds the broth. Soak 250g rice cakes for 10 minutes and drain them. Clean 12 soup anchovies, brush one 8cm piece of kelp, beat 1 egg, and chop 1 scallion. Leave oysters and rice out. Oyster tteokguk is a different soup, and maesaengi oyster rice soup is ladled over rice.",
+      "Put 1.2L water, the cleaned anchovies, and the kelp in a pot over medium. When it starts to boil, lift out only the kelp. Simmer the anchovies 8 minutes more, discard them, and keep 1L. Season first with 1 tbsp soup soy sauce and 1 tsp minced garlic. Do not add beef brisket or bones. This maesaengi tteokguk uses clear anchovy-kelp broth so the seaweed stays in front. Leave out chili powder so the green does not turn muddy. Return unused frozen blocks to a zipper bag, press out the air, and freeze them again. Do not refreeze blocks that have already thawed. Thawed and refrozen maesaengi weeps water and loses its aroma.",
+      "When the broth bubbles, add the drained rice cakes and boil 4 minutes. When the cakes float and the edges look translucent, drizzle the beaten egg in a thin circle and leave it 15 seconds without stirring. Then lower the heat to medium-low and drop in all 8 still-frozen maesaengi blocks. If you want a quicker thaw, dip them in cold water for 3 minutes so only the surface softens. A full thaw is unnecessary. Loosen the seaweed gently with chopsticks and cook only 1 minute. Longer cooking dulls the green to yellow and drives off the aroma. Adding it with the cakes from the start leaves the maesaengi limp by the time the cakes are done. Oysters are not part of the base recipe. Only if you insist on them, add 80g oysters before the egg, cook 2 minutes, then add the egg and maesaengi.",
+      "Do not add the egg after the maesaengi. That clouds the green broth, so the egg belongs in the previous step. Turn off the heat and add the scallion. Add salt only just before the heat goes off, and only if it is still flat. Do not add a bowl of rice. The rice cakes are the starch in this bowl. Serve kimchi in a small dish beside the soup. Do not boil leftover maesaengi tteokguk hard. Warm it gently, and if the seaweed has already yellowed, add a fresh block only to bring the aroma back."
+    ],
+    "usOptionName": "Maesaengi Rice Cake Soup Kit",
+    "amazonMealkitKeyword": "Maesaengi Tteokguk Meal Kit",
+    "instacartKeyword": "Frozen Maesaengi Sliced Rice Cakes Anchovies Kelp"
   }
 ];

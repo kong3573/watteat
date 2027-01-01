@@ -66,12 +66,15 @@ export function buildRecipeGuide(menu: MenuItem): RecipeGuide {
     `${menu.name}${topic(menu.name)} ${main?.name || '주재료'}(${main?.amount || ''})부터 계량한 다음 손질하면 간이 안정됩니다.`,
   ];
   const mainName = main?.name || '주재료';
+  const isSoup = /찌개|탕|국(?!민)|전골|나베|라면|칼국수|육개장|떡국|죽/.test(menu.name);
   const sideTip = side
-    ? `${side.name}(${side.amount})는 팬이 달궈진 뒤에 넣습니다. ${mainName}${andWith(mainName)} 한꺼번에 올리지 마세요.`
+    ? isSoup
+      ? `${side.name}(${side.amount})는 국물이 끓은 뒤에 넣습니다. ${mainName}${andWith(mainName)} 한꺼번에 올리지 마세요.`
+      : `${side.name}(${side.amount})는 팬이 달궈진 뒤에 넣습니다. ${mainName}${andWith(mainName)} 한꺼번에 올리지 마세요.`
     : `양념은 한 번에 붓지 말고, ${menu.cookingTimeMinutes}분 일정의 중간에 한 번만 맛을 봅니다.`;
   const heatTip = /다이어트|저칼로리|식단/.test(menu.tags.join(' '))
     ? '기름은 키친타월로 걷어 담고, 소금은 불을 끄기 전에만 더합니다.'
-      : /찌개|탕|국(?!민)|전골|나베|라면|칼국수|육개장|죽/.test(menu.name)
+      : isSoup
       ? '국물은 끓어오를 때 거품을 걷습니다. 소금은 마지막에 맞춥니다.'
       : `${menu.difficulty} 난이도에서는 팬을 먼저 달군 뒤 재료를 올려야 ${menu.cookingTimeMinutes}분 안에 겉면이 익습니다.`;
 
