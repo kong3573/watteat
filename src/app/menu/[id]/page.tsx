@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { MENUS_DATA } from '@/data/menus';
 import { MenuDetailView } from '@/components/MenuDetailView';
 import { buildRecipeGuide } from '@/lib/recipeGuide';
+import { pickRelatedMenus } from '@/lib/relatedMenus';
 import {
   absoluteUrl,
   menuDocumentTitle,
@@ -92,9 +93,7 @@ export default async function MenuDetailPage({ params }: PageProps) {
   const guide = buildRecipeGuide(menu);
   const published = recipeDatePublished(menu);
 
-  const relatedMenus = MENUS_DATA.filter(
-    (m) => m.category === menu.category && m.id !== menu.id
-  ).slice(0, 3);
+  const relatedMenus = pickRelatedMenus(menu, MENUS_DATA);
 
   const recipeJsonLd = {
     '@context': 'https://schema.org',
