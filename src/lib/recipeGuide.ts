@@ -153,7 +153,7 @@ export function buildRecipeGuide(menu: MenuItem): RecipeGuide {
   const category = CATEGORY_LABEL[menu.category] || '집밥';
   const middleStepEn = menu.simpleRecipeEn[1] || menu.simpleRecipeEn[0] || '';
   const broadcast = menu.tvFeature
-    ? `${menu.tvFeature.showName}, ${menu.tvFeature.broadcastDate}`
+    ? [menu.tvFeature.showName, menu.tvFeature.broadcastDate].filter(Boolean).join(', ')
     : category;
   const dish = shortDishName(menu.name);
   const customTips = (menu.tips || []).map((tip) => tip.trim()).filter(Boolean);

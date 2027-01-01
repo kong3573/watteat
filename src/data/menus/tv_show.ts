@@ -1458,7 +1458,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "넷플릭스 흑백요리사",
       "broadcastDate": "2024.10.01",
       "episodeTitle": "패자부활전 편의점 미션 1위 편",
-      "mediaReviewSummary": "심사위원 안성재·백종원 만점 극찬 & 출시 직후 전량 품절 대란",
+      "mediaReviewSummary": "편의점 미션 1위를 차지하며 화제를 모았고, 이후 CU 편의점 상품으로도 출시된 밤 티라미수예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -1513,40 +1513,31 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-002-perillaoilseaweeds",
-    "name": "[넷플릭스 흑백요리사] 최강록 셰프 들기름 소고기 미역국",
-    "nameEn": "[넷플릭스 흑백요리사] Chef Choi Kang-rok Perilla Oil Beef Seaweed Soup",
-    "category": "tv_show",
+    "name": "들기름 소고기 미역국",
+    "nameEn": "Perilla Oil Beef Seaweed Soup",
+    "category": "korean",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#넷플릭스흑백요리사",
-      "#최강록셰프",
-      "#국물요리"
+      "#한식",
+      "#국물요리",
+      "#들기름미역국",
+      "#집밥"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#KoreanSoup"
+      "#Korean",
+      "#Soup",
+      "#SeaweedSoup",
+      "#HomeCook"
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "쉬움",
-    "description": "저온압착 생들기름에 불린 미역과 소고기 양지를 달달 볶아 끓이는 최강록 셰프의 들기름 소고기 미역국이에요. 국간장과 참치액으로 간을 맞춰 깊은 국물 맛을 내는 넷플릭스 흑백요리사 레시피예요.",
-    "descriptionEn": "Chef Choi Kang-rok's signature Korean beef seaweed soup simmered with slow-roasted cold-pressed perilla oil and tender brisket.",
+    "description": "저온압착 생들기름에 불린 미역과 소고기 양지를 달달 볶아 끓이는 들기름 소고기 미역국이에요. 국간장과 참치액으로 간을 맞춰 깊고 구수한 국물 맛을 내요.",
+    "descriptionEn": "Rich Korean beef seaweed soup sauteed in cold-pressed perilla oil and seasoned with soup soy sauce and tuna fish sauce.",
     "imageUrl": "/images/menus/tv-002-perillaoilseaweeds.jpg",
     "caloriesApprox": 390,
-    "tvFeature": {
-      "showName": "넷플릭스 흑백요리사",
-      "broadcastDate": "2024.09.24",
-      "episodeTitle": "최강록 셰프 백수저 1라운드 진검승부 편",
-      "mediaReviewSummary": "고소한 들기름 풍미와 압도적인 감칠맛으로 심사위원을 사로잡은 국물 요리",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "소고기 미역국 밀키트 완도미역",
     "ingredients": [
       {
@@ -1598,40 +1589,30 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-003-tunaavocadobibimba",
-    "name": "[넷플릭스 흑백요리사] 에드워드 리 참치 아보카도 비빔밥 롤",
-    "nameEn": "[넷플릭스 흑백요리사] Chef Edward Lee Tuna Avocado Bibimbap Roll",
-    "category": "tv_show",
+    "name": "참치 아보카도 비빔밥 롤",
+    "nameEn": "Tuna Avocado Bibimbap Roll",
+    "category": "asian",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#넷플릭스흑백요리사",
-      "#에드워드리",
-      "#퓨전요리"
+      "#퓨전요리",
+      "#비빔밥롤",
+      "#참치아보카도",
+      "#한끼"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#FusionSushi"
+      "#Fusion",
+      "#BibimbapRoll",
+      "#TunaAvocado"
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "보통",
-    "description": "횟감용 참치와 생아보카도, 오색 비빔밥 나물을 김에 말아 내는 에드워드 리 셰프의 참치 아보카도 비빔밥 롤이에요. 넷플릭스 흑백요리사 파이널에서 선보인 비빔밥 롤을 한입 크기로 가볍게 즐겨 보세요.",
-    "descriptionEn": "Chef Edward Lee's Michelin-star fusion roll wrapping fresh ruby tuna sashimi, avocado, and seasoned Korean namul with sweet gochujang glaze.",
+    "description": "횟감용 참치와 생아보카도, 오색 비빔밥 나물을 김에 말아 내는 참치 아보카도 비빔밥 롤이에요. 한입 크기로 썰어 가볍고 깔끔하게 즐기기 좋아요.",
+    "descriptionEn": "Fusion bibimbap rolls filled with fresh sashimi-grade tuna, ripe avocado, and seasoned Korean vegetables wrapped in roasted seaweed.",
     "imageUrl": "/images/menus/tv-003-tunaavocadobibimba.jpg",
     "caloriesApprox": 450,
-    "tvFeature": {
-      "showName": "넷플릭스 흑백요리사",
-      "broadcastDate": "2024.10.08",
-      "episodeTitle": "에드워드 리 무한 두부 지옥 & 파이널 편",
-      "mediaReviewSummary": "한국의 비빔밥을 전 세계에 알린 파인다이닝 예술 롤 요리",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "참치 아보카도 롤 밀키트 참치회",
     "ingredients": [
       {
@@ -1683,40 +1664,30 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-004-lobsterbisquelingu",
-    "name": "[넷플릭스 흑백요리사] 트리플스타 랍스터 비스크 링귀니 파스타",
-    "nameEn": "[넷플릭스 흑백요리사] Chef Triple Star Lobster Bisque Linguine",
-    "category": "tv_show",
+    "name": "랍스터 비스크 링귀니 파스타",
+    "nameEn": "Lobster Bisque Linguine Pasta",
+    "category": "western",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#넷플릭스흑백요리사",
-      "#트리플스타",
-      "#파인다이닝"
+      "#양식",
+      "#파스타",
+      "#랍스터비스크",
+      "#홈파티"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#FineDining"
+      "#Western",
+      "#Pasta",
+      "#LobsterBisque"
     ],
     "cookingTimeMinutes": 18,
     "difficulty": "보통",
-    "description": "진한 랍스터 비스크 소스에 버터 향을 입힌 랍스터 살을 올려 내는 트리플스타 강승원 셰프의 링귀니 파스타예요. 링귀니 면과 시판 소스로 집에서도 랍스터 파스타를 만들어 볼 수 있어요.",
-    "descriptionEn": "Chef Triple Star's signature luxury pasta featuring al dente linguine tossed in velvety rich lobster bisque sauce topped with butter-poached lobster.",
+    "description": "진한 랍스터 비스크 소스에 버터 향을 입힌 랍스터 살을 올려 내는 링귀니 파스타예요. 링귀니 면과 시판 비스크 소스로 집에서도 근사한 파스타를 만들어 볼 수 있어요.",
+    "descriptionEn": "Al dente linguine tossed in rich lobster bisque sauce and topped with butter-poached lobster tail.",
     "imageUrl": "/images/menus/tv-004-lobsterbisquelingu.jpg",
     "caloriesApprox": 620,
-    "tvFeature": {
-      "showName": "넷플릭스 흑백요리사",
-      "broadcastDate": "2024.10.08",
-      "episodeTitle": "트리플스타 셰프 미슐랭 파인다이닝 편",
-      "mediaReviewSummary": "칼각과 섬세한 소스 밸런스로 극찬받은 파인다이닝 파스타의 정수",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "랍스터 비스크 링귀니 파스타 밀키트 자숙랍스터",
     "ingredients": [
       {
@@ -1768,40 +1739,31 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-005-shrimpbasilshaomai",
-    "name": "[넷플릭스 흑백요리사] 딤섬여왕 정지선 통새우 바질 쇼마이 딤섬",
-    "nameEn": "[넷플릭스 흑백요리사] Chef Jeong Ji-seon Whole Shrimp Basil Shao Mai",
-    "category": "tv_show",
+    "name": "통새우 바질 쇼마이 딤섬",
+    "nameEn": "Whole Shrimp Basil Shumai Dim Sum",
+    "category": "asian",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#넷플릭스흑백요리사",
-      "#딤섬여왕정지선",
-      "#중식딤섬"
+      "#중식",
+      "#딤섬",
+      "#바질쇼마이",
+      "#새우요리"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#DimSum"
+      "#Asian",
+      "#DimSum",
+      "#BasilShumai",
+      "#Shrimp"
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "쉬움",
-    "description": "바질페스토를 섞은 다진 돼지고기 소 위에 통새우를 한 마리씩 올려 찌는 정지선 셰프의 통새우 바질 쇼마이예요. 향긋한 바질과 탱글한 새우의 조화를 집에서도 찜기로 간단하게 즐겨 보세요.",
-    "descriptionEn": "Chef Jeong Ji-seon's signature gourmet dim sum crowned with whole plump king shrimp and filled with fragrant basil pesto minced pork.",
+    "description": "바질페스토를 섞은 다진 돼지고기 소 위에 통새우를 한 마리씩 올려 찌는 통새우 바질 쇼마이예요. 향긋한 바질과 탱글한 새우의 조화를 집에서도 찜기로 간단하게 즐겨 보세요.",
+    "descriptionEn": "Steamed gourmet dim sum filled with fragrant basil pesto minced pork and topped with plump whole shrimp.",
     "imageUrl": "/images/menus/tv-005-shrimpbasilshaomai.jpg",
     "caloriesApprox": 380,
-    "tvFeature": {
-      "showName": "넷플릭스 흑백요리사",
-      "broadcastDate": "2024.09.24",
-      "episodeTitle": "딤섬여왕 정지선 중식 대가 진검승부 편",
-      "mediaReviewSummary": "바질의 은은한 향과 새우의 탱글한 식감 조화로 극찬을 받은 창작 딤섬",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "통새우 바질 쇼마이 딤섬 냉동딤섬",
     "ingredients": [
       {
@@ -1853,8 +1815,8 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-006-25minbraisedporkri",
-    "name": "[넷플릭스 흑백요리사] 철가방 요리사 어남선생 25분 만원 갈비찜",
-    "nameEn": "[넷플릭스 흑백요리사] 25-Min Braised Pork Ribs (10k Won Budget)",
+    "name": "[KBS2 신상출시 편스토랑] 어남선생 류수영 만원 갈비찜",
+    "nameEn": "[KBS2 Fun-Staurant] Ryu Soo-young's Budget Pork Galbijjim",
     "category": "tv_show",
     "mealTime": [
       "lunch",
@@ -1862,16 +1824,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "tags": [
       "#방송화제",
-      "#최신레시피",
-      "#넷플릭스흑백요리사",
-      "#철가방요리사",
-      "#초간단고기요리"
+      "#편스토랑",
+      "#류수영",
+      "#어남선생",
+      "#갈비찜"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#KoreanGalbi"
+      "#TVFeatured",
+      "#FunStaurant",
+      "#RyuSooYoung",
+      "#Galbijjim"
     ],
     "cookingTimeMinutes": 25,
     "difficulty": "쉬움",
@@ -1880,10 +1842,10 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     "imageUrl": "/images/menus/tv-006-25minbraisedporkri.jpg",
     "caloriesApprox": 680,
     "tvFeature": {
-      "showName": "넷플릭스 흑백요리사 / 편스토랑",
-      "broadcastDate": "2024.10.01",
-      "episodeTitle": "철가방 요리사 골목 중식의 반란 & 어남선생 편",
-      "mediaReviewSummary": "핏물을 뺄 필요 없이 25분 만에 부드럽게 완성되는 가성비 좋은 레시피예요.",
+      "showName": "KBS2 신상출시 편스토랑",
+      "broadcastDate": "2024.01.19",
+      "episodeTitle": "어남선생 류수영 만원갈비찜 편",
+      "mediaReviewSummary": "2024년 1월 19일 편스토랑에서 류수영이 설 명절 가성비 요리로 선보인 돼지갈비찜 레시피예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -1938,40 +1900,30 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-007-lifetimegoldstanda",
-    "name": "[넷플릭스 흑백요리사] 요리하는 돌아이 평생 떡볶이 황금비율",
-    "nameEn": "[넷플릭스 흑백요리사] Chef Yoon Nam-no Lifetime Gold Standard Tteokbokki",
-    "category": "tv_show",
+    "name": "황금비율 밀떡볶이",
+    "nameEn": "Classic Spicy Wheat Tteokbokki",
+    "category": "snack",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#넷플릭스흑백요리사",
-      "#요리하는돌아이",
-      "#황금레시피"
+      "#분식",
+      "#떡볶이",
+      "#밀떡볶이",
+      "#야식"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
+      "#Snack",
+      "#Tteokbokki",
       "#KoreanStreetFood"
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "쉬움",
     "description": "고추장과 고춧가루, 진간장, 설탕으로 양념을 맞춘 밀떡볶이예요. 말랑한 밀떡에 어묵과 대파, 깻잎을 더해 집에서 간편하게 끓이기 좋아요. 반숙 달걀과 통깨를 올려 마무리하면 더 든든하게 즐길 수 있어요.",
-    "descriptionEn": "Chef Yoon Nam-no's lifetime signature tteokbokki simmering chewy wheat rice cakes and Busan fish cakes in deep spicy-sweet gochujang glaze.",
+    "descriptionEn": "Chewy wheat rice cakes and Busan fish cakes simmered in a rich spicy-sweet gochujang glaze.",
     "imageUrl": "/images/menus/tv-007-lifetimegoldstanda.jpg",
     "caloriesApprox": 540,
-    "tvFeature": {
-      "showName": "넷플릭스 흑백요리사",
-      "broadcastDate": "2024.09.24",
-      "episodeTitle": "요리하는 돌아이 파인다이닝의 정수 편",
-      "mediaReviewSummary": "한 번 맛보면 계속 찾게 된다는 평을 받은 황금비율 분식 레시피예요.",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "밀떡볶이 밀키트 부산어묵",
     "ingredients": [
       {
@@ -2023,40 +1975,30 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-008-crushedpearmarinat",
-    "name": "[넷플릭스 흑백요리사] 이모카세 1호 갈아만든배 특제 닭갈비",
-    "nameEn": "[넷플릭스 흑백요리사] Chef Imokase Crushed Pear Marinated Dakgalbi",
-    "category": "tv_show",
+    "name": "갈아만든배 특제 닭갈비",
+    "nameEn": "Crushed Pear Marinated Spicy Dakgalbi",
+    "category": "korean",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#넷플릭스흑백요리사",
-      "#이모카세1호",
-      "#철판닭갈비"
+      "#한식",
+      "#닭갈비",
+      "#철판요리",
+      "#저녁메뉴"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
+      "#Korean",
+      "#Dakgalbi",
       "#SpicyChicken"
     ],
     "cookingTimeMinutes": 20,
     "difficulty": "쉬움",
     "description": "갈아만든배 음료로 닭다리살을 재워 부드럽고 은은한 단맛을 살린 닭갈비예요. 고추장 양념에 양배추와 고구마, 떡사리를 넣어 센 불에서 볶아내요. 마지막에 깻잎을 듬뿍 넣어 향긋하게 마무리하기 좋아요.",
-    "descriptionEn": "Chef Imokase's famous pan-grilled spicy chicken marinated in sweet crushed Korean pear juice with cabbage, sweet potatoes, and rice cakes.",
+    "descriptionEn": "Pan-grilled spicy chicken marinated in sweet Korean pear juice with cabbage, sweet potatoes, and rice cakes.",
     "imageUrl": "/images/menus/tv-008-crushedpearmarinat.jpg",
     "caloriesApprox": 610,
-    "tvFeature": {
-      "showName": "넷플릭스 흑백요리사",
-      "broadcastDate": "2024.10.01",
-      "episodeTitle": "이모카세 1호 손맛 가득 안주상 편",
-      "mediaReviewSummary": "배의 은은한 단맛과 감칠맛 나는 매콤한 양념으로 호평받은 닭요리예요.",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "철판 닭갈비 밀키트 닭다리살",
     "ingredients": [
       {
@@ -2108,40 +2050,31 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-009-basilpestosundaest",
-    "name": "[넷플릭스 흑백요리사] 장호준 셰프 바질페스토 순대볶음",
-    "nameEn": "[넷플릭스 흑백요리사] Chef Jang Ho-jun Basil Pesto Sundae Stir-fry",
-    "category": "tv_show",
+    "name": "바질페스토 순대볶음",
+    "nameEn": "Basil Pesto Pan-Fried Sundae",
+    "category": "snack",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#넷플릭스흑백요리사",
-      "#장호준셰프",
-      "#퓨전안주"
+      "#퓨전요리",
+      "#순대볶음",
+      "#바질페스토",
+      "#안주"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#FusionAppetizer"
+      "#Fusion",
+      "#Sundae",
+      "#BasilPesto",
+      "#Anju"
     ],
     "cookingTimeMinutes": 12,
     "difficulty": "쉬움",
     "description": "겉은 바삭하고 속은 쫀득하게 구운 찰순대에 바질페스토를 버무린 퓨전 순대볶음이에요. 마늘과 방울토마토를 함께 구워 달콤한 맛을 더했어요. 파마산 치즈가루와 통후추를 뿌려 안주나 색다른 별미로 내기 좋아요.",
-    "descriptionEn": "Chef Jang Ho-jun's elegant fusion bistro dish featuring pan-crisped Korean sundae tossed in aromatic basil pesto and sweet cherry tomatoes.",
+    "descriptionEn": "Fusion bistro-style pan-crisped Korean sundae tossed in aromatic basil pesto and sweet cherry tomatoes.",
     "imageUrl": "/images/menus/tv-009-basilpestosundaest.jpg",
     "caloriesApprox": 480,
-    "tvFeature": {
-      "showName": "넷플릭스 흑백요리사",
-      "broadcastDate": "2024.09.24",
-      "episodeTitle": "장호준 셰프 일식 해산물의 극치 편",
-      "mediaReviewSummary": "순대의 고소함과 바질의 향긋함이 잘 어우러진 창작 요리예요.",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "바질페스토 순대볶음 찰순대",
     "ingredients": [
       {
@@ -2193,40 +2126,30 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-010-pollockroeeggcream",
-    "name": "[넷플릭스 흑백요리사] 파브리 셰프 명란 노른자 크림 파스타",
-    "nameEn": "[넷플릭스 흑백요리사] Chef Fabri Pollock Roe Egg Yolk Cream Pasta",
-    "category": "tv_show",
+    "name": "명란 노른자 크림 파스타",
+    "nameEn": "Pollock Roe Egg Yolk Cream Pasta",
+    "category": "western",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#넷플릭스흑백요리사",
-      "#파브리셰프",
-      "#크림파스타"
+      "#양식",
+      "#파스타",
+      "#명란크림파스타",
+      "#간단요리"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#MyeongranPasta"
+      "#Western",
+      "#Pasta",
+      "#PollockRoePasta"
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "쉬움",
     "description": "짭조름한 저염 명란과 생크림, 달걀 노른자로 만든 명란 크림 파스타예요. 마늘을 볶아 향을 낸 뒤 명란 반과 생크림을 끓여 면과 고루 섞어줘요. 마지막에 노른자와 남은 생명란, 김가루를 올려 비벼 먹으면 고소해요.",
-    "descriptionEn": "Chef Fabrizio Ferrari's gourmet pasta tossed in luscious egg yolk cream emulsified with salted pollock roe and topped with nori strips.",
+    "descriptionEn": "Creamy pasta tossed with salted pollock roe, heavy cream, and rich egg yolk, finished with crisp nori strips.",
     "imageUrl": "/images/menus/tv-010-pollockroeeggcream.jpg",
     "caloriesApprox": 580,
-    "tvFeature": {
-      "showName": "넷플릭스 흑백요리사",
-      "broadcastDate": "2024.10.01",
-      "episodeTitle": "파브리 셰프 정통 이탈리안 미슐랭 편",
-      "mediaReviewSummary": "이탈리아 정통 까르보나라 방식과 한국 명란이 잘 어우러진 요리예요.",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "명란 크림 파스타 밀키트 저염백명란",
     "ingredients": [
       {
@@ -2278,40 +2201,30 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-011-steamedbeefbrisket",
-    "name": "[KBS2 편스토랑] 어남선생 류수영 차돌박이 부추 숙주찜",
-    "nameEn": "[KBS2 편스토랑] Ryu Soo-young Steamed Beef Brisket & Chives",
-    "category": "tv_show",
+    "name": "차돌박이 부추 숙주찜",
+    "nameEn": "Steamed Beef Brisket with Chives & Bean Sprouts",
+    "category": "korean",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#KBS2편스토랑",
-      "#어남선생류수영",
-      "#다이어트찜요리"
+      "#한식",
+      "#차돌박이숙주찜",
+      "#편백찜스타일",
+      "#건강식"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#HealthySteamed"
+      "#Korean",
+      "#BeefBrisket",
+      "#SteamedDish"
     ],
     "cookingTimeMinutes": 10,
     "difficulty": "쉬움",
     "description": "아삭한 숙주와 영양부추, 팽이버섯 위에 차돌박이를 펼쳐 쪄낸 편백찜 스타일 요리예요. 기름을 두르지 않고 김 오른 찜기에서 쪄내 깔끔하게 먹기 좋아요. 청양고추를 넣은 유자 폰즈소스에 찍어 먹으면 상큼해요.",
-    "descriptionEn": "Ryu Soo-young's 10-minute healthy steamer recipe layering tender beef brisket over fresh mung bean sprouts and chives, served with citrus ponzu sauce.",
+    "descriptionEn": "Healthy 10-minute steamed dish layering tender beef brisket over fresh mung bean sprouts and chives, served with citrus ponzu.",
     "imageUrl": "/images/menus/tv-011-steamedbeefbrisket.jpg",
     "caloriesApprox": 410,
-    "tvFeature": {
-      "showName": "KBS2 편스토랑",
-      "broadcastDate": "2024.04.12",
-      "episodeTitle": "어남선생 류수영 만원의 행복 황금 레시피 편",
-      "mediaReviewSummary": "기름기는 빠지고 채소의 단맛과 고기 육즙이 어우러진다는 평을 받은 10분 요리예요.",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "차돌박이 숙주찜 밀키트 차돌박이",
     "ingredients": [
       {
@@ -2363,40 +2276,30 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-012-spicytofuduruchigi",
-    "name": "[KBS2 편스토랑] 어남선생 류수영 대전 원조 두부두루치기",
-    "nameEn": "[KBS2 편스토랑] Ryu Soo-young Daejeon Spicy Tofu Duruchigi",
-    "category": "tv_show",
+    "name": "대전식 두부두루치기",
+    "nameEn": "Daejeon-Style Spicy Braised Tofu",
+    "category": "korean",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#KBS2편스토랑",
-      "#어남선생류수영",
-      "#대전명물"
+      "#한식",
+      "#두부두루치기",
+      "#칼국수사리",
+      "#매콤요리"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#SpicyTofu"
+      "#Korean",
+      "#SpicyTofu",
+      "#Duruchigi"
     ],
     "cookingTimeMinutes": 20,
     "difficulty": "보통",
     "description": "들기름에 노릇하게 지진 손두부에 칼칼한 멸치육수 양념을 자작하게 졸여낸 두부두루치기예요. 삶은 생칼국수 사리를 함께 넣어 비벼 먹으면 밥도 면도 한 번에 즐길 수 있어요. 대파와 통깨를 듬뿍 올려 마무리해요.",
-    "descriptionEn": "Ryu Soo-young's recreate of Daejeon's famous spicy braised tofu with chunky pan-fried tofu, rich spicy broth, and chewy kalguksu noodles.",
+    "descriptionEn": "Daejeon-style spicy braised tofu with pan-fried tofu chunks, rich spicy broth, and chewy kalguksu noodles.",
     "imageUrl": "/images/menus/tv-012-spicytofuduruchigi.jpg",
     "caloriesApprox": 490,
-    "tvFeature": {
-      "showName": "KBS2 편스토랑",
-      "broadcastDate": "2024.03.08",
-      "episodeTitle": "어남선생 류수영 평생 보장 국민 분식 편",
-      "mediaReviewSummary": "두부 한 모로 반찬과 면 요리를 함께 완성하는 가성비 좋은 레시피예요.",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "두부두루치기 밀키트 국산손두부",
     "ingredients": [
       {
@@ -2448,40 +2351,30 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-013-traditionalporksou",
-    "name": "[KBS2 편스토랑] 어남선생 류수영 약수동 명품 순대국",
-    "nameEn": "[KBS2 편스토랑] Ryu Soo-young Yaksu-dong Premium Sundae Soup",
-    "category": "tv_show",
+    "name": "노포 스타일 순대국",
+    "nameEn": "Traditional Korean Sundae Gukbap",
+    "category": "korean",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#KBS2편스토랑",
-      "#어남선생류수영",
-      "#국밥맛집"
+      "#한식",
+      "#순대국",
+      "#국밥",
+      "#해장"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#KoreanGukbap"
+      "#Korean",
+      "#SundaeSoup",
+      "#Gukbap"
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "쉬움",
     "description": "진한 사골 육수에 머릿고기와 찰순대를 넣고 뚝배기에 끓여내는 순대국이에요. 새우젓으로 간을 맞추고 부추와 대파를 듬뿍 올려 깔끔하게 먹어요. 고춧가루와 다진 마늘로 만든 양념장과 들깨가루를 얹어 밥을 말아 먹기 좋아요.",
-    "descriptionEn": "Ryu Soo-young's authentic recreation of famous Yaksu-dong style pork blood sausage soup in rich milky bone broth topped with spicy dadaegi.",
+    "descriptionEn": "Hearty Korean pork blood sausage soup in milky beef bone broth topped with spicy seasoning paste and perilla powder.",
     "imageUrl": "/images/menus/tv-013-traditionalporksou.jpg",
     "caloriesApprox": 590,
-    "tvFeature": {
-      "showName": "KBS2 편스토랑",
-      "broadcastDate": "2024.01.19",
-      "episodeTitle": "어남선생 류수영 갈배 특제 과일 양념 & 명품 국밥 편",
-      "mediaReviewSummary": "사골 육수 팩과 머릿고기로 15분 만에 노포 국밥 맛을 낸 레시피예요.",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "약수동 순대국 밀키트 사골육수",
     "ingredients": [
       {
@@ -2533,40 +2426,30 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-014-euljiroporkboneste",
-    "name": "[KBS2 편스토랑] 만능 여신 이정현 을지로 노포 감자탕",
-    "nameEn": "[KBS2 편스토랑] Lee Jung-hyun Euljiro Pork Bone Stew",
-    "category": "tv_show",
+    "name": "노포 스타일 우거지 감자탕",
+    "nameEn": "Hearty Pork Bone & Potato Stew (Gamjatang)",
+    "category": "korean",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#KBS2편스토랑",
-      "#만능여신이정현",
-      "#얼큰감자탕"
+      "#한식",
+      "#감자탕",
+      "#국물요리",
+      "#저녁메뉴"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#Gamjatang"
+      "#Korean",
+      "#Gamjatang",
+      "#PorkBoneStew"
     ],
     "cookingTimeMinutes": 25,
     "difficulty": "보통",
     "description": "돼지 등뼈에 구수한 우거지와 통감자를 넣고 푹 끓여낸 감자탕이에요. 된장과 고춧가루, 다진 마늘을 넣어 얼큰하고 깊은 국물 맛을 내요. 깻잎과 들깨가루를 듬뿍 올려 전골 냄비에 담아내면 든든해요.",
-    "descriptionEn": "Lee Jung-hyun's recreate of famous Euljiro-style hearty pork spine stew simmered with tender braised cabbage, whole potatoes, and rich perilla seed powder.",
+    "descriptionEn": "Hearty Korean pork spine stew simmered with tender braised cabbage, whole potatoes, and rich perilla seed broth.",
     "imageUrl": "/images/menus/tv-014-euljiroporkboneste.jpg",
     "caloriesApprox": 640,
-    "tvFeature": {
-      "showName": "KBS2 편스토랑",
-      "broadcastDate": "2024.03.15",
-      "episodeTitle": "만능 여신 이정현 바질페스토 & 노포 감자탕 편",
-      "mediaReviewSummary": "잡내 없이 부드러운 등뼈와 얼큰하고 구수한 국물로 호평받은 손님상 메인 요리예요.",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "감자탕 밀키트 국내산 돼지등뼈",
     "ingredients": [
       {
@@ -2618,40 +2501,30 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-015-sokchosashimimulho",
-    "name": "[KBS2 편스토랑] 만능 여신 이정현 속초 항아리 활어 물회",
-    "nameEn": "[KBS2 편스토랑] Lee Jung-hyun Sokcho Sashimi Mulhoe",
-    "category": "tv_show",
+    "name": "속초식 항아리 활어 물회",
+    "nameEn": "Sokcho-Style Cold Raw Fish Soup (Mulhoe)",
+    "category": "korean",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#KBS2편스토랑",
-      "#만능여신이정현",
-      "#시원한물회"
+      "#한식",
+      "#물회",
+      "#활어회",
+      "#시원한요리"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#KoreanMulhoe"
+      "#Korean",
+      "#Mulhoe",
+      "#ColdSeafoodSoup"
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "쉬움",
     "description": "살얼음이 동동 뜬 물회 육수에 신선한 모둠 활어회와 채소, 삶은 소면을 넣어 먹는 시원한 물회예요. 오이와 양배추, 당근, 깻잎을 얇게 채 썰어 아삭한 식감을 살렸어요. 통깨를 뿌려 비벼 먹기 좋아요.",
-    "descriptionEn": "Lee Jung-hyun's refreshing Sokcho-style cold raw fish soup with assorted fresh sashimi, crisp veggies, somyeon noodles in tangy slushy chili broth.",
+    "descriptionEn": "Refreshing Sokcho-style cold raw fish soup with assorted fresh sashimi, crisp vegetables, and somyeon noodles in icy chili broth.",
     "imageUrl": "/images/menus/tv-015-sokchosashimimulho.jpg",
     "caloriesApprox": 380,
-    "tvFeature": {
-      "showName": "KBS2 편스토랑",
-      "broadcastDate": "2024.02.02",
-      "episodeTitle": "만능 여신 이정현 홈스토랑 명란 & 특선 해산물 편",
-      "mediaReviewSummary": "배 음료와 사이다를 섞은 살얼음 육수로 속초 현지 맛을 살린 물회예요.",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "속초 활어 물회 밀키트 모둠회",
     "ingredients": [
       {
@@ -2703,40 +2576,30 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-016-scallionkimchibeef",
-    "name": "[KBS2 편스토랑] 차장금 차예련 꽃게액젓 파김치 차돌삼합",
-    "nameEn": "[KBS2 편스토랑] Cha Ye-ryun Scallion Kimchi Beef Brisket Trio",
-    "category": "tv_show",
+    "name": "꽃게액젓 파김치 차돌삼합",
+    "nameEn": "Scallion Kimchi & Beef Brisket Scallop Trio",
+    "category": "korean",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#KBS2편스토랑",
-      "#차장금차예련",
-      "#차돌삼합"
+      "#한식",
+      "#차돌삼합",
+      "#파김치",
+      "#홈파티"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#KoreanBBQ"
+      "#Korean",
+      "#BeefBrisket",
+      "#ScallionKimchi"
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "보통",
     "description": "꽃게액젓으로 담근 알싸한 파김치와 고소한 차돌박이, 쫄깃한 키조개 관자를 한입에 즐기는 파김치 차돌삼합이에요. 차돌박이와 관자를 빠르게 구워 파김치로 감싼 뒤 생와사비와 기름소금장을 곁들여 먹는 간단하면서도 근사한 메뉴예요.",
-    "descriptionEn": "Cha Ye-ryun's gourmet Korean BBQ trio combining crab-fish-sauce scallion kimchi, seared beef brisket, and tender sea scallops.",
+    "descriptionEn": "Savory Korean BBQ trio combining crab-fish-sauce scallion kimchi, seared beef brisket, and tender sea scallops.",
     "imageUrl": "/images/menus/tv-016-scallionkimchibeef.jpg",
     "caloriesApprox": 580,
-    "tvFeature": {
-      "showName": "KBS2 편스토랑",
-      "broadcastDate": "2024.01.05",
-      "episodeTitle": "차장금 차예련 초간단 10분 손님상 & 특제 파김치 편",
-      "mediaReviewSummary": "꽃게액젓의 깊은 감칠맛이 고소한 차돌박이의 기름진 맛을 잘 잡아주는 삼합이에요.",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "차돌삼합 밀키트 키조개관자 차돌박이",
     "ingredients": [
       {
@@ -2816,8 +2679,8 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     "caloriesApprox": 420,
     "tvFeature": {
       "showName": "MBC 전지적 참견 시점",
-      "broadcastDate": "2024.05.10",
-      "episodeTitle": "이영자 고속도로 휴게소 미식 로드 편",
+      "broadcastDate": "2018.03.31",
+      "episodeTitle": "4회 이영자 고속도로 휴게소 안성휴게소 편",
       "mediaReviewSummary": "소시지와 떡을 한입에 같이 베어 물어야 제맛인 인기 간식이에요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
@@ -2893,9 +2756,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     "caloriesApprox": 670,
     "tvFeature": {
       "showName": "SBS 백종원의 골목식당",
-      "broadcastDate": "2024.06.14",
-      "episodeTitle": "인천 신포시장 눈꽃마을 온센텐동 편",
-      "mediaReviewSummary": "백종원 대표가 흠잡을 데 없는 맛이라고 감탄한 텐동이에요.",
+      "broadcastDate": "2018.07.27",
+      "episodeTitle": "인천 신포시장 청년몰 온센텐동 편",
+      "mediaReviewSummary": "인천 신포시장 청년몰 편에서 소개되며 화제를 모은 바삭한 모둠 튀김덮밥이에요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -2970,8 +2833,8 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     "caloriesApprox": 710,
     "tvFeature": {
       "showName": "SBS 백종원의 골목식당",
-      "broadcastDate": "2024.07.05",
-      "episodeTitle": "포방터 시장 연돈 치즈돈까스 신화 편",
+      "broadcastDate": "2018.11.07",
+      "episodeTitle": "홍은동 포방터시장 돈가스집 편",
       "mediaReviewSummary": "치즈가 끊기지 않고 쭉 늘어나는 수제 치즈 돈까스예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
@@ -3027,8 +2890,8 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-020-earlgreyhighballba",
-    "name": "[MBC 나혼자산다] 박나래 & 김재중 얼그레이 하이볼 & 구운 브리치즈",
-    "nameEn": "[MBC I Live Alone] Park Na-rae Earl Grey Highball & Baked Brie",
+    "name": "[MBC 나 혼자 산다] 박나래 얼그레이 하이볼 & 구운 브리치즈",
+    "nameEn": "[MBC Home Alone] Park Na-rae Earl Grey Highball & Baked Brie",
     "category": "tv_show",
     "mealTime": [
       "lunch",
@@ -3036,16 +2899,16 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "tags": [
       "#방송화제",
-      "#최신레시피",
       "#나혼자산다",
-      "#박나래하이볼",
-      "#홈파티안주"
+      "#박나래",
+      "#얼그레이하이볼",
+      "#홈바"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#CocktailPairing"
+      "#TVFeatured",
+      "#HomeAlone",
+      "#ParkNaRae",
+      "#Highball"
     ],
     "cookingTimeMinutes": 5,
     "difficulty": "쉬움",
@@ -3055,9 +2918,8 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     "caloriesApprox": 350,
     "tvFeature": {
       "showName": "MBC 나 혼자 산다",
-      "broadcastDate": "2024.08.02",
-      "episodeTitle": "박나래 나래바 특선 얼그레이 하이볼 편",
-      "mediaReviewSummary": "얼그레이 시럽과 위스키 품절을 일으켰던 인기 홈바 칵테일이에요.",
+      "episodeTitle": "박나래 나래바 얼그레이 하이볼",
+      "mediaReviewSummary": "나 혼자 산다에서 박나래가 소개해 화제가 된 얼그레이 하이볼 레시피에 구운 브리치즈를 곁들인 홈바 구성이에요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -3104,8 +2966,8 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-021-silkentofuspicyyeo",
-    "name": "[MBC 나혼자산다] 샤이니 키 & 성시경 순두부 열라면",
-    "nameEn": "[MBC I Live Alone] SHINee Key Spicy Silken Tofu Yeol Ramen",
+    "name": "[MBC 나 혼자 산다] 샤이니 키 순두부 열라면",
+    "nameEn": "[MBC Home Alone] SHINee Key Silken Tofu Spicy Ramen",
     "category": "tv_show",
     "mealTime": [
       "lunch",
@@ -3113,15 +2975,14 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "tags": [
       "#방송화제",
-      "#최신레시피",
       "#나혼자산다",
-      "#샤이니키레시피",
-      "#해장라면"
+      "#샤이니키",
+      "#순두부열라면"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
+      "#TVFeatured",
+      "#HomeAlone",
+      "#SHINeeKey",
       "#SpicyRamen"
     ],
     "cookingTimeMinutes": 8,
@@ -3132,9 +2993,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     "caloriesApprox": 460,
     "tvFeature": {
       "showName": "MBC 나 혼자 산다",
-      "broadcastDate": "2024.02.15",
-      "episodeTitle": "샤이니 키 자취 꿀팁 & 순두부 열라면 편",
-      "mediaReviewSummary": "순두부찌개보다 맛있고 간편하다는 반응을 얻으며 열라면 품절을 만든 레시피예요.",
+      "broadcastDate": "2021.07.16",
+      "episodeTitle": "샤이니 키 여름캠프 순두부 열라면 편",
+      "mediaReviewSummary": "나 혼자 산다에서 샤이니 키가 선보여 화제가 된 순두부 열라면 레시피예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -3189,40 +3050,31 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-022-sweetpotatochestnu",
-    "name": "[KBS2 편스토랑] 진서연 노밀가루 달콤 고구마 밤 경단",
-    "nameEn": "[KBS2 편스토랑] Jin Seo-yeon Flourless Sweet Potato Chestnut Balls",
-    "category": "tv_show",
+    "name": "노밀가루 달콤 고구마 밤 경단",
+    "nameEn": "Flourless Sweet Potato & Chestnut Truffles",
+    "category": "diet",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#KBS2편스토랑",
-      "#진서연다이어트",
-      "#건강디저트"
+      "#다이어트",
+      "#간식",
+      "#고구마경단",
+      "#노밀가루"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#HealthyDessert"
+      "#Diet",
+      "#Dessert",
+      "#SweetPotato",
+      "#Flourless"
     ],
     "cookingTimeMinutes": 10,
     "difficulty": "쉬움",
     "description": "밀가루 없이 찐 고구마와 맛밤을 으깨어 빚은 달콤 고구마 밤 경단이에요. 볶은 콩가루를 골고루 묻혀 한입에 집어 먹기 좋은 간편한 간식이에요.",
-    "descriptionEn": "Jin Seo-yeon's guilt-free flourless dessert truffles made from mashed honey sweet potatoes and chestnuts rolled in roasted bean powder.",
+    "descriptionEn": "Guilt-free flourless dessert balls made from mashed honey sweet potatoes and chestnuts rolled in roasted soybean powder.",
     "imageUrl": "/images/menus/tv-022-sweetpotatochestnu.jpg",
     "caloriesApprox": 290,
-    "tvFeature": {
-      "showName": "KBS2 편스토랑",
-      "broadcastDate": "2024.06.20",
-      "episodeTitle": "진서연 유지어터 꿀맛 다이어트 디저트 편",
-      "mediaReviewSummary": "설탕과 밀가루 없이 고구마와 밤의 단맛으로 달콤함과 포만감을 잡은 디저트예요.",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "고구마 밤 경단 밀키트 꿀호박고구마 맛밤",
     "ingredients": [
       {
@@ -3266,40 +3118,30 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-023-smokedbeefshortrib",
-    "name": "[유튜브 성시경 먹을텐데] 성시경 추천 짚불 훈연 텍사스식 우대갈비",
-    "nameEn": "[Sung Si-kyung YouTube] Smoked Glazed Beef Short Rib BBQ",
-    "category": "tv_show",
+    "name": "짚불 훈연 텍사스식 우대갈비",
+    "nameEn": "Smoked Beef Short Rib BBQ",
+    "category": "korean",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#성시경먹을텐데",
+      "#고기요리",
       "#우대갈비",
-      "#바베큐스테이크"
+      "#홈파티",
+      "#바베큐"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial",
-      "#BeefShortRib"
+      "#BBQ",
+      "#BeefShortRib",
+      "#HomeParty"
     ],
     "cookingTimeMinutes": 25,
     "difficulty": "보통",
     "description": "훈연 향이 밴 두툼한 소 우대갈비를 양념과 함께 구워 먹는 우대갈비 요리예요. 그릴 팬에서 겉면을 노릇하게 구운 뒤 에어프라이어로 속까지 촉촉하게 익혀 구운 양파와 생와사비를 곁들여요.",
-    "descriptionEn": "Sung Si-kyung's favorite Korean smoked beef short rib barbecue grilled on bone with sweet soy marinade and served with wasabi.",
+    "descriptionEn": "Smoky bone-in beef short ribs grilled with sweet soy barbecue marinade and served with grilled onions and fresh wasabi.",
     "imageUrl": "/images/menus/tv-023-smokedbeefshortrib.jpg",
     "caloriesApprox": 750,
-    "tvFeature": {
-      "showName": "유튜브 성시경의 먹을텐데",
-      "broadcastDate": "2023.11.20",
-      "episodeTitle": "성시경 먹을텐데 삼각지 짚불 훈연 우대갈비 편",
-      "mediaReviewSummary": "훈연 향과 촉촉한 육즙이 어우러지는 소갈비 요리예요.",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "우대갈비 밀키트 소꽃갈비 바베큐",
     "ingredients": [
       {
@@ -3343,38 +3185,30 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-024-daebudoseafoodkalg",
-    "name": "[유튜브 성시경 먹을텐데] 성시경 추천 노포 대부도 해물 손칼국수",
-    "nameEn": "[유튜브 성시경 먹을텐데] 성시경 추천 노포 Daebudo Seafood Kalguksu",
-    "category": "tv_show",
+    "name": "대부도식 해물 손칼국수",
+    "nameEn": "Daebudo-Style Seafood Kalguksu",
+    "category": "korean",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#유튜브성시경먹을텐데",
-      "#성시경추천노포"
+      "#한식",
+      "#해물칼국수",
+      "#국물요리",
+      "#면요리"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial"
+      "#Korean",
+      "#SeafoodKalguksu",
+      "#Noodles"
     ],
     "cookingTimeMinutes": 13,
     "difficulty": "보통",
     "description": "가리비, 바지락, 새우로 진하게 우려낸 국물에 생칼국수를 넣어 끓인 대부도 해물 손칼국수예요. 해물을 먼저 끓여 건져 둔 뒤 면을 삶고 마지막에 다시 올려 면이 퍼지지 않게 마무리해요.",
-    "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2023.03.07. Simmer fresh knife-cut noodles in a broth built from scallops, clams, and shrimp.",
+    "descriptionEn": "Deep seafood broth simmered with scallops, clams, and shrimp, served with fresh hand-cut kalguksu noodles.",
     "imageUrl": "/images/menus/tv-024-daebudoseafoodkalg.jpg",
     "caloriesApprox": 520,
-    "tvFeature": {
-      "showName": "유튜브 성시경 먹을텐데",
-      "broadcastDate": "2023.03.07",
-      "episodeTitle": "성시경 추천 노포 약수동 인생 순대국 편",
-      "mediaReviewSummary": "방송 직후 SNS 화제 & 포털 검색 1위 기록",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "대부도 해물 손칼국수 밀키트 생칼국수",
     "ingredients": [
       {
@@ -3428,38 +3262,30 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-025-smokyfirejeyukrice",
-    "name": "[유튜브 성시경 먹을텐데] 성시경 추천 노포 백종원 숯불 제육덮밥",
-    "nameEn": "[유튜브 성시경 먹을텐데] 성시경 추천 노포 Smoky Fire Jeyuk Rice Bowl",
-    "category": "tv_show",
+    "name": "직화 숯불 제육덮밥",
+    "nameEn": "Smoky Fire Jeyuk Rice Bowl",
+    "category": "korean",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#유튜브성시경먹을텐데",
-      "#성시경추천노포"
+      "#한식",
+      "#제육덮밥",
+      "#덮밥",
+      "#간단요리"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial"
+      "#Korean",
+      "#Jeyuk",
+      "#RiceBowl"
     ],
     "cookingTimeMinutes": 14,
     "difficulty": "쉬움",
     "description": "돼지앞다리살과 제육양념, 대파를 센 불에 빠르게 볶아 밥 위에 올린 숯불 제육덮밥이에요. 양념이 타기 직전에 불을 끄고 어슷 썬 대파를 마지막에 넣어 향을 살리는 게 포인트예요.",
-    "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2024.01.10. Stir-fry pork shoulder with spicy sauce and scallions for a rice bowl.",
+    "descriptionEn": "Smoky stir-fried spicy pork shoulder tossed with green onions over steamed rice.",
     "imageUrl": "/images/menus/tv-025-smokyfirejeyukrice.jpg",
     "caloriesApprox": 620,
-    "tvFeature": {
-      "showName": "유튜브 성시경 먹을텐데",
-      "broadcastDate": "2024.01.10",
-      "episodeTitle": "성시경 추천 노포 남대문 꼬리곰탕 편",
-      "mediaReviewSummary": "방송 직후 SNS 화제 & 포털 검색 1위 기록",
-      "deliveryType": "standard",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "백종원 숯불 제육덮밥 밀키트 돼지앞다리살",
     "ingredients": [
       {
@@ -3505,38 +3331,30 @@ export const TV_SHOW_MENUS: MenuItem[] = [
   },
   {
     "id": "tv-047-sweetpotatochestnu",
-    "name": "[넷플릭스 흑백요리사] 파브리 셰프 군고구마 밤 크림스프",
-    "nameEn": "[넷플릭스 흑백요리사] 파브리 셰프 Sweet Potato Chestnut Soup",
-    "category": "tv_show",
+    "name": "군고구마 밤 크림스프",
+    "nameEn": "Roasted Sweet Potato & Chestnut Cream Soup",
+    "category": "western",
     "mealTime": [
       "lunch",
       "dinner"
     ],
     "tags": [
-      "#방송화제",
-      "#최신레시피",
-      "#넷플릭스흑백요리사",
-      "#파브리셰프"
+      "#양식",
+      "#스프",
+      "#고구마밤스프",
+      "#브런치"
     ],
     "tagsEn": [
-      "#AsSeenOnTV",
-      "#ViralRecipe",
-      "#ChefSpecial"
+      "#Western",
+      "#Soup",
+      "#SweetPotatoSoup"
     ],
     "cookingTimeMinutes": 16,
     "difficulty": "쉬움",
     "description": "꿀고구마와 맛밤을 우유에 갈아 걸쭉하고 부드럽게 끓이는 군고구마 밤 크림스프예요. 고구마를 먼저 익혀 껍질을 벗기고, 핸드블렌더로 곱게 갈아 마무리해요.",
-    "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.10.01. Bake brie and serve it with an earl-grey highball.",
+    "descriptionEn": "Velvety cream soup blended from roasted honey sweet potatoes, chestnuts, and fresh milk.",
     "imageUrl": "/images/menus/tv-022-sweetpotatochestnu.jpg",
     "caloriesApprox": 290,
-    "tvFeature": {
-      "showName": "넷플릭스 흑백요리사",
-      "broadcastDate": "2024.10.01",
-      "episodeTitle": "파브리 셰프 정통 이탈리안 미슐랭 편",
-      "mediaReviewSummary": "방송 직후 SNS 화제 & 포털 검색 1위 기록",
-      "deliveryType": "rocket",
-      "hasProductMatch": true
-    },
     "coupangMealkitKeyword": "군고구마 밤 크림스프 밀키트 꿀고구마",
     "ingredients": [
       {

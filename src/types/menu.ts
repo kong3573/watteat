@@ -39,7 +39,7 @@ export interface Ingredient {
 
 export interface TvFeatureInfo {
   showName: string;           // 프로그램 이름 (예: "흑백요리사", "편스토랑", "성시경의 먹을텐데")
-  broadcastDate: string;       // 방영 날짜 (예: "2024.10.08", "2024.04.12")
+  broadcastDate?: string;      // 방영 날짜 (예: "2024.10.08", "2024.04.12")
   episodeTitle?: string;       // 에피소드/코너명 (예: "나폴리 맛피아 밤 티라미수", "어남선생 류수영 만원레시피")
   mediaReviewSummary?: string; // 블로그/기사 화제 리뷰 요약
   deliveryType: DeliveryType;  // 메인 상품 배송 형태 (rocket: 로켓배송, standard: 일반배송)

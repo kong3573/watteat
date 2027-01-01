@@ -146,7 +146,7 @@ export const MenuDetailView: React.FC<MenuDetailViewProps> = ({ menu, relatedMen
   const handleCopyShoppingList = () => {
     const chosen = menu.ingredients.filter((i) => selectedIngredients.includes(i.name));
     const text = `🛒 [${menu.name}] 장보기 목록\n` +
-      (menu.tvFeature ? `📺 ${menu.tvFeature.showName} (${menu.tvFeature.broadcastDate} 방영)\n` : '') +
+      (menu.tvFeature ? `📺 ${menu.tvFeature.showName}${menu.tvFeature.broadcastDate ? ` (${menu.tvFeature.broadcastDate} 방영)` : ''}\n` : '') +
       chosen.map((i, idx) => `${idx + 1}. ${i.name} (${i.amount})`).join('\n') +
       `\n\n📌 바로 확인하기: ${window.location.origin}/menu/${menu.id}`;
 
@@ -323,10 +323,12 @@ export const MenuDetailView: React.FC<MenuDetailViewProps> = ({ menu, relatedMen
                     </div>
                   </div>
 
-                  <div className="flex items-center gap-1.5 text-xs text-gray-500 font-semibold bg-white/80 px-3 py-1 rounded-xl border border-purple-100 w-fit">
-                    <Calendar className="w-3.5 h-3.5 text-purple-500" />
-                    <span>방송 방영일: {menu.tvFeature.broadcastDate}</span>
-                  </div>
+                  {menu.tvFeature.broadcastDate && (
+                    <div className="flex items-center gap-1.5 text-xs text-gray-500 font-semibold bg-white/80 px-3 py-1 rounded-xl border border-purple-100 w-fit">
+                      <Calendar className="w-3.5 h-3.5 text-purple-500" />
+                      <span>방송 방영일: {menu.tvFeature.broadcastDate}</span>
+                    </div>
+                  )}
                 </div>
 
                 {menu.tvFeature.mediaReviewSummary && (
