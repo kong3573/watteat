@@ -23,7 +23,7 @@ export const ASIAN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 10,
     "difficulty": "보통",
-    "description": "라멘생면과 육수에 슬라이스차슈 4장을 올려 진한 라멘을 만듭니다. 난이도는 보통, 조리 시간은 약 10분입니다.",
+    "description": "라멘생면과 육수에 슬라이스차슈 4장을 올려 만드는 진한국물 돈코츠 차슈 라멘이에요. 집에서도 진한 국물과 쫄깃한 면을 함께 즐길 수 있어요.",
     "descriptionEn": "Boil fresh ramen noodles in pork broth and top them with four slices of chashu. Difficulty: Medium, about 10 minutes.",
     "imageUrl": "/images/menus/asian-0001-richtonkotsuchas.jpg",
     "caloriesApprox": 580,
@@ -47,10 +47,10 @@ export const ASIAN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "라멘 육수는 냄비에 붓고, 생면과 슬라이스차슈 4장은 따로 둡니다. 차슈는 겹치지 않게 펼칩니다.",
-      "육수를 중불에서 끓이고, 면은 포장 시간대로 삶아 건져 그릇에 담습니다. 면과 국물을 한 냄비에 오래 두면 면이 퍼집니다.",
-      "끓는 육수를 면 위에 붓고 차슈를 올립니다.",
-      "쪽파, 아지츠케 타마고, 김이 있으면 곁들입니다. 간은 육수에 이미 있으므로 소금을 먼저 넣지 마세요."
+      "라멘 육수는 냄비에 붓고, 생면과 슬라이스차슈 4장은 따로 둬요. 차슈는 겹치지 않게 펼쳐 놓아요.",
+      "육수를 중불에서 끓이고, 면은 포장 시간대로 삶아 건져 그릇에 담아요. 면과 국물을 한 냄비에 오래 두면 면이 퍼져요.",
+      "끓는 육수를 면 위에 붓고 차슈를 올려요.",
+      "쪽파, 아지츠케 타마고, 김이 있으면 곁들여요. 간은 육수에 이미 되어 있으니 소금을 먼저 넣지 마세요."
     ],
     "simpleRecipeEn": [
       "Heat the ramen broth and set aside the fresh noodles and four slices of chashu.",
@@ -84,7 +84,7 @@ export const ASIAN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 11,
     "difficulty": "쉬움",
-    "description": "쌀국수면 150g과 샤브용 소고기, 육수로 베트남 쌀국수를 만듭니다. 난이도는 쉬움, 조리 시간은 약 11분입니다.",
+    "description": "쌀국수면 150g과 샤브소고기, 육수로 만드는 소고기 양지 쌀국수 포예요. 끓는 육수를 부어 고기를 부드럽게 익히는 게 포인트예요.",
     "descriptionEn": "Build pho with 150g rice noodles, quick-cooking beef, and broth. Difficulty: Easy, about 11 minutes.",
     "imageUrl": "/images/menus/asian-0002-vietnamesebeefph.jpg",
     "caloriesApprox": 421,
@@ -108,10 +108,10 @@ export const ASIAN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "쌀국수면 150g은 포장 방법대로 데치고 찬물에 헹궈 사리를 풉니다. 샤브소고기와 육수는 준비합니다.",
-      "육수는 냄비에서 팔팔 끓입니다. 고기는 익히지 않은 채로 그릇에 얇게 펼칩니다.",
-      "면을 담고 그 위에 고기를 올린 뒤, 끓는 육수를 부어 잔열로 고기를 익힙니다.",
-      "숙주, 고수, 라임, 춘장이 있으면 상에서 더합니다. 고기를 국물에 미리 삶으면 샤브 식감이 사라집니다."
+      "쌀국수면 150g은 포장 방법대로 데치고 찬물에 헹궈 면을 뭉치지 않게 풀어요. 샤브소고기와 육수도 미리 준비해 둬요.",
+      "육수는 냄비에서 팔팔 끓여요. 고기는 익히지 않은 채로 그릇에 얇게 펼쳐 놓아요.",
+      "그릇에 면을 담고 그 위에 고기를 올린 뒤, 끓는 육수를 부어 남은 열로 고기를 익혀요.",
+      "숙주, 고수, 라임, 춘장이 있으면 먹을 때 곁들여요. 고기를 국물에 미리 삶으면 샤브 특유의 식감이 사라져요."
     ],
     "simpleRecipeEn": [
       "Cook 150g rice noodles, rinse them, and loosen the bundle. Have the beef and broth ready.",
@@ -145,7 +145,7 @@ export const ASIAN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 17,
     "difficulty": "쉬움",
-    "description": "마라탕소스에 푸주, 중국당면, 우삼겹을 넣어 얼얼한 전골을 끓입니다. 난이도는 쉬움, 조리 시간은 약 17분입니다.",
+    "description": "마라탕소스에 푸주, 중국당면, 우삼겹을 넣어 끓이는 얼얼한 마라탕 푸주 당면이에요. 재료를 넣는 순서만 잘 지키면 국물이 자작하고 맛있게 완성돼요.",
     "descriptionEn": "Simmer tofu skin, glass noodles, and beef in mala hot-pot sauce. Difficulty: Easy, about 17 minutes.",
     "imageUrl": "/images/menus/asian-0003-spicymalatanghot.jpg",
     "caloriesApprox": 652,
@@ -169,10 +169,10 @@ export const ASIAN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "푸주와 중국당면은 미지근한 물에 따로 불리고, 우삼겹은 한입 크기로 둡니다. 마라탕소스는 개봉합니다.",
-      "냄비에 물 800ml와 마라탕소스를 넣고 중불에서 3분간 끓여 향을 냅니다.",
-      "우삼겹과 푸주를 먼저 5분간 끓인 뒤 당면을 넣고 3분만 더 끓입니다. 당면을 처음부터 넣으면 국물을 다 흡수합니다.",
-      "배추와 쪽파를 올리고, 얼얼함이 강하면 설탕 대신 육수나 물을 반 컵 더하세요."
+      "푸주와 중국당면은 미지근한 물에 따로 불리고, 우삼겹은 한입 크기로 준비해요. 마라탕소스는 미리 뜯어 둬요.",
+      "냄비에 물 800ml와 마라탕소스를 넣고 중불에서 3분간 끓여 향을 내요.",
+      "우삼겹과 푸주를 먼저 5분간 끓인 뒤 당면을 넣고 3분만 더 끓여요. 당면을 처음부터 넣으면 국물을 다 빨아들여요.",
+      "배추와 쪽파를 올리고, 얼얼한 맛이 강하면 설탕 대신 육수나 물을 반 컵 더 넣어 주세요."
     ],
     "simpleRecipeEn": [
       "Soak the tofu skin and glass noodles separately, and cut the beef.",
@@ -206,7 +206,7 @@ export const ASIAN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 11,
     "difficulty": "보통",
-    "description": "횟감생연어 180g을 쯔유와 생와사비로 간해 밥 위에 올립니다. 난이도는 보통, 조리 시간은 약 11분입니다.",
+    "description": "횟감생연어 180g을 쯔유와 생와사비에 가볍게 버무려 따뜻한 밥 위에 올리는 특제 간장 생연어 사케동이에요. 연어를 오래 재우지 않고 바로 올려 먹는 덮밥이에요.",
     "descriptionEn": "Dress 180g sushi-grade salmon with tsuyu and fresh wasabi, then serve it over rice. Difficulty: Medium, about 11 minutes.",
     "imageUrl": "/images/menus/asian-0004-freshsalmondonbu.jpg",
     "caloriesApprox": 483,
@@ -230,10 +230,10 @@ export const ASIAN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "횟감생연어 180g은 종이타월로 표면만 닦고 한입 두께로 썹니다. 쯔유와 생와사비는 차갑게 둡니다.",
-      "연어에 쯔유 1큰술과 생와사비를 아주 조금 넣어 30초만 버무립니다. 오래 재우면 살이 익어 색이 변합니다.",
-      "따뜻한 밥 위에 연어를 겹쳐 올리고, 남은 쯔유를 티스푼으로 한 바퀴만 두릅니다.",
-      "김, 깨, 쪽파를 뿌려 바로 먹습니다. 회 등급이 아니면 이 조리법은 쓰지 마세요."
+      "횟감생연어 180g은 종이타월로 겉면만 닦고 한입 두께로 썰어요. 쯔유와 생와사비는 차갑게 둬요.",
+      "연어에 쯔유 1큰술과 생와사비를 아주 조금 넣어 30초만 버무려요. 오래 재우면 살이 익어 색이 변해요.",
+      "따뜻한 밥 위에 연어를 겹쳐 올리고, 남은 쯔유를 티스푼으로 한 바퀴만 둘러요.",
+      "김, 깨, 쪽파를 뿌려 바로 먹어요. 회 등급이 아니면 이 조리법은 쓰지 마세요."
     ],
     "simpleRecipeEn": [
       "Pat 180g sushi-grade salmon dry and slice it. Keep the tsuyu and wasabi cold.",
@@ -267,7 +267,7 @@ export const ASIAN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 16,
     "difficulty": "쉬움",
-    "description": "팟타이면과 소스에 칵테일새우와 땅콩을 넣어 볶습니다. 난이도는 쉬움, 조리 시간은 약 16분입니다.",
+    "description": "팟타이면과 소스에 칵테일새우와 땅콩을 넣어 볶아내는 태국식 통새우 팟타이에요. 면이 뭉치지 않게 잘 풀어가며 볶아 고소하게 마무리해요.",
     "descriptionEn": "Stir-fry rice noodles in pad thai sauce with shrimp and peanuts. Difficulty: Easy, about 16 minutes.",
     "imageUrl": "/images/menus/asian-0005-thaishrimppadtha.jpg",
     "caloriesApprox": 544,
@@ -291,10 +291,10 @@ export const ASIAN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "팟타이면은 미지근한 물에 포장 시간만큼 불려 물기를 빼고, 칵테일새우와 땅콩, 소스는 준비합니다.",
-      "팬을 강하게 달궈 새우를 1분간 볶아 한쪽으로 밀어 둡니다.",
-      "면과 팟타이소스를 넣고 중강불에서 3분간 볶아 소스가 면에 스며들게 합니다. 면이 덩어리지면 집게로 풉니다.",
-      "땅콩을 으깨어 올리고, 라임과 숙주가 있으면 불을 끈 뒤 섞습니다."
+      "팟타이면은 미지근한 물에 포장 시간만큼 불려 물기를 빼고, 칵테일새우와 땅콩, 소스는 미리 준비해요.",
+      "팬을 강하게 달궈 새우를 1분간 볶은 뒤 한쪽으로 밀어 둬요.",
+      "면과 팟타이소스를 넣고 중강불에서 3분간 볶아 소스가 면에 배게 해요. 면이 덩어리지면 집게로 풀어요.",
+      "땅콩을 으깨어 올리고, 라임과 숙주가 있으면 불을 끈 뒤 섞어요."
     ],
     "simpleRecipeEn": [
       "Soak the rice noodles, then drain them. Have the shrimp, peanuts, and sauce ready.",
@@ -328,7 +328,7 @@ export const ASIAN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 10,
     "difficulty": "쉬움",
-    "description": "중화생면에 민찌소스와 부추를 비벼 국물 없는 마제소바를 만듭니다. 난이도는 쉬움, 조리 시간은 약 10분입니다.",
+    "description": "중화생면에 민찌소스와 부추를 듬뿍 비벼 먹는 국물 없는 나고야식 매콤 마제소바예요. 소스의 향을 살려 빠르게 비벼 먹는 비빔면이에요.",
     "descriptionEn": "Toss Chinese wheat noodles with a spicy meat sauce and garlic chives. Difficulty: Easy, about 10 minutes.",
     "imageUrl": "/images/menus/asian-0006-nagoyadrymazesob.jpg",
     "caloriesApprox": 615,
@@ -352,10 +352,10 @@ export const ASIAN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "중화생면은 끓는 물에 데쳐 물기를 빼고, 민찌소스와 부추는 준비합니다. 부추는 3cm로 썹니다.",
-      "팬에 민찌소스를 약불에서 1분간 데워 기름과 향이 살아나게 합니다.",
-      "면을 소스에 넣고 불 밖에서 빠르게 비빕니다. 국물을 붓지 않아야 마제소바의 농도가 납니다.",
-      "부추와 김가루, 날달걀 노른자가 있으면 올려 비벼 먹습니다."
+      "중화생면은 끓는 물에 데쳐 물기를 빼고, 민찌소스와 부추를 준비해요. 부추는 3cm 길이로 썰어요.",
+      "팬에 민찌소스를 약불에서 1분간 데워 기름과 향이 살아나게 해요.",
+      "면을 소스에 넣고 불을 끈 상태에서 빠르게 비벼요. 국물을 붓지 않아야 마제소바 특유의 꾸덕한 농도가 나요.",
+      "부추와 김가루, 날달걀 노른자가 있으면 올려 비벼 먹어요."
     ],
     "simpleRecipeEn": [
       "Boil the wheat noodles, drain them, and chop the garlic chives.",
@@ -389,7 +389,7 @@ export const ASIAN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 16,
     "difficulty": "보통",
-    "description": "닭다리살 200g을 버터치킨커리소스에 익히고 갈릭난과 함께 냅니다. 난이도는 보통, 조리 시간은 약 16분입니다.",
+    "description": "닭다리살 200g을 버터치킨커리소스에 푹 익혀 갈릭난과 함께 먹는 버터치킨 커리 갈릭난이에요. 부드러운 닭고기와 진한 커리 소스가 잘 어울려요.",
     "descriptionEn": "Simmer 200g chicken thighs in butter chicken sauce and serve with garlic naan. Difficulty: Medium, about 16 minutes.",
     "imageUrl": "/images/menus/asian-0007-butterchickencur.jpg",
     "caloriesApprox": 596,
@@ -413,10 +413,10 @@ export const ASIAN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "닭다리살 200g은 한입 크기로 썰고, 버터치킨커리소스와 갈릭난은 준비합니다.",
-      "팬에 닭을 중불에서 4분간 볶아 겉면이 익으면 커리소스를 붓습니다.",
-      "약불에서 6분간 끓여 고기에 소스가 배게 합니다. 소스가 튀면 뚜껑을 약간만 덮습니다.",
-      "갈릭난은 마른 팬이나 전자레인지에 데워 곁들입니다. 생크림이 있으면 마지막에 1큰술만 더하세요."
+      "닭다리살 200g은 한입 크기로 썰고, 버터치킨커리소스와 갈릭난을 준비해요.",
+      "팬에 닭을 중불에서 4분간 볶아 겉면이 익으면 커리소스를 부어요.",
+      "약불에서 6분간 끓여 고기에 소스가 배게 해요. 소스가 튀면 뚜껑을 약간만 덮어요.",
+      "갈릭난은 마른 팬이나 전자레인지에 데워 곁들여요. 생크림이 있으면 마지막에 1큰술만 더해 주세요."
     ],
     "simpleRecipeEn": [
       "Cut 200g chicken thighs and open the butter chicken sauce and garlic naan.",
@@ -450,7 +450,7 @@ export const ASIAN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 17,
     "difficulty": "쉬움",
-    "description": "우육탕면 육수에 아롱사태 150g과 청경채를 올려 우육면을 만듭니다. 난이도는 쉬움, 조리 시간은 약 17분입니다.",
+    "description": "우육탕면 육수에 아롱사태 150g과 청경채를 올려 만드는 대만식 아롱사태 우육면이에요. 고기를 국물에 오래 끓이지 않고 위에 올려 식감을 살려요.",
     "descriptionEn": "Serve beef noodle soup with 150g braised shank and bok choy. Difficulty: Easy, about 17 minutes.",
     "imageUrl": "/images/menus/asian-0001-richtonkotsuchas.jpg",
     "caloriesApprox": 567,
@@ -474,10 +474,10 @@ export const ASIAN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "우육 육수는 냄비에 데우고, 면은 따로 삶습니다. 아롱사태 150g은 결 방향으로 얇게 썹니다.",
-      "청경채는 줄기를 반으로 갈라 끓는 육수에 1분만 데칩니다.",
-      "그릇에 면을 담고 뜨거운 육수를 부은 뒤 아롱사태와 청경채를 올립니다.",
-      "짠맛은 육수를 맛본 뒤에만 소금이나 간장으로 맞춥니다. 고기를 육수에 오래 넣으면 결이 풀어지니 올리는 방식으로 내세요."
+      "우육 육수는 냄비에 데우고, 면은 따로 삶아요. 아롱사태 150g은 결 방향으로 얇게 썰어요.",
+      "청경채는 줄기를 반으로 갈라 끓는 육수에 1분만 데쳐요.",
+      "그릇에 면을 담고 뜨거운 육수를 부은 뒤 아롱사태와 청경채를 올려요.",
+      "짠맛은 육수를 맛본 뒤에만 소금이나 간장으로 맞춰요. 고기를 육수에 오래 넣으면 결이 풀어지니 위에 올리는 방식으로 내세요."
     ],
     "simpleRecipeEn": [
       "Heat the beef broth, boil the noodles separately, and slice 150g shank with the grain.",
@@ -511,7 +511,7 @@ export const ASIAN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 13,
     "difficulty": "쉬움",
-    "description": "등심돈카츠 1장을 썰어 가츠동소스와 계란으로 덮밥처럼 익힙니다. 난이도는 쉬움, 조리 시간은 약 13분입니다.",
+    "description": "등심돈카츠 1장을 썰어 가츠동소스와 계란으로 촉촉하게 익혀 올리는 도쿄 두툼 돈카츠 가츠동이에요. 튀김옷이 눅눅해지지 않게 짧게 끓이는 게 중요해요.",
     "descriptionEn": "Slice one pork loin cutlet and simmer it with katsudon sauce and egg over rice. Difficulty: Easy, about 13 minutes.",
     "imageUrl": "/images/menus/asian-0009-tokyoporkkatsudo.jpg",
     "caloriesApprox": 688,
@@ -535,10 +535,10 @@ export const ASIAN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "등심돈카츠 1장은 1cm 두께로 썰고, 가츠동소스와 계란은 준비합니다. 밥은 미리 덥혀 둡니다.",
-      "작은 팬에 가츠동소스와 물 2큰술을 넣어 끓인 뒤 돈카츠를 올립니다. 오래 끓이면 튀김옷이 죽으니 1분을 넘기지 않습니다.",
-      "계란을 풀어 가장자리부터 붓고 반숙으로 30초만 익혀 뚜껑을 덮었다가 바로 엽니다.",
-      "밥 위에 그대로 올려 쪽파를 뿌립니다."
+      "등심돈카츠 1장은 1cm 두께로 썰고, 가츠동소스와 계란을 준비해요. 밥은 미리 데워 둬요.",
+      "작은 팬에 가츠동소스와 물 2큰술을 넣어 끓인 뒤 돈카츠를 올려요. 오래 끓이면 튀김옷이 눅눅해지니 1분을 넘기지 않아요.",
+      "계란을 풀어 가장자리부터 붓고 반숙으로 30초만 익혀 뚜껑을 덮었다가 바로 열어요.",
+      "밥 위에 그대로 올려 쪽파를 뿌려요."
     ],
     "simpleRecipeEn": [
       "Slice one pork cutlet 1cm thick and warm the rice. Have the sauce and egg ready.",
@@ -572,7 +572,7 @@ export const ASIAN_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 11,
     "difficulty": "보통",
-    "description": "우삼겹 150g과 양파를 규동소스에 빠르게 졸여 밥 위에 올립니다. 난이도는 보통, 조리 시간은 약 11분입니다.",
+    "description": "우삼겹 150g과 양파를 규동소스에 빠르게 졸여 따뜻한 밥 위에 올리는 요시노야 스타일 규동이에요. 고기를 오래 끓이지 않아 부드럽게 즐길 수 있어요.",
     "descriptionEn": "Simmer 150g beef and onion in gyudon sauce and serve it over rice. Difficulty: Medium, about 11 minutes.",
     "imageUrl": "/images/menus/asian-0010-japanesebeefgyud.jpg",
     "caloriesApprox": 589,
@@ -596,10 +596,10 @@ export const ASIAN_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "우삼겹 150g은 조각을 떼고, 양파는 얇게 썹니다. 규동소스와 따뜻한 밥을 준비합니다.",
-      "팬에 양파와 물 50ml를 넣어 중불에서 2분간 볶아 숨이 죽게 합니다.",
-      "소고기와 규동소스를 넣고 중강불에서 3분간 졸입니다. 고기를 오래 끓이면 질겨집니다.",
-      "달걀을 올릴 때는 불을 끄기 직전 가운데에 떨어뜨리고, 밥 위에 붓듯이 담습니다."
+      "우삼겹 150g은 한 장씩 떼어 두고, 양파는 얇게 썰어 주세요. 규동소스와 따뜻한 밥도 미리 준비해 두세요.",
+      "팬에 양파와 물 50ml를 넣고 중불에서 2분간 볶아 숨을 죽여 주세요.",
+      "소고기와 규동소스를 넣고 중강불에서 3분간 졸여 주세요. 고기를 오래 끓이면 질겨져요.",
+      "달걀을 올릴 때는 불을 끄기 직전에 가운데에 톡 떨어뜨리고, 밥 위에 붓듯이 담아 주세요."
     ],
     "simpleRecipeEn": [
       "Separate 150g beef and slice the onion. Warm the rice and open the gyudon sauce.",

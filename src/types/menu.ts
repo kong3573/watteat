@@ -70,6 +70,8 @@ export interface MenuItem {
   ingredients: Ingredient[];
   simpleRecipe: string[];
   simpleRecipeEn: string[];
+  /** Optional per-recipe cooking tips. When omitted, the detail page uses the shared safe defaults. */
+  tips?: string[];
 
   // 미국 타겟 (Amazon / Instacart)
   usOptionName: string;

@@ -27,7 +27,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 25,
     "difficulty": "쉬움",
-    "description": "2026년 12월 24일 KBS2 신상출시 편스토랑 연말 특집 3부에서 차승원이 게스트 김설현과 함께 선보인 집밥 김치찌개입니다. 묵은지와 목살, 삼겹살을 다진 마늘 1T, 설탕 약간과 함께 볶은 뒤 김칫국물 1국자를 넣어 끓이고, 청양고추와 대파를 올려 완성합니다. 묵은지·고기·고춧가루·다시다·미원·순후추 등은 공식 레시피 카드에 별도 분량이 없어 기호에 맞게 넣습니다.",
+    "description": "2026년 12월 24일 KBS2 신상출시 편스토랑 연말 특집 3부에서 차승원이 게스트 김설현과 함께 선보인 집밥 김치찌개예요. 묵은지, 목살, 삼겹살을 다진 마늘 1T, 설탕 약간과 함께 볶은 뒤 김칫국물 1국자를 넣어 끓이고 청양고추와 대파를 올려 완성해요. 따로 분량이 없는 묵은지·고기·고춧가루·다시다·미원·순후추 등은 기호에 맞게 넣어 주세요.",
     "descriptionEn": "Home-style kimchi stew that Cha Seung-won made with guest Kim Seol-hyun on the December 24, 2026 KBS2 Fun-Staurant year-end special, part 3. Stir-fry aged kimchi, pork shoulder, and pork belly with 1T minced garlic and a pinch of sugar, simmer with 1 ladle of kimchi brine, then finish with cheongyang chili and green onion. Aged kimchi, meat, chili powder, stock powder, MSG, and pepper have no amounts on the official recipe card, so add them to taste.",
     "imageUrl": "/images/menus/tv-111-chaseungwonkimchijjigae.jpg",
     "tvFeature": {
@@ -154,11 +154,11 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "묵은지와 목살, 삼겹살을 먹기 좋은 크기로 썹니다.",
-      "냄비에 다진 마늘 1T, 설탕 약간을 넣고 식용유를 한 바퀴 두릅니다.",
-      "손질한 묵은지와 목살, 삼겹살을 넣고 볶습니다. (마늘과 설탕이 타지 않도록 계속 뒤적여 주세요!)",
-      "재료가 잠길 만큼 물을 붓고 고운 고춧가루, 매운 고춧가루, 소고기 다시다, 미원, 김칫국물 1국자, 순후추를 넣어 한소끔 끓입니다. (양념은 기호에 따라 넣어 주세요!)",
-      "송송 썬 청양고추와 대파를 넣어 완성합니다."
+      "묵은지와 목살, 삼겹살을 먹기 좋은 크기로 썰어 주세요.",
+      "냄비에 다진 마늘 1T, 설탕 약간을 넣고 식용유를 한 바퀴 둘러 주세요.",
+      "손질한 묵은지와 목살, 삼겹살을 넣고 볶아 주세요. 마늘과 설탕이 타지 않도록 계속 뒤적여 주세요!",
+      "재료가 잠길 만큼 물을 붓고 고운 고춧가루, 매운 고춧가루, 소고기 다시다, 미원, 김칫국물 1국자, 순후추를 넣어 한소끔 끓여 주세요. 양념은 기호에 따라 조절해 넣어 주세요!",
+      "송송 썬 청양고추와 대파를 넣어 마무리해요."
     ],
     "simpleRecipeEn": [
       "Cut the aged kimchi, pork shoulder, and pork belly into bite-size pieces.",
@@ -197,14 +197,14 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "쉬움",
-    "description": "2026년 12월 24일 KBS2 신상출시 편스토랑 연말 특집 3부에서 차승원이 게스트 김설현과 함께 선보인 초간단 김치볶음밥입니다. 묵은지 1/4포기와 일반 김치 1/4포기, 스팸 1통을 볶은 뒤 찬밥 3공기를 넣고, 김가루와 달걀 2개로 낸 반숙 달걀프라이를 올립니다. 식용유·굴소스·소금·고춧가루·맛소금·미원·김가루는 공식 레시피 카드에 별도 분량이 없어 기호에 맞게 넣습니다.",
+    "description": "2026년 12월 24일 KBS2 신상출시 편스토랑 연말 특집 3부에서 차승원이 게스트 김설현과 함께 선보인 초간단 김치볶음밥이에요. 묵은지 1/4포기와 일반 김치 1/4포기, 스팸 1통을 볶은 뒤 찬밥 3공기를 넣고 김가루와 달걀 2개로 만든 반숙 달걀프라이를 올려요. 식용유, 굴소스, 소금, 고춧가루, 맛소금, 미원, 김가루는 공식 레시피 카드에 따로 분량이 없으니 입맛에 맞게 넣어 주세요.",
     "descriptionEn": "Easy kimchi fried rice that Cha Seung-won made with guest Kim Seol-hyun on the December 24, 2026 KBS2 Fun-Staurant year-end special, part 3. Stir-fry 1/4 head of aged kimchi, 1/4 head of regular kimchi, and 1 can of Spam, then add 3 bowls of cold rice and finish with seaweed flakes and 2 fried eggs cooked sunny-side up. Cooking oil, oyster sauce, salt, gochugaru, seasoned salt, MSG, and seaweed flakes have no amounts on the official recipe card, so add them to taste.",
     "imageUrl": "/images/menus/tv-112-chaseungwonkimchifriedrice.jpg",
     "tvFeature": {
       "showName": "KBS2 신상출시 편스토랑",
       "broadcastDate": "2026.12.24",
       "episodeTitle": "연말 특집 3부 (차승원 집밥 마스터, 게스트 김설현)",
-      "mediaReviewSummary": "묵은지와 일반 김치를 섞고 찬밥을 데우지 않은 채 볶아 반숙 달걀을 올리는 초간단 김치볶음밥",
+      "mediaReviewSummary": "묵은지와 일반 김치를 섞고 데우지 않은 찬밥을 볶아 반숙 달걀을 올리는 초간단 김치볶음밥이에요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -316,11 +316,11 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "묵은지와 일반 김치는 먹기 좋은 크기로 썰고, 스팸은 잘게 깍둑 썹니다. (묵은지와 일반 김치를 섞으면 풍미와 식감을 살릴 수 있습니다! 한 가지 김치만 사용해도 됩니다!)",
-      "팬에 식용유를 두르고 김치, 스팸, 굴소스를 넣어 볶습니다. (김치의 수분이 날아갈 때까지 충분히 볶아 주세요!)",
-      "송송 썬 대파와 찬밥 3공기를 넣고 볶습니다. (밥을 데우지 않고 넣어야 식감이 고슬고슬해집니다!)",
-      "소금, 고춧가루, 맛소금, 미원을 넣고 골고루 볶습니다. (양념은 기호에 따라 넣어 주세요!)",
-      "김가루와 반숙 달걀프라이를 올려 완성합니다."
+      "묵은지와 일반 김치는 먹기 좋은 크기로 썰고, 스팸은 잘게 깍둑 썰어 주세요. 묵은지와 일반 김치를 섞으면 맛과 식감을 함께 살릴 수 있는데, 한 가지 김치만 써도 괜찮아요.",
+      "팬에 식용유를 두르고 김치, 스팸, 굴소스를 넣어 볶아 주세요. 김치의 물기가 날아갈 때까지 충분히 볶는 게 포인트예요.",
+      "송송 썬 대파와 찬밥 3공기를 넣고 볶아 주세요. 밥을 데우지 않고 그대로 넣어야 고슬고슬한 식감이 살아요.",
+      "소금, 고춧가루, 맛소금, 미원을 넣고 골고루 볶아 주세요. 양념은 입맛에 맞게 조절해 넣어 주세요.",
+      "김가루와 반숙 달걀프라이를 올려 맛있게 마무리해요."
     ],
     "simpleRecipeEn": [
       "Cut the aged kimchi and regular kimchi into bite-size pieces, and finely dice the Spam. (Mixing aged and regular kimchi keeps both flavor and texture. Using only one kimchi also works.)",
@@ -359,14 +359,14 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 10,
     "difficulty": "쉬움",
-    "description": "2026년 12월 17일 KBS2 신상출시 편스토랑 연말 특집 2탄에서 차승원이 1인 가구 후배 김도훈에게 전수한 계란볶음밥입니다. 대파 1/2대를 볶아 파 향을 낸 뒤 데우지 않은 즉석밥 1개와 계란 2개를 순서대로 볶아 고슬고슬하게 완성합니다. 식용유·미원·맛소금은 공식 레시피 카드에 별도 분량이 없어 기호에 맞게 간합니다.",
+    "description": "2026년 12월 17일 KBS2 신상출시 편스토랑 연말 특집 2탄에서 차승원이 1인 가구 후배 김도훈에게 알려준 계란볶음밥이에요. 대파 1/2대를 볶아 파 향을 낸 뒤 데우지 않은 즉석밥 1개와 계란 2개를 차례대로 볶아 고슬고슬하게 만들어요. 식용유, 미원, 맛소금은 공식 레시피 카드에 따로 분량이 없으니 입맛에 맞게 간해 주세요.",
     "descriptionEn": "Egg fried rice that Cha Seung-won taught solo-living junior Kim Do-hoon on the December 17, 2026 KBS2 Fun-Staurant year-end special, part 2. Stir-fry 1/2 green onion for aroma, then cook 1 unheated instant rice pack and 2 eggs in order until the grains stay separate. Cooking oil, MSG, and seasoned salt have no amounts on the official recipe card, so season to taste.",
     "imageUrl": "/images/menus/tv-109-chaseungwoneggfriedrice.jpg",
     "tvFeature": {
       "showName": "KBS2 신상출시 편스토랑",
       "broadcastDate": "2026.12.17",
       "episodeTitle": "연말 특집 2탄 (차승원 1인 가구 집밥)",
-      "mediaReviewSummary": "데우지 않은 즉석밥과 파기름·계란물로 고슬고슬하게 완성하는 초간단 1인 가구 집밥",
+      "mediaReviewSummary": "데우지 않은 즉석밥과 파기름, 계란물로 고슬고슬하게 만드는 초간단 1인 가구 집밥이에요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -422,12 +422,12 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "대파 1/2대는 송송 썰어 준비합니다.",
-      "팬에 식용유를 두르고 대파를 넣어 파 향이 올라올 때까지 볶습니다.",
-      "볼에 계란 2개를 깨 넣고 골고루 저어 계란물을 만듭니다.",
-      "파 향이 올라오면 데우지 않은 즉석밥 1개를 그대로 넣고 볶습니다. (밥을 데우지 않고 넣어야 식감이 고슬고슬해집니다.)",
-      "밥이 어느 정도 볶아지면 계란물을 붓고 밥알에 고루 입혀지도록 볶습니다.",
-      "미원과 맛소금을 기호에 맞게 넣고 한 번 더 볶아 완성합니다."
+      "대파 1/2대는 송송 썰어 준비해요.",
+      "팬에 식용유를 두르고 대파를 넣어 파 향이 올라올 때까지 볶아 주세요.",
+      "볼에 계란 2개를 깨 넣고 골고루 저어 계란물을 만들어요.",
+      "파 향이 올라오면 데우지 않은 즉석밥 1개를 그대로 넣고 볶아 주세요. 밥을 데우지 않고 넣어야 고슬고슬해져요.",
+      "밥이 어느 정도 볶아지면 계란물을 붓고 밥알에 고루 입혀지도록 볶아 주세요.",
+      "미원과 맛소금을 입맛에 맞게 넣고 한 번 더 볶아 마무리해요."
     ],
     "simpleRecipeEn": [
       "Slice 1/2 green onion.",
@@ -467,14 +467,14 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 25,
     "difficulty": "보통",
-    "description": "2026년 12월 17일 KBS2 신상출시 편스토랑 연말 특집 2탄에서 차승원이 선보인 국민함박입니다. 다진 소고기 500g과 다진 돼지고기 500g에 양파 1.5개, 계란 1개, 빵가루를 섞어 반죽한 뒤 마가린을 두른 팬에서 뚜껑을 덮고 노릇하게 굽습니다. 위생 비닐로 소분해 냉동 보관하기 좋으며, 빵가루·후추·소금·마가린은 공식 분량이 없어 기호에 맞게 조절합니다.",
+    "description": "2026년 12월 17일 KBS2 신상출시 편스토랑 연말 특집 2탄에서 차승원이 선보인 국민함박이에요. 다진 소고기 500g과 다진 돼지고기 500g에 양파 1.5개, 계란 1개, 빵가루를 섞어 반죽한 뒤 마가린을 두른 팬에 뚜껑을 덮고 노릇하게 구워요. 위생 비닐에 하나씩 나눠 담아 냉동 보관하기도 좋고, 빵가루·후추·소금·마가린은 공식 분량이 없으니 입맛에 맞게 맞춰 주세요.",
     "descriptionEn": "Homemade hamburg steak that Cha Seung-won made on the December 17, 2026 KBS2 Fun-Staurant year-end special, part 2. Mix 500g minced beef and 500g minced pork with 1.5 onions, 1 egg, and breadcrumbs, then brown the patties covered in a margarine-greased pan. Portion extras in food-safe bags for the freezer. Breadcrumbs, pepper, salt, and margarine have no official amounts, so adjust to taste.",
     "imageUrl": "/images/menus/tv-110-chaseungwonhamburg.jpg",
     "tvFeature": {
       "showName": "KBS2 신상출시 편스토랑",
       "broadcastDate": "2026.12.17",
       "episodeTitle": "연말 특집 2탄 (차승원 1인 가구 집밥)",
-      "mediaReviewSummary": "소고기·돼지고기 반반에 빵가루로 부드러움을 살리고 마가린에 뚜껑 덮어 굽는 집밥 함박",
+      "mediaReviewSummary": "소고기와 돼지고기를 반반 섞고 빵가루로 부드러움을 살린 뒤 마가린에 뚜껑을 덮어 굽는 집밥 함박이에요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -546,10 +546,10 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "양파 1.5개는 곱게 다집니다.",
-      "볼에 다진 소고기 500g, 다진 돼지고기 500g, 계란 1개, 다진 양파, 후추, 소금, 빵가루를 넣고 골고루 치대 반죽합니다. (빵가루를 넣으면 식감이 더 부드러워집니다.)",
-      "반죽을 주먹 크기만큼 떼어 동그랗고 납작하게 빚습니다. 골고루 익도록 두께를 균일하게 맞추고, 남는 패티는 위생 비닐로 하나씩 소분해 냉동 보관합니다.",
-      "달군 팬에 마가린을 두른 뒤 함박 패티를 올리고 뚜껑을 덮어 앞뒤로 노릇하게 구워 완성합니다."
+      "양파 1.5개는 곱게 다져 주세요.",
+      "볼에 다진 소고기 500g, 다진 돼지고기 500g, 계란 1개, 다진 양파, 후추, 소금, 빵가루를 넣고 골고루 치대며 반죽해요. 빵가루를 넣으면 식감이 한결 부드러워져요.",
+      "반죽을 주먹 크기만큼 떼어 동그랗고 납작하게 빚어 주세요. 속까지 골고루 익도록 두께를 고르게 맞추고, 남은 패티는 위생 비닐로 하나씩 나눠 담아 냉동 보관하면 돼요.",
+      "달군 팬에 마가린을 두른 뒤 함박 패티를 올리고 뚜껑을 덮어 앞뒤로 노릇하게 구워 마무리해요."
     ],
     "simpleRecipeEn": [
       "Finely mince 1.5 onions.",
@@ -587,14 +587,14 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 25,
     "difficulty": "쉬움",
-    "description": "2026년 12월 13일 MBN 알토란 623회 「상상 초월 별미 열전」에서 가수 이루네가 선보인 양배추된장국입니다. 멸치육수 1.5L에 된장 3큰술과 고추장 1큰술을 풀고, 양배추 250g을 먼저 끓여 단맛을 낸 뒤 양파와 애호박을 올립니다. 참치액젓은 공식 분량이 없어 기호에 맞게 간합니다.",
+    "description": "2026년 12월 13일 MBN 알토란 623회 「상상 초월 별미 열전」에서 가수 이루네가 선보인 양배추된장국이에요. 멸치육수 1.5L에 된장 3큰술과 고추장 1큰술을 풀고 양배추 250g을 먼저 끓여 단맛을 낸 뒤 양파와 애호박을 넣어요. 참치액젓은 공식 분량이 없으니 입맛에 맞게 간해 주세요.",
     "descriptionEn": "Cabbage doenjang soup from singer Irune on MBN Altoran episode 623, aired December 13, 2026. Doenjang and gochujang season 1.5L of anchovy broth, and the cabbage goes in first for sweetness. Tuna fish sauce is added to taste.",
     "imageUrl": "/images/menus/tv-108-cabbagedoenjangsoup.jpg",
     "tvFeature": {
       "showName": "MBN 알토란",
       "broadcastDate": "2026.12.13",
       "episodeTitle": "623회 상상 초월 별미 열전",
-      "mediaReviewSummary": "된장과 고추장을 배합하고, 양배추를 먼저 끓여 단맛을 낸 국",
+      "mediaReviewSummary": "된장과 고추장을 함께 풀고 양배추를 먼저 끓여 단맛을 낸 국이에요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -690,10 +690,10 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "양배추 250g과 양파 100g은 한입 크기로 나눕니다. 애호박은 1개를 준비해 두고 그중 반 개 정도만 반달 모양으로 썰며, 대파 1/2대와 청양고추 2개, 홍고추 1개는 어슷하게 썹니다.",
-      "멸치육수 1.5L에 된장 3큰술과 고추장 1큰술을 풀어 골고루 섞은 다음, 양배추만 먼저 넣고 끓입니다. 양배추를 먼저 익혀야 단맛이 국물로 우러납니다.",
-      "국이 끓으면 양파와 반달로 썬 애호박을 넣고 3분 더 끓입니다.",
-      "참치액젓은 공식 분량이 없으므로 기호에 맞게 간을 맞춥니다. 다진 마늘 1큰술과 어슷 썬 대파, 청양고추, 홍고추를 넣고 한소끔 끓여 불을 끕니다."
+      "양배추 250g과 양파 100g은 한입 크기로 썰어 주세요. 애호박은 1개를 준비해 반 개 정도만 반달 모양으로 썰고, 대파 1/2대, 청양고추 2개, 홍고추 1개는 어슷하게 썰어요.",
+      "멸치육수 1.5L에 된장 3큰술과 고추장 1큰술을 풀어 골고루 섞은 다음 양배추만 먼저 넣고 끓여 주세요. 양배추를 먼저 익혀야 단맛이 국물에 잘 우러나요.",
+      "국이 끓으면 양파와 반달 모양으로 썬 애호박을 넣고 3분 더 끓여 주세요.",
+      "참치액젓은 따로 정해진 분량이 없으니 입맛에 맞게 간을 맞춰 주세요. 다진 마늘 1큰술과 어슷 썬 대파, 청양고추, 홍고추를 넣고 한소끔 끓인 뒤 불을 꺼요."
     ],
     "simpleRecipeEn": [
       "Cut 250g cabbage and 100g onion into bite-size pieces. From 1 zucchini, slice about half into half-moons, and bias-cut 1/2 scallion, 2 green chilies, and 1 red chili.",
@@ -730,7 +730,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 25,
     "difficulty": "보통",
-    "description": "2026년 11월 12일 KBS2 신상출시 편스토랑 345회에서 이연복 셰프가 만든 사천 짜장라면입니다. 짜장라면 면 2개에 분말스프 3개를 풀고, 돼지고기 200g과 양파 400g을 볶은 뒤 고춧가루와 식용유를 1:2로 섞어 다진 대파와 함께 전자레인지에 3분 돌린 고추기름 2큰술을 넣습니다. 오이채를 고명으로 올립니다.",
+    "description": "2026년 11월 12일 KBS2 신상출시 편스토랑 345회에서 이연복 셰프가 만든 사천 짜장라면이에요. 짜장라면 면 2개에 분말스프 3개를 쓰고, 돼지고기 200g과 양파 400g을 볶은 뒤 전자레인지에 3분 돌린 고추기름 2큰술을 더해 매콤하게 끓여요. 아삭한 오이채를 올려 마무리해요.",
     "descriptionEn": "Lee Yeon-bok’s Sichuan black-bean ramen from KBS2 Pyeonstorang episode 345 on November 12, 2026, finished with microwave chili oil and cucumber.",
     "imageUrl": "/images/menus/tv-101-sichuanjjajangramen.jpg",
     "caloriesApprox": 780,
@@ -738,7 +738,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "KBS2 신상출시 편스토랑",
       "broadcastDate": "2026.11.12",
       "episodeTitle": "345회 이연복 사천 짜장라면",
-      "mediaReviewSummary": "스프를 3개 써 진하게 만들고, 전자레인지 고추기름과 오이채로 사천 풍미를 낸 라면",
+      "mediaReviewSummary": "스프를 3개 넣어 진하게 만들고 전자레인지 고추기름과 오이채로 사천 풍미를 낸 라면이에요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -810,11 +810,11 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "양파 400g은 채 썰고 돼지고기 200g은 한입 크기로 썹니다. 오이는 채 썰어 소금 한 꼬집에 5분 두었다가 물기를 짭니다.",
-      "고춧가루와 식용유를 1:2로 섞고 다진 대파를 넣은 뒤 전자레인지에 3분 돌려 고추기름을 만듭니다. 이 중 2큰술만 사용합니다.",
-      "달군 팬에 돼지고기와 양파를 함께 볶아 양파가 투명해지면 짜장라면 분말스프 3개를 넣고 30초만 더 볶아 양념 베이스를 만듭니다.",
-      "조리수에 면 2개를 넣고 스프 베이스와 고추기름 2큰술을 넣어 면이 숨이 죽지 않을 때까지만 끓입니다.",
-      "그릇에 담고 물기 뺀 오이채를 올립니다. 2026년 11월 12일 편스토랑 345회 이연복 셰프의 사천 짜장라면은 오이채의 아삭함이 매운 기름을 잡아 줍니다."
+      "양파 400g은 채 썰고 돼지고기 200g은 한입 크기로 썰어요. 오이는 채 썰어 소금 한 꼬집에 5분 두었다가 물기를 꼭 짜 주세요.",
+      "고춧가루와 식용유를 1:2 비율로 섞고 다진 대파를 넣은 뒤 전자레인지에 3분 돌려 고추기름을 만들어요. 이 중 2큰술만 사용할게요.",
+      "달군 팬에 돼지고기와 양파를 함께 볶다가 양파가 투명해지면 짜장라면 분말스프 3개를 넣고 30초만 더 볶아 양념을 만들어요.",
+      "물에 면 2개를 넣고 볶아 둔 양념과 고추기름 2큰술을 넣어 면이 퍼지지 않을 때까지만 끓여 주세요.",
+      "그릇에 담고 물기 뺀 오이채를 올려 마무리해요. 아삭한 오이채가 매운 기름 맛을 깔끔하게 잡아 줘요."
     ],
     "simpleRecipeEn": [
       "Slice 400g onion and 200g pork. Salt julienned cucumber for 5 minutes and squeeze it dry.",
@@ -851,7 +851,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 45,
     "difficulty": "도전",
-    "description": "2026년 11월 19일 KBS2 신상출시 편스토랑 346회에서 지승현이 선보인 호랑이치킨입니다. 닭을 170도에서 8분 튀긴 뒤 10분 쉬었다가 180도에서 5분 더 튀기고, 간장·물엿 소스를 바른 다음 콘푸레이크에 갈릭버터와 황치즈 시즈닝을 섞은 후레이크로 코팅합니다.",
+    "description": "2026년 11월 19일 KBS2 신상출시 편스토랑 346회에서 지승현이 선보인 호랑이치킨이에요. 닭고기를 170도에서 8분 튀긴 뒤 10분 식혔다가 180도에서 5분 더 튀겨 바삭함을 살려요. 여기에 간장과 물엿 소스를 바르고 갈릭버터·황치즈 시즈닝을 섞은 콘푸레이크를 골고루 입혀 완성해요.",
     "descriptionEn": "Ji Seung-hyun’s twice-fried tiger chicken from KBS2 Pyeonstorang episode 346 on November 19, 2026, coated in seasoned cornflakes.",
     "imageUrl": "/images/menus/tv-102-tigerchicken.jpg",
     "caloriesApprox": 890,
@@ -859,7 +859,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "KBS2 신상출시 편스토랑",
       "broadcastDate": "2026.11.19",
       "episodeTitle": "346회 지승현 호랑이치킨",
-      "mediaReviewSummary": "두 번 튀긴 닭에 간장·물엿을 바르고 갈릭버터·황치즈 콘푸레이크로 입힌 치킨",
+      "mediaReviewSummary": "두 번 튀긴 닭에 간장과 물엿을 바르고 갈릭버터, 황치즈 콘푸레이크를 입힌 치킨이에요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -923,11 +923,11 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "닭 1kg은 물기를 완전히 빼고 소금, 후추를 한 뒤 튀김가루 옷을 입혀 10분간 두어 옷이 마르지 않게 합니다.",
-      "기름을 170도로 맞추고 닭을 8분간 튀깁니다. 건져 채반에서 10분간 쉬게 해 속열이 고르게 퍼지게 합니다.",
-      "기름을 180도로 올려 5분간 한 번 더 튀겨 껍질을 바삭하게 만듭니다.",
-      "간장 2큰술과 물엿 2큰술을 약불에서 30초 녹여 튀긴 닭에 바릅니다. 소스가 흥건하면 후레이크가 축축해지니 겉면만 적십니다.",
-      "콘푸레이크 2컵을 부숴 갈릭버터 시즈닝, 황치즈 시즈닝과 섞고 닭을 바로 굴립니다. 2026년 11월 19일 편스토랑 346회 지승현의 호랑이치킨은 두 번째 튀김 직후 코팅해야 붙습니다."
+      "닭 1kg은 물기를 완전히 뺀 뒤 소금과 후추로 간하고 튀김가루를 입혀 10분간 두어 가루가 마르지 않게 해요.",
+      "기름을 170도로 맞추고 닭을 8분간 튀겨 주세요. 건져 채반에서 10분간 두면 속까지 열이 고르게 퍼져요.",
+      "기름을 180도로 올려 5분간 한 번 더 튀겨 껍질을 바삭하게 만들어요.",
+      "간장 2큰술과 물엿 2큰술을 약불에서 30초 녹인 뒤 튀긴 닭에 발라 주세요. 소스가 너무 많으면 콘푸레이크가 눅눅해지니 겉면만 살짝 적셔 주세요.",
+      "콘푸레이크 2컵을 부숴 갈릭버터 시즈닝, 황치즈 시즈닝과 섞고 닭을 바로 굴려 묻혀요. 두 번째 튀김 직후에 바로 묻혀야 잘 붙어요."
     ],
     "simpleRecipeEn": [
       "Dry 1kg chicken, season it, and coat it in frying mix.",
@@ -963,7 +963,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 20,
     "difficulty": "보통",
-    "description": "2026년 11월 19일 KBS2 신상출시 편스토랑 346회 지승현의 갑오징어숯불구이입니다. 갑오징어를 15초만 데친 뒤 땅콩버터 4큰술과 오징어짬뽕 라면수프 2봉으로 버무려 숯불이나 팬에 굽습니다.",
+    "description": "2026년 11월 19일 KBS2 신상출시 편스토랑 346회에서 지승현이 선보인 갑오징어숯불구이에요. 갑오징어 1마리를 15초만 데친 뒤 땅콩버터 4큰술과 오징어짬뽕 라면수프 2봉을 섞어 발라 숯불이나 팬에 구워요.",
     "descriptionEn": "Ji Seung-hyun’s cuttlefish from Pyeonstorang episode 346 on November 19, 2026, blanched 15 seconds and grilled with peanut butter and jjamppong soup powder.",
     "imageUrl": "/images/menus/tv-103-cuttlefishgrill.jpg",
     "caloriesApprox": 420,
@@ -971,7 +971,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "KBS2 신상출시 편스토랑",
       "broadcastDate": "2026.11.19",
       "episodeTitle": "346회 지승현 갑오징어숯불구이",
-      "mediaReviewSummary": "15초 데친 갑오징어에 땅콩버터와 짬뽕 스프를 발라 구운 안주",
+      "mediaReviewSummary": "15초 데친 갑오징어에 땅콩버터와 짬뽕 스프를 발라 구운 안주예요.",
       "deliveryType": "standard",
       "hasProductMatch": true
     },
@@ -1003,11 +1003,11 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "갑오징어는 내장과 뼈를 제거하고 몸통에 격자 칼집을 넣습니다. 칼집이 깊으면 구울 때 부서지니 살 두께의 절반만 냅니다.",
-      "끓는 물에 15초만 데친 뒤 바로 건져 물기를 닦습니다. 1분을 넘기면 고무처럼 질겨집니다.",
-      "땅콩버터 4큰술과 오징어짬뽕 라면수프 2봉을 섞어 오징어 안쪽에 고루 바릅니다.",
-      "숯불이 있으면 석쇠에, 없으면 달군 팬에 중강불로 앞뒤로 1분씩 굽습니다. 타르처럼 눌기 전에 뒤집습니다.",
-      "한입 크기로 잘라 그대로 냅니다. 2026년 11월 19일 편스토랑 346회 지승현 레시피는 데침 15초와 스프 2봉이 기준입니다."
+      "갑오징어는 내장과 뼈를 제거하고 몸통에 격자 모양으로 칼집을 넣어 주세요. 칼집이 너무 깊으면 구울 때 부서지니 살 두께의 절반만 내는 게 좋아요.",
+      "끓는 물에 15초만 살짝 데친 뒤 바로 건져 물기를 닦아 주세요. 1분을 넘기면 고무처럼 질겨지니 시간을 꼭 지켜 주세요.",
+      "땅콩버터 4큰술과 오징어짬뽕 라면수프 2봉을 섞어 오징어 안쪽에 골고루 발라 주세요.",
+      "숯불이 있으면 석쇠에, 없으면 달군 팬에 올려 중강불에서 앞뒤로 1분씩 구워요. 까맣게 눌어붙기 전에 뒤집어 주세요.",
+      "한입 크기로 잘라 그대로 접시에 담아내면 완성이에요."
     ],
     "simpleRecipeEn": [
       "Clean the cuttlefish and score the body lightly.",
@@ -1043,7 +1043,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 70,
     "difficulty": "보통",
-    "description": "2026년 11월 19일 KBS2 신상출시 편스토랑 346회에서 도경완이 만든 이북식 찜닭입니다. 통닭다리에 참기름, 진간장, 올리고당을 섞은 유장을 발라 약 50분 찌고, 연겨자 양념장을 곁들인 뒤 남은 육수에 칼국수를 말아 냅니다.",
+    "description": "2026년 11월 19일 KBS2 신상출시 편스토랑 346회에서 도경완이 만든 이북식 찜닭이에요. 통닭다리 2개에 참기름, 진간장, 올리고당을 섞은 유장을 발라 약 50분간 찌고 연겨자 양념장을 곁들여요. 남은 육수에 칼국수 면 1인분을 넣어 끓이면 한 상이 든든하게 완성돼요.",
     "descriptionEn": "Do Kyung-wan’s northern-style chicken from Pyeonstorang episode 346 on November 19, 2026, steamed about 50 minutes and served with mustard sauce and kalguksu.",
     "imageUrl": "/images/menus/tv-104-northjjimdak.jpg",
     "caloriesApprox": 640,
@@ -1051,7 +1051,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "KBS2 신상출시 편스토랑",
       "broadcastDate": "2026.11.19",
       "episodeTitle": "346회 도경완 이북식 찜닭",
-      "mediaReviewSummary": "유장을 바른 통닭다리를 50분 찌고 연겨자장과 칼국수 육수로 마무리한 찜닭",
+      "mediaReviewSummary": "유장을 바른 통닭다리를 50분 찌고 연겨자장과 칼국수 육수로 마무리한 찜닭이에요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -1107,11 +1107,11 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "통닭다리 2개는 여분의 기름을 다듬고 물기를 닦습니다. 참기름 1큰술, 진간장 2큰술, 올리고당 1큰술을 섞어 유장을 만듭니다.",
-      "닭 껍질과 살 사이에 유장을 바르고 겉면에도 한 번 더 발라 10분간 둡니다.",
-      "찜기나 깊은 냄비에 물 400ml를 붓고 닭이 물에 잠기지 않게 올려 뚜껑을 덮습니다. 중약불에서 약 50분간 찌고, 중간에 한 번 유장을 덧바릅니다.",
-      "연겨자 1작은술은 식초 1작은술, 설탕 약간과 개어 곁들임 양념장을 만듭니다.",
-      "찜기에 남은 육수의 기름을 걷고 칼국수 면을 넣어 4분간 끓입니다. 2026년 11월 19일 편스토랑 346회 도경완의 이북식 찜닭은 닭과 국수 면을 한상에 내는 구성입니다."
+      "통닭다리 2개는 기름을 적당히 다듬고 물기를 닦아 주세요. 참기름 1큰술, 진간장 2큰술, 올리고당 1큰술을 섞어 유장을 만들어요.",
+      "닭 껍질과 살 사이에 유장을 바르고 겉면에도 한 번 더 발라 10분간 두세요.",
+      "찜기나 깊은 냄비에 물 400ml를 붓고 닭이 물에 잠기지 않게 올린 뒤 뚜껑을 덮어요. 중약불에서 약 50분간 찌면서 중간에 유장을 한 번 덧발라 주세요.",
+      "연겨자 1작은술은 식초 1작은술, 설탕 약간과 함께 개어 곁들일 양념장을 만들어요.",
+      "찜기에 남은 육수의 기름을 걷어 내고 칼국수 면을 넣어 4분간 끓여요. 닭과 칼국수를 함께 차려내면 완성이에요."
     ],
     "simpleRecipeEn": [
       "Trim two chicken leg quarters. Mix 1 tbsp sesame oil, 2 tbsp soy sauce, and 1 tbsp syrup.",
@@ -1147,7 +1147,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 40,
     "difficulty": "보통",
-    "description": "2026년 11월 26일 KBS2 신상출시 편스토랑 347회에서 야노시호가 만든 쌀누룩치킨카레입니다. 일주일 발효한 쌀누룩소금과 쌀누룩간장으로 닭을 밑간하고, 그 감칠맛 위에 카레를 올려 깊은 치킨카레를 만듭니다.",
+    "description": "일주일 발효한 쌀누룩소금과 쌀누룩간장으로 닭다리살을 밑간해 끓이는 야노시호의 쌀누룩치킨카레예요. 2026년 11월 26일 KBS2 신상출시 편스토랑 347회에 나온 레시피로, 발효 양념의 감칠맛 위에 카레 향을 더해 깊게 끓여 내요.",
     "descriptionEn": "Yano Shiho’s chicken curry from Pyeonstorang episode 347 on November 26, 2026, seasoned with week-fermented rice-koji salt and soy sauce.",
     "imageUrl": "/images/menus/tv-105-kojichickencurry.jpg",
     "caloriesApprox": 720,
@@ -1155,7 +1155,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "KBS2 신상출시 편스토랑",
       "broadcastDate": "2026.11.26",
       "episodeTitle": "347회 야노시호 쌀누룩치킨카레",
-      "mediaReviewSummary": "일주일 발효한 쌀누룩소금·간장으로 감칠맛을 낸 치킨카레",
+      "mediaReviewSummary": "일주일 발효한 쌀누룩소금과 간장으로 감칠맛을 낸 치킨카레",
       "deliveryType": "standard",
       "hasProductMatch": true
     },
@@ -1211,11 +1211,11 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "닭다리살 400g은 한입 크기로 썰어 일주일 발효한 쌀누룩소금 1작은술과 쌀누룩간장 1큰술에 15분간 재웁니다. 발효가 덜 된 제품이면 짠맛이 약하니 간을 나중에 다시 봅니다.",
-      "양파 1개와 감자 1개는 큼직하게 썹니다. 냄비에 식용유를 두르고 양파를 중불에서 8분간 볶아 가장자리가 갈색이 되게 합니다.",
-      "닭을 넣어 겉면을 익힌 뒤 카레가루 2큰술을 뿌려 1분간 볶아 향을 입힙니다.",
-      "물 500ml와 감자를 넣고 약불에서 15분간 끓여 감자가 포슬해지고 소스가 걸쭉해지면 완성입니다.",
-      "밥과 함께 냅니다. 2026년 11월 26일 편스토랑 347회 야노시호의 쌀누룩치킨카레는 카레 가루보다 발효 소금과 간장의 감칠맛이 먼저입니다."
+      "닭다리살 400g은 한입 크기로 썰어 일주일 발효한 쌀누룩소금 1작은술과 쌀누룩간장 1큰술에 15분간 재워 주세요. 발효가 덜 된 제품이면 짠맛이 약하니까 나중에 간을 다시 봐 주세요.",
+      "양파 1개와 감자 1개는 큼직하게 썰어 주세요. 냄비에 식용유를 두르고 양파를 중불에서 8분간 볶아 가장자리가 갈색이 되게 해 주세요.",
+      "닭고기를 넣어 겉면을 익힌 뒤, 카레가루 2큰술을 뿌려 1분간 볶아 향을 입혀 주세요.",
+      "물 500ml와 감자를 넣고 약불에서 15분간 끓여 감자가 포슬해지고 소스가 걸쭉해지면 완성이에요.",
+      "밥과 함께 담아내세요. 카레가루보다 발효 소금과 간장의 감칠맛이 먼저 느껴지는 치킨카레예요."
     ],
     "simpleRecipeEn": [
       "Cut 400g chicken thigh and marinate it 15 minutes in week-fermented rice-koji salt and soy sauce.",
@@ -1251,7 +1251,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "쉬움",
-    "description": "2026년 11월 26일 KBS2 신상출시 편스토랑 347회에서 황윤성이 보여 준 청주식 간장삼겹살입니다. 굴간장과 물을 2:8로 섞고 올리고당을 넣은 양념에 생삼겹살을 잠깐 담갔다가 중불에서 굽는 짧은 레시피입니다.",
+    "description": "굴간장과 물을 2:8로 섞고 올리고당을 더한 양념에 생삼겹살을 잠깐 담갔다 중불에서 굽는 황윤성의 청주식 간장삼겹살이에요. 2026년 11월 26일 KBS2 신상출시 편스토랑 347회에 소개된 레시피예요.",
     "descriptionEn": "Hwang Yun-seong’s Cheongju soy pork belly from Pyeonstorang episode 347 on November 26, 2026: a quick dip in oyster soy sauce, water, and syrup before a medium-heat sear.",
     "imageUrl": "/images/menus/tv-106-soybellygrill.jpg",
     "caloriesApprox": 680,
@@ -1299,11 +1299,11 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "굴간장 2큰술과 물 8큰술을 섞어 2:8 비율을 맞추고, 올리고당 1큰술을 넣어 양념장을 만듭니다.",
-      "생삼겹살 400g은 키친타월로 물기만 닦아 양념장에 앞뒤로 1분씩만 담급니다. 10분 이상 재우면 소금기가 고기 안까지 들어가 굽기 전에 간이 셉니다.",
-      "팬을 중간 불로 달궈 고기를 겹치지 않게 올립니다. 강불은 올리고당이 바로 타니 중불을 유지합니다.",
-      "앞면이 노릇해지면 뒤집고, 젓가락으로 누르지 않은 채 속까지 익힙니다. 두께가 두꺼우면 뚜껑을 30초만 덮습니다.",
-      "겉면의 양념이 번들거리면 바로 건져 썰어 냅니다. 2026년 11월 26일 편스토랑 347회 황윤성의 청주식 간장삼겹살은 재우는 시간보다 중불 굽기가 중요합니다."
+      "굴간장 2큰술과 물 8큰술을 2:8 비율로 섞고, 올리고당 1큰술을 넣어 양념장을 만들어 주세요.",
+      "생삼겹살 400g은 키친타월로 물기만 닦은 뒤 양념장에 앞뒤로 1분씩만 담가 주세요. 10분 이상 재우면 짠맛이 고기 안까지 배어 굽기 전에 간이 세져요.",
+      "팬을 중불로 달궈 고기가 겹치지 않게 올려 주세요. 센 불에서는 올리고당이 바로 타니까 중불을 유지해 주세요.",
+      "앞면이 노릇해지면 뒤집고, 젓가락으로 누르지 않은 채 속까지 익혀 주세요. 고기가 두꺼우면 뚜껑을 30초만 덮어 주세요.",
+      "겉면 양념이 번들거리면 바로 건져 썰어 내세요. 오래 재우는 것보다 중불에서 굽는 게 포인트예요."
     ],
     "simpleRecipeEn": [
       "Mix oyster soy sauce and water 2:8 and stir in 1 tbsp syrup.",
@@ -1339,7 +1339,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 30,
     "difficulty": "쉬움",
-    "description": "2026년 11월 14일 MBC 전지적 참견 시점 424회에서 이영자가 담근 고추냉이 잎 김치입니다. 찹쌀풀 대신 쌀누룩 요구르트를 쓰고, 꽃게액젓은 1:1로 맞추며, 고춧가루·생강청·매실청을 1:1:1로 섞습니다. 생밤 채를 넣고 소금에 오래 절이지 않은 생잎에 바로 버무립니다.",
+    "description": "2026년 11월 14일 MBC 전지적 참견 시점 424회에서 이영자가 담근 고추냉이 잎 김치예요. 찹쌀풀 대신 쌀누룩 요구르트를 쓰고, 꽃게액젓과 고춧가루, 생강청, 매실청, 생밤 채를 섞어 생잎에 바로 버무려요.",
     "descriptionEn": "Lee Young-ja’s wasabi-leaf kimchi from MBC Omniscient Interfering View episode 424 on November 14, 2026, dressed with rice-koji yogurt and tossed without a long salt brine.",
     "imageUrl": "/images/menus/tv-107-wasabileafkimchi.jpg",
     "caloriesApprox": 90,
@@ -1411,11 +1411,11 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "고추냉이 잎 200g은 시든 잎만 떼고 찬물에 흔들어 씻은 뒤 채반에서 물기를 뺍니다. 소금물에 오래 절이지 않습니다.",
-      "꽃게액젓은 잎 무게나 양념 기준으로 1:1이 되도록 2큰술을 계량합니다. 액젓을 미리 끓이지 않고 생것으로 씁니다.",
-      "고춧가루, 생강청, 매실청을 1:1:1로 각각 1큰술씩 섞고 쌀누룩 요구르트 3큰술을 넣어 찹쌀풀 대신 걸쭉한 양념을 만듭니다.",
-      "생밤 4알은 껍질을 벗겨 채 썰어 양념에 넣습니다. 밤을 다지면 아삭함이 사라지니 채 모양을 유지합니다.",
-      "물기 뺀 생잎에 양념을 켜켜이 바르듯 버무려 실온에 2시간만 두었다가 냉장합니다. 2026년 11월 14일 전지적 참견 시점 424회 이영자 김치는 오래 절이지 않은 잎의 매운 향을 남기는 담금입니다."
+      "고추냉이 잎 200g은 시든 잎만 떼어 내고 찬물에 흔들어 씻은 뒤 채반에서 물기를 빼 주세요. 소금물에 오래 절이지 않아요.",
+      "꽃게액젓은 잎 무게나 양념 기준으로 1:1이 되도록 2큰술 계량해 주세요. 액젓은 끓이지 않고 생것 그대로 써요.",
+      "고춧가루, 생강청, 매실청을 1:1:1 비율로 각각 1큰술씩 섞고, 쌀누룩 요구르트 3큰술을 넣어 찹쌀풀 대신 걸쭉한 양념을 만들어 주세요.",
+      "생밤 4알은 껍질을 벗겨 채 썰어 양념에 넣어 주세요. 밤을 다지면 아삭한 식감이 사라지니까 채 모양을 살려 주세요.",
+      "물기를 뺀 생잎에 양념을 켜켜이 바르듯 버무려 실온에 2시간만 두었다가 냉장 보관하세요. 오래 절이지 않아 고추냉이 잎 특유의 매운 향이 그대로 남아요."
     ],
     "simpleRecipeEn": [
       "Rinse 200g wasabi leaves and drain them. Do not salt them for a long brine.",
@@ -1450,7 +1450,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 10,
     "difficulty": "쉬움",
-    "description": "넷플릭스 흑백요리사 화제의 1위 메뉴! 맛밤과 크림치즈, 다이제와 그래놀라로 15분 만에 완성하는 나폴리 맛피아 권성준 셰프의 시그니처 밤 티라미수.",
+    "description": "맛밤과 마스카포네 크림치즈, 다이제와 그래놀라로 만드는 나폴리 맛피아 권성준 셰프의 밤 티라미수예요. 넷플릭스 흑백요리사에서 화제를 모은 편의점 미션 1위 메뉴를 집에서 간편하게 따라 만들어 보세요.",
     "descriptionEn": "Featured on Netflix Culinary Class Wars, Napoli Matfia's viral 1st place Chestnut Tiramisu recreated with sweet chestnuts, mascarpone cream, and crunchy granola.",
     "imageUrl": "/images/menus/tv-001-chestnuttiramisu.jpg",
     "caloriesApprox": 420,
@@ -1498,9 +1498,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "맛밤을 우유와 함께 믹서에 곱게 갈아 진한 밤 퓨레를 만든 뒤, 부드러운 마스카포네 크림치즈와 생크림에 섞어 밤 생크림을 만듭니다.",
-      "디저트 볼 바닥에 부순 다이제와 그래놀라를 깔고 에스프레소 커피 시럽을 촉촉하게 적신 후 밤 크림을 도톰하게 올립니다.",
-      "냉동실에 20분간 살짝 굳힌 뒤 쌉싸름한 코코아 파우더를 듬뿍 뿌리고 통맛밤 조각과 초콜릿을 얹어 완성합니다."
+      "맛밤을 우유와 함께 믹서에 곱게 갈아 진한 밤 퓌레를 만든 뒤, 부드러운 마스카포네 크림치즈와 생크림에 섞어 밤 생크림을 만들어 주세요.",
+      "디저트 볼 바닥에 부순 다이제와 그래놀라를 깔고, 에스프레소 커피 시럽을 촉촉하게 적신 뒤 밤 크림을 도톰하게 올려 주세요.",
+      "냉동실에 20분간 넣어 살짝 굳힌 뒤 코코아 파우더를 듬뿍 뿌리고, 통맛밤 조각과 초콜릿을 얹으면 완성이에요."
     ],
     "simpleRecipeEn": [
       "Blend roasted chestnuts with milk into a smooth chestnut puree, then fold into whipped mascarpone cream cheese.",
@@ -1535,7 +1535,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "쉬움",
-    "description": "최강록 셰프의 비법! 저온압착 들기름에 달달 볶은 부드러운 미역과 푹 고아낸 소고기 양지의 깊고 진한 프리미엄 미역국.",
+    "description": "저온압착 생들기름에 불린 미역과 소고기 양지를 달달 볶아 끓이는 최강록 셰프의 들기름 소고기 미역국이에요. 국간장과 참치액으로 간을 맞춰 깊은 국물 맛을 내는 넷플릭스 흑백요리사 레시피예요.",
     "descriptionEn": "Chef Choi Kang-rok's signature Korean beef seaweed soup simmered with slow-roasted cold-pressed perilla oil and tender brisket.",
     "imageUrl": "/images/menus/tv-002-perillaoilseaweeds.jpg",
     "caloriesApprox": 390,
@@ -1543,7 +1543,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "넷플릭스 흑백요리사",
       "broadcastDate": "2024.09.24",
       "episodeTitle": "최강록 셰프 백수저 1라운드 진검승부 편",
-      "mediaReviewSummary": "고소한 들기름 풍미와 압도적인 감칠맛으로 심사위원 사로잡은 국물 요리",
+      "mediaReviewSummary": "고소한 들기름 풍미와 압도적인 감칠맛으로 심사위원을 사로잡은 국물 요리",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -1583,9 +1583,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "불린 미역과 소고기 양지에 저온압착 들기름 2큰술을 두르고 냄비에서 고기 겉면이 익을 때까지 달달 볶아줍니다.",
-      "물 1.2L와 다진 마늘, 국간장, 참치액을 넣고 센 불에서 끓어오르면 중약불로 줄여 15분간 뭉근하게 우려냅니다.",
-      "뚝배기에 담고 들깨가루나 송송 썬 실파를 얹어 깊은 풍미를 더해 완성합니다."
+      "불린 미역과 소고기 양지에 저온압착 들기름 2큰술을 두르고, 냄비에서 고기 겉면이 익을 때까지 달달 볶아 주세요.",
+      "물 1.2L와 다진 마늘, 국간장, 참치액을 넣고 센 불에서 끓어오르면 중약불로 줄여 15분간 뭉근하게 끓여 주세요.",
+      "뚝배기에 담고 들깨가루나 송송 썬 실파를 얹어 완성해 주세요."
     ],
     "simpleRecipeEn": [
       "Soak dried seaweed in water, then sauté with beef brisket and 2 tbsp of cold-pressed perilla oil in a pot until beef is browned.",
@@ -1620,7 +1620,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "보통",
-    "description": "에드워드 리 셰프의 파이널 화제작! 신선한 횟감용 참치와 숲속의 버터 아보카도, 오색 비빔밥 나물을 한입에 즐기는 파인다이닝 비빔밥 롤.",
+    "description": "횟감용 참치와 생아보카도, 오색 비빔밥 나물을 김에 말아 내는 에드워드 리 셰프의 참치 아보카도 비빔밥 롤이에요. 넷플릭스 흑백요리사 파이널에서 선보인 비빔밥 롤을 한입 크기로 가볍게 즐겨 보세요.",
     "descriptionEn": "Chef Edward Lee's Michelin-star fusion roll wrapping fresh ruby tuna sashimi, avocado, and seasoned Korean namul with sweet gochujang glaze.",
     "imageUrl": "/images/menus/tv-003-tunaavocadobibimba.jpg",
     "caloriesApprox": 450,
@@ -1668,9 +1668,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "신선한 참치와 부드러운 아보카도를 도톰한 스틱 모양으로 길게 썰어 준비합니다.",
-      "김 위에 참기름으로 밑간한 밥을 얇게 펴고, 비빔밥 나물과 참치, 아보카도를 넣고 단단하게 말아줍니다.",
-      "한입 크기로 썰어 접시에 담고, 특제 고추장 참기름 글레이즈와 연어알, 새싹채소를 얹어 완성합니다."
+      "신선한 참치와 부드러운 아보카도를 도톰하고 길쭉한 스틱 모양으로 썰어 준비해 주세요.",
+      "김 위에 참기름으로 밑간한 밥을 얇게 펴고, 비빔밥 나물과 참치, 아보카도를 올린 뒤 단단하게 말아 주세요.",
+      "한입 크기로 썰어 접시에 담고, 고추장 참기름 소스와 연어알, 새싹채소를 올려 완성해 주세요."
     ],
     "simpleRecipeEn": [
       "Slice fresh sashimi-grade tuna and ripe avocado into thick neat strips.",
@@ -1705,7 +1705,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 18,
     "difficulty": "보통",
-    "description": "트리플스타 강승원 셰프의 시그니처! 진하고 크리미한 랍스터 비스크 소스에 버터 풍미 가득한 랍스터 살을 올린 미슐랭 스타일 링귀니.",
+    "description": "진한 랍스터 비스크 소스에 버터 향을 입힌 랍스터 살을 올려 내는 트리플스타 강승원 셰프의 링귀니 파스타예요. 링귀니 면과 시판 소스로 집에서도 랍스터 파스타를 만들어 볼 수 있어요.",
     "descriptionEn": "Chef Triple Star's signature luxury pasta featuring al dente linguine tossed in velvety rich lobster bisque sauce topped with butter-poached lobster.",
     "imageUrl": "/images/menus/tv-004-lobsterbisquelingu.jpg",
     "caloriesApprox": 620,
@@ -1753,9 +1753,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "끓는 소금물에 링귀니 면을 7~8분간 알단테로 삶아 건져둡니다.",
-      "팬에 올리브유와 버터를 두르고 랍스터살을 살짝 구워낸 뒤, 비스크 소스와 면수를 붓고 끓입니다.",
-      "삶은 링귀니를 넣고 소스가 면에 찰기 있게 배도록 저어준 뒤, 접시에 담고 랍스터살과 차이브 허브를 올려 완성합니다."
+      "끓는 소금물에 링귀니 면을 7~8분간 너무 퍼지지 않고 살짝 심이 남게 삶아 건져 두세요.",
+      "팬에 올리브유와 버터를 두르고 랍스터 살을 살짝 구운 뒤, 비스크 소스와 면수를 붓고 끓여 주세요.",
+      "삶은 링귀니를 넣고 소스가 면에 잘 배도록 저어 준 뒤, 접시에 담고 랍스터 살과 차이브를 올려 완성해 주세요."
     ],
     "simpleRecipeEn": [
       "Boil linguine pasta in salted water for 7-8 minutes until al dente.",
@@ -1790,7 +1790,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "쉬움",
-    "description": "딤섬의 여왕 정지선 셰프의 역작! 향긋한 생바질 페스토와 육즙 가득 돼지고기, 탱글탱글한 왕새우를 통째로 올린 프리미엄 쇼마이.",
+    "description": "바질페스토를 섞은 다진 돼지고기 소 위에 통새우를 한 마리씩 올려 찌는 정지선 셰프의 통새우 바질 쇼마이예요. 향긋한 바질과 탱글한 새우의 조화를 집에서도 찜기로 간단하게 즐겨 보세요.",
     "descriptionEn": "Chef Jeong Ji-seon's signature gourmet dim sum crowned with whole plump king shrimp and filled with fragrant basil pesto minced pork.",
     "imageUrl": "/images/menus/tv-005-shrimpbasilshaomai.jpg",
     "caloriesApprox": 380,
@@ -1838,9 +1838,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "다진 돼지고기에 바질페스토 2큰술, 굴소스, 참기름, 후추를 넣고 찰기가 생길 때까지 치대어 소를 만듭니다.",
-      "만두피 중앙에 소를 올리고 윗부분이 열린 주머니 모양(쇼마이)으로 빚은 뒤, 위에 통새우를 한 마리씩 얹어줍니다.",
-      "김이 오른 찜기에 넣고 강불에서 8~10분간 쪄내어 날치알과 작은 바질 잎을 얹어 완성합니다."
+      "다진 돼지고기에 바질페스토 2큰술, 굴소스, 참기름, 후추를 넣고 찰기가 생길 때까지 치대 소를 만들어 주세요.",
+      "만두피 가운데에 소를 올리고 윗부분이 열린 주머니 모양(쇼마이)으로 빚은 뒤, 위에 통새우를 한 마리씩 얹어 주세요.",
+      "김이 오른 찜기에 넣고 센 불에서 8~10분간 찐 뒤, 날치알과 작은 바질 잎을 올려 완성해 주세요."
     ],
     "simpleRecipeEn": [
       "Mix ground pork with 2 tbsp basil pesto, oyster sauce, sesame oil, and black pepper until sticky and well blended.",
@@ -1875,7 +1875,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 25,
     "difficulty": "쉬움",
-    "description": "만원으로 온 가족이 푸짐하게! 압력솥 없이 25분 만에 살코기가 쏙 빠지는 철가방 요리사 & 어남선생 황금비율 돼지갈비찜.",
+    "description": "압력솥 없이도 돼지갈비를 부드럽게 졸여내는 돼지갈비찜이에요. 간장과 굴소스, 설탕으로 맛을 내서 집에서도 부담 없이 만들기 좋아요. 무와 당근, 대파를 큼직하게 넣어 온 가족이 함께 먹기 좋은 한 끼가 돼요.",
     "descriptionEn": "Savory, tender, and mouthwatering 25-minute Korean braised pork spare ribs simmered in sweet soy garlic sauce with radishes and carrots.",
     "imageUrl": "/images/menus/tv-006-25minbraisedporkri.jpg",
     "caloriesApprox": 680,
@@ -1883,7 +1883,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "넷플릭스 흑백요리사 / 편스토랑",
       "broadcastDate": "2024.10.01",
       "episodeTitle": "철가방 요리사 골목 중식의 반란 & 어남선생 편",
-      "mediaReviewSummary": "단 25분 만에 핏물 뺄 필요 없이 야들야들하게 완성되는 기적의 가성비 레시피",
+      "mediaReviewSummary": "핏물을 뺄 필요 없이 25분 만에 부드럽게 완성되는 가성비 좋은 레시피예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -1923,9 +1923,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "팬에 돼지갈비를 넣고 기름 없이 겉면을 노릇하게 구워 마이야르 반응을 일으키며 잡내를 날립니다.",
-      "설탕 3큰술을 먼저 넣어 캐러멜라이징한 뒤, 간장 4큰술, 굴소스 1큰술, 다진 마늘, 물 500ml를 붓고 끓입니다.",
-      "큼직하게 썬 무와 당근, 대파를 넣고 뚜껑을 덮어 중강불에서 20분간 졸여 윤기가 돌 때 통깨를 뿌려 완성합니다."
+      "팬에 돼지갈비를 넣고 기름 없이 겉면을 노릇하게 구워 잡내를 날리고 풍미를 살려요.",
+      "설탕 3큰술을 먼저 넣어 녹이면서 갈색빛이 돌면 간장 4큰술, 굴소스 1큰술, 다진 마늘, 물 500ml를 붓고 끓여요.",
+      "큼직하게 썬 무와 당근, 대파를 넣고 뚜껑을 덮어 중강불에서 20분간 졸인 뒤, 윤기가 돌면 통깨를 뿌려 완성해요."
     ],
     "simpleRecipeEn": [
       "Sear pork ribs in a dry skillet over medium-high heat until golden brown on all sides to render fat and lock in flavor.",
@@ -1960,7 +1960,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "쉬움",
-    "description": "윤남노 셰프의 평생 보장 비법! 고추장과 고춧가루, 감칠맛 멸치육수의 완벽한 밸런스로 입에 착 달라붙는 마성의 밀떡볶이.",
+    "description": "고추장과 고춧가루, 진간장, 설탕으로 양념을 맞춘 밀떡볶이예요. 말랑한 밀떡에 어묵과 대파, 깻잎을 더해 집에서 간편하게 끓이기 좋아요. 반숙 달걀과 통깨를 올려 마무리하면 더 든든하게 즐길 수 있어요.",
     "descriptionEn": "Chef Yoon Nam-no's lifetime signature tteokbokki simmering chewy wheat rice cakes and Busan fish cakes in deep spicy-sweet gochujang glaze.",
     "imageUrl": "/images/menus/tv-007-lifetimegoldstanda.jpg",
     "caloriesApprox": 540,
@@ -1968,7 +1968,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "넷플릭스 흑백요리사",
       "broadcastDate": "2024.09.24",
       "episodeTitle": "요리하는 돌아이 파인다이닝의 정수 편",
-      "mediaReviewSummary": "한 번 맛보면 평생 이 레시피만 찾는다는 극찬의 황금비율 분식",
+      "mediaReviewSummary": "한 번 맛보면 계속 찾게 된다는 평을 받은 황금비율 분식 레시피예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -2008,9 +2008,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "물 500ml에 고추장 2큰술, 진간장 1.5큰술, 설탕 2큰술, 고춧가루 1.5큰술을 풀고 끓입니다.",
-      "육수가 끓어오르면 씻어둔 밀떡과 먹기 좋게 썬 어묵을 넣고 중불에서 5~7분간 국물이 걸쭉해질 때까지 졸입니다.",
-      "어슷 썬 대파와 깻잎을 넣고 1분간 더 끓인 뒤, 그릇에 담고 반숙 달걀과 통깨를 올려 완성합니다."
+      "물 500ml에 고추장 2큰술, 진간장 1.5큰술, 설탕 2큰술, 고춧가루 1.5큰술을 풀고 끓여요.",
+      "국물이 끓어오르면 씻어 둔 밀떡과 먹기 좋게 썬 어묵을 넣고 중불에서 5~7분간 국물이 걸쭉해질 때까지 졸여요.",
+      "어슷 썬 대파와 깻잎을 넣고 1분간 더 끓인 뒤, 그릇에 담고 반숙 달걀과 통깨를 올려 완성해요."
     ],
     "simpleRecipeEn": [
       "Bring 500ml water to a boil with 2 tbsp gochujang, 1.5 tbsp soy sauce, 2 tbsp sugar, and 1.5 tbsp chili flakes.",
@@ -2045,7 +2045,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 20,
     "difficulty": "쉬움",
-    "description": "이모카세 1호의 손맛 비법! 갈아만든배 음료로 육질을 야들야들하게 연화시키고 천연 단맛을 더한 지글지글 철판 닭갈비.",
+    "description": "갈아만든배 음료로 닭다리살을 재워 부드럽고 은은한 단맛을 살린 닭갈비예요. 고추장 양념에 양배추와 고구마, 떡사리를 넣어 센 불에서 볶아내요. 마지막에 깻잎을 듬뿍 넣어 향긋하게 마무리하기 좋아요.",
     "descriptionEn": "Chef Imokase's famous pan-grilled spicy chicken marinated in sweet crushed Korean pear juice with cabbage, sweet potatoes, and rice cakes.",
     "imageUrl": "/images/menus/tv-008-crushedpearmarinat.jpg",
     "caloriesApprox": 610,
@@ -2053,7 +2053,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "넷플릭스 흑백요리사",
       "broadcastDate": "2024.10.01",
       "episodeTitle": "이모카세 1호 손맛 가득 안주상 편",
-      "mediaReviewSummary": "배의 은은한 단맛과 감칠맛 나는 매콤 양념으로 남녀노소 극찬한 국민 닭요리",
+      "mediaReviewSummary": "배의 은은한 단맛과 감칠맛 나는 매콤한 양념으로 호평받은 닭요리예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -2093,9 +2093,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "닭다리살에 갈아만든배 반 캔과 고추장, 고춧가루, 진간장, 다진 마늘을 넣고 10분간 재워둡니다.",
-      "달군 팬에 기름을 두르고 닭갈비와 큼직하게 썬 양배추, 고구마, 떡사리를 넣고 센 불에서 볶아줍니다.",
-      "닭고기가 익으면 깻잎을 듬뿍 찢어 넣고 1분간 숨을 죽인 뒤 통깨를 뿌려 완성합니다."
+      "닭다리살에 갈아만든배 반 캔과 고추장, 고춧가루, 진간장, 다진 마늘을 넣고 10분간 재워 둬요.",
+      "달군 팬에 기름을 두르고 닭갈비와 큼직하게 썬 양배추, 고구마, 떡사리를 넣어 센 불에서 볶아 줘요.",
+      "닭고기가 익으면 깻잎을 듬뿍 찢어 넣고 1분간 숨을 죽인 뒤 통깨를 뿌려 완성해요."
     ],
     "simpleRecipeEn": [
       "Marinate diced chicken thighs with half a can of crushed pear drink, gochujang, chili flakes, soy sauce, and garlic for 10 minutes.",
@@ -2130,7 +2130,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 12,
     "difficulty": "쉬움",
-    "description": "일식 대가 장호준 셰프의 감각적 퓨전! 겉바속쫀 찰순대와 향긋한 바질페스토, 달콤한 방울토마토가 어우러진 최고급 와인 안주.",
+    "description": "겉은 바삭하고 속은 쫀득하게 구운 찰순대에 바질페스토를 버무린 퓨전 순대볶음이에요. 마늘과 방울토마토를 함께 구워 달콤한 맛을 더했어요. 파마산 치즈가루와 통후추를 뿌려 안주나 색다른 별미로 내기 좋아요.",
     "descriptionEn": "Chef Jang Ho-jun's elegant fusion bistro dish featuring pan-crisped Korean sundae tossed in aromatic basil pesto and sweet cherry tomatoes.",
     "imageUrl": "/images/menus/tv-009-basilpestosundaest.jpg",
     "caloriesApprox": 480,
@@ -2138,7 +2138,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "넷플릭스 흑백요리사",
       "broadcastDate": "2024.09.24",
       "episodeTitle": "장호준 셰프 일식 해산물의 극치 편",
-      "mediaReviewSummary": "순대의 고소함과 바질의 싱그러움이 완벽하게 결합된 감탄의 창작 요리",
+      "mediaReviewSummary": "순대의 고소함과 바질의 향긋함이 잘 어우러진 창작 요리예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -2178,9 +2178,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "순대를 1.5cm 두께로 도톰하게 썰고, 마늘은 편 썰며 방울토마토는 반으로 가릅니다.",
-      "팬에 올리브유를 두르고 마늘과 방울토마토, 순대를 노릇노릇하게 구워 겉면을 바삭하게 만듭니다.",
-      "불을 끄고 바질페스토 3큰술을 넣어 잔열로 버무린 뒤, 접시에 담고 파마산 치즈와 통후추를 뿌려 완성합니다."
+      "순대는 1.5cm 두께로 도톰하게 썰고, 마늘은 편으로 썰며 방울토마토는 반으로 잘라요.",
+      "팬에 올리브유를 두르고 마늘과 방울토마토, 순대를 노릇노릇하게 구워 겉면을 바삭하게 만들어요.",
+      "불을 끄고 바질페스토 3큰술을 넣어 남은 열로 버무린 뒤, 접시에 담고 파마산 치즈와 통후추를 뿌려 완성해요."
     ],
     "simpleRecipeEn": [
       "Slice sundae into 1.5cm rounds, slice garlic thinly, and halve cherry tomatoes.",
@@ -2215,7 +2215,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "쉬움",
-    "description": "미슐랭 셰프 파브리의 특급 비법! 톡톡 터지는 신선한 저염 명란과 녹진한 계란 노른자 에멀젼이 어우러진 정통 이탈리안 명란 파스타.",
+    "description": "짭조름한 저염 명란과 생크림, 달걀 노른자로 만든 명란 크림 파스타예요. 마늘을 볶아 향을 낸 뒤 명란 반과 생크림을 끓여 면과 고루 섞어줘요. 마지막에 노른자와 남은 생명란, 김가루를 올려 비벼 먹으면 고소해요.",
     "descriptionEn": "Chef Fabrizio Ferrari's gourmet pasta tossed in luscious egg yolk cream emulsified with salted pollock roe and topped with nori strips.",
     "imageUrl": "/images/menus/tv-010-pollockroeeggcream.jpg",
     "caloriesApprox": 580,
@@ -2223,7 +2223,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "넷플릭스 흑백요리사",
       "broadcastDate": "2024.10.01",
       "episodeTitle": "파브리 셰프 정통 이탈리안 미슐랭 편",
-      "mediaReviewSummary": "이탈리아 정통 까르보나라 기법과 한국 명란의 환상적인 하모니",
+      "mediaReviewSummary": "이탈리아 정통 까르보나라 방식과 한국 명란이 잘 어우러진 요리예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -2263,9 +2263,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "끓는 물에 스파게티 면을 8분간 삶고, 명란은 껍질을 갈라 속 알만 긁어냅니다.",
-      "팬에 올리브유와 다진 마늘을 볶다가 생크림과 긁어둔 명란 반을 넣고 중약불에서 끓입니다.",
-      "삶은 면을 넣고 에멀젼화한 뒤 불을 끄고, 그릇에 담아 신선한 계란 노른자와 남은 생명란, 김가루를 올려 비벼 먹습니다."
+      "끓는 물에 스파게티 면을 8분간 삶고, 명란은 껍질을 갈라 속 알만 긁어내요.",
+      "팬에 올리브유와 다진 마늘을 볶다가 생크림과 긁어 둔 명란 반을 넣고 중약불에서 끓여요.",
+      "삶은 면을 넣고 소스와 잘 어우러지게 섞은 뒤 불을 끄고, 그릇에 담아 달걀 노른자와 남은 생명란, 김가루를 올려 비벼 먹어요."
     ],
     "simpleRecipeEn": [
       "Boil spaghetti for 8 minutes; scrape pollock roe out of its thin membrane.",
@@ -2300,7 +2300,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 10,
     "difficulty": "쉬움",
-    "description": "어남선생 류수영의 10분 완성 기적의 편백찜 스타일! 아삭한 숙주와 영양부추, 야들야들한 차돌박이를 쪄서 상큼 폰즈소스에 콕 찍어 먹는 건강 보양식.",
+    "description": "아삭한 숙주와 영양부추, 팽이버섯 위에 차돌박이를 펼쳐 쪄낸 편백찜 스타일 요리예요. 기름을 두르지 않고 김 오른 찜기에서 쪄내 깔끔하게 먹기 좋아요. 청양고추를 넣은 유자 폰즈소스에 찍어 먹으면 상큼해요.",
     "descriptionEn": "Ryu Soo-young's 10-minute healthy steamer recipe layering tender beef brisket over fresh mung bean sprouts and chives, served with citrus ponzu sauce.",
     "imageUrl": "/images/menus/tv-011-steamedbeefbrisket.jpg",
     "caloriesApprox": 410,
@@ -2308,7 +2308,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "KBS2 편스토랑",
       "broadcastDate": "2024.04.12",
       "episodeTitle": "어남선생 류수영 만원의 행복 황금 레시피 편",
-      "mediaReviewSummary": "기름기는 쏙 빠지고 채소의 단맛과 고기의 육즙이 어우러진 극찬의 10분 요리",
+      "mediaReviewSummary": "기름기는 빠지고 채소의 단맛과 고기 육즙이 어우러진다는 평을 받은 10분 요리예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -2348,9 +2348,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "찜기에 깨끗이 씻은 숙주나물을 도톰하게 깔고 그 위에 5cm 길이로 썬 영양부추와 팽이버섯을 올립니다.",
-      "채소 위에 차돌박이를 겹치지 않게 가지런히 펼쳐 얹고 청주나 맛술을 살짝 둘러줍니다.",
-      "뚜껑을 덮고 김 오른 찜기에서 강불로 딱 7~8분간 쪄낸 뒤, 청양고추를 넣은 유자 폰즈소스에 찍어 먹습니다."
+      "찜기에 깨끗이 씻은 숙주나물을 도톰하게 깔고, 그 위에 5cm 길이로 썬 영양부추와 팽이버섯을 올려요.",
+      "채소 위에 차돌박이를 겹치지 않게 가지런히 펼쳐 얹고 청주나 맛술을 살짝 둘러 줘요.",
+      "뚜껑을 덮고 김이 오른 찜기에서 강불로 7~8분간 쪄낸 뒤, 청양고추를 넣은 유자 폰즈소스에 찍어 먹어요."
     ],
     "simpleRecipeEn": [
       "Layer washed bean sprouts, cut garlic chives, and enoki mushrooms evenly at the bottom of a steamer.",
@@ -2385,7 +2385,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 20,
     "difficulty": "보통",
-    "description": "어남선생 류수영의 대전 명물 재현! 들기름에 노릇하게 부친 도톰한 손두부와 칼칼한 멸치육수 양념, 칼국수 사리의 환상 조합.",
+    "description": "들기름에 노릇하게 지진 손두부에 칼칼한 멸치육수 양념을 자작하게 졸여낸 두부두루치기예요. 삶은 생칼국수 사리를 함께 넣어 비벼 먹으면 밥도 면도 한 번에 즐길 수 있어요. 대파와 통깨를 듬뿍 올려 마무리해요.",
     "descriptionEn": "Ryu Soo-young's recreate of Daejeon's famous spicy braised tofu with chunky pan-fried tofu, rich spicy broth, and chewy kalguksu noodles.",
     "imageUrl": "/images/menus/tv-012-spicytofuduruchigi.jpg",
     "caloriesApprox": 490,
@@ -2393,7 +2393,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "KBS2 편스토랑",
       "broadcastDate": "2024.03.08",
       "episodeTitle": "어남선생 류수영 평생 보장 국민 분식 편",
-      "mediaReviewSummary": "두부 한 모로 밥도둑과 면 요리를 동시에 완성하는 가성비 만점 특급 레시피",
+      "mediaReviewSummary": "두부 한 모로 반찬과 면 요리를 함께 완성하는 가성비 좋은 레시피예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -2433,9 +2433,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "손두부를 도톰하게 썰어 들기름을 두른 팬에 앞뒤로 노릇하게 지져냅니다.",
-      "진하게 우린 멸치육수 300ml에 고춧가루 4큰술, 진간장 3큰술, 멸치액젓 1큰술, 다진 마늘, 양파를 넣고 자작하게 졸입니다.",
-      "삶아둔 생칼국수 사리를 양념에 넣고 함께 비벼 먹으며 대파와 통깨를 듬뿍 올려 완성합니다."
+      "손두부를 도톰하게 썰어 들기름을 두른 팬에 앞뒤로 노릇하게 지져내요.",
+      "진하게 우린 멸치육수 300ml에 고춧가루 4큰술, 진간장 3큰술, 멸치액젓 1큰술, 다진 마늘, 양파를 넣고 자작하게 졸여요.",
+      "삶아 둔 생칼국수 사리를 양념에 넣고 함께 비벼 먹으며, 대파와 통깨를 듬뿍 올려 완성해요."
     ],
     "simpleRecipeEn": [
       "Slice firm tofu into thick slabs and pan-fry in perilla oil until golden brown on both sides.",
@@ -2470,7 +2470,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "쉬움",
-    "description": "어남선생의 초간단 국밥 비법! 뽀얗고 진한 사골 육수에 야들야들한 머릿고기와 찰순대, 마늘 다대기가 어우러진 약수동 맛집 완벽 재현 순대국.",
+    "description": "진한 사골 육수에 머릿고기와 찰순대를 넣고 뚝배기에 끓여내는 순대국이에요. 새우젓으로 간을 맞추고 부추와 대파를 듬뿍 올려 깔끔하게 먹어요. 고춧가루와 다진 마늘로 만든 양념장과 들깨가루를 얹어 밥을 말아 먹기 좋아요.",
     "descriptionEn": "Ryu Soo-young's authentic recreation of famous Yaksu-dong style pork blood sausage soup in rich milky bone broth topped with spicy dadaegi.",
     "imageUrl": "/images/menus/tv-013-traditionalporksou.jpg",
     "caloriesApprox": 590,
@@ -2478,7 +2478,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "KBS2 편스토랑",
       "broadcastDate": "2024.01.19",
       "episodeTitle": "어남선생 류수영 갈배 특제 과일 양념 & 명품 국밥 편",
-      "mediaReviewSummary": "사골육수 팩과 머릿고기로 15분 만에 30년 전통 노포 국밥 맛을 낸 기적의 레시피",
+      "mediaReviewSummary": "사골 육수 팩과 머릿고기로 15분 만에 노포 국밥 맛을 낸 레시피예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -2518,9 +2518,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "뚝배기에 사골 육수를 붓고 센 불에서 팔팔 끓인 뒤, 썬 머릿고기와 찰순대를 넣고 3분간 데치듯 끓입니다.",
-      "새우젓 1작은술로 간을 맞추고 부추와 썬 대파를 듬뿍 올립니다.",
-      "고춧가루와 다진 마늘로 만든 다대기 한 큰술과 거피 들깨가루를 듬뿍 얹어 밥과 함께 말아 먹습니다."
+      "뚝배기에 사골 육수를 붓고 센 불에서 팔팔 끓인 뒤, 썬 머릿고기와 찰순대를 넣고 3분간 데치듯 끓여요.",
+      "새우젓 1작은술로 간을 맞추고 부추와 썬 대파를 듬뿍 올려요.",
+      "고춧가루와 다진 마늘로 만든 양념장 1큰술과 껍질 벗긴 들깨가루를 듬뿍 얹어 밥과 함께 말아 먹어요."
     ],
     "simpleRecipeEn": [
       "Bring rich bone broth to a rolling boil in an earthenware bowl, then add sliced pork head meat and sundae for 3 minutes.",
@@ -2555,7 +2555,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 25,
     "difficulty": "보통",
-    "description": "만능 여신 이정현의 을지로 40년 노포 비법! 살코기가 두툼하게 붙은 돼지 등뼈와 푹 익은 구수한 우거지, 포슬포슬한 통감자가 어우러진 진국 감자탕.",
+    "description": "돼지 등뼈에 구수한 우거지와 통감자를 넣고 푹 끓여낸 감자탕이에요. 된장과 고춧가루, 다진 마늘을 넣어 얼큰하고 깊은 국물 맛을 내요. 깻잎과 들깨가루를 듬뿍 올려 전골 냄비에 담아내면 든든해요.",
     "descriptionEn": "Lee Jung-hyun's recreate of famous Euljiro-style hearty pork spine stew simmered with tender braised cabbage, whole potatoes, and rich perilla seed powder.",
     "imageUrl": "/images/menus/tv-014-euljiroporkboneste.jpg",
     "caloriesApprox": 640,
@@ -2563,7 +2563,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "KBS2 편스토랑",
       "broadcastDate": "2024.03.15",
       "episodeTitle": "만능 여신 이정현 바질페스토 & 노포 감자탕 편",
-      "mediaReviewSummary": "잡내 하나 없이 부드러운 등뼈와 얼큰 구수한 국물로 극찬받은 손님상 메인 요리",
+      "mediaReviewSummary": "잡내 없이 부드러운 등뼈와 얼큰하고 구수한 국물로 호평받은 손님상 메인 요리예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -2603,9 +2603,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "돼지 등뼈는 찬물에 핏물을 빼고 끓는 물에 청주를 넣어 5분간 초벌 삶기 후 깨끗이 헹굽니다.",
-      "냄비에 등뼈와 물 2L, 된장 2큰술, 고춧가루, 다진 마늘을 넣고 40분간 푹 고아냅니다.",
-      "양념한 우거지와 통감자를 넣고 20분간 더 끓인 뒤, 깻잎과 들깨가루를 듬뿍 올려 전골 냄비에 담아 완성합니다."
+      "돼지 등뼈는 찬물에 핏물을 빼고, 끓는 물에 청주를 넣어 5분간 한 번 삶아 낸 뒤 깨끗이 헹궈요.",
+      "냄비에 등뼈와 물 2L, 된장 2큰술, 고춧가루, 다진 마늘을 넣고 40분간 푹 끓여요.",
+      "양념한 우거지와 통감자를 넣고 20분간 더 끓인 뒤, 깻잎과 들깨가루를 듬뿍 올려 전골 냄비에 담아 완성해요."
     ],
     "simpleRecipeEn": [
       "Parboil soaked pork spine bones with cooking wine for 5 minutes, then rinse cleanly.",
@@ -2640,7 +2640,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "쉬움",
-    "description": "속초 항아리 물회 맛집 완벽 재현! 살얼음 동동 뜬 특제 초고추장 육수에 쫄깃한 제철 활어회와 아삭한 야채, 쫄깃한 소면을 말아먹는 여름 별미.",
+    "description": "살얼음이 동동 뜬 물회 육수에 신선한 모둠 활어회와 채소, 삶은 소면을 넣어 먹는 시원한 물회예요. 오이와 양배추, 당근, 깻잎을 얇게 채 썰어 아삭한 식감을 살렸어요. 통깨를 뿌려 비벼 먹기 좋아요.",
     "descriptionEn": "Lee Jung-hyun's refreshing Sokcho-style cold raw fish soup with assorted fresh sashimi, crisp veggies, somyeon noodles in tangy slushy chili broth.",
     "imageUrl": "/images/menus/tv-015-sokchosashimimulho.jpg",
     "caloriesApprox": 380,
@@ -2648,7 +2648,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "KBS2 편스토랑",
       "broadcastDate": "2024.02.02",
       "episodeTitle": "만능 여신 이정현 홈스토랑 명란 & 특선 해산물 편",
-      "mediaReviewSummary": "배 음료와 사이다를 황금비율로 섞은 살얼음 육수로 속초 현지 맛을 능가한 물회",
+      "mediaReviewSummary": "배 음료와 사이다를 섞은 살얼음 육수로 속초 현지 맛을 살린 물회예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -2688,9 +2688,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "오이, 양배추, 당근, 깻잎을 얇게 채 썰어 큰 그릇 밑에 넉넉히 깔아줍니다.",
-      "채소 위에 도톰하게 썬 신선한 모둠 활어회를 듬뿍 올립니다.",
-      "냉동실에 살짝 얼려둔 살얼음 물회 육수를 붓고 삶은 소면과 통깨를 곁들여 비벼 먹습니다."
+      "오이, 양배추, 당근, 깻잎을 얇게 채 썰어 큰 그릇 바닥에 넉넉히 깔아 줘요.",
+      "채소 위에 도톰하게 썬 모둠 활어회를 듬뿍 올려요.",
+      "냉동실에 살짝 얼려 둔 살얼음 물회 육수를 붓고, 삶은 소면과 통깨를 곁들여 비벼 먹어요."
     ],
     "simpleRecipeEn": [
       "Thinly julienne crisp cucumbers, cabbage, carrots, and perilla leaves; spread over a large chilled bowl.",
@@ -2725,7 +2725,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 15,
     "difficulty": "보통",
-    "description": "차장금 차예련의 감칠맛 폭발 비법! 꽃게액젓으로 갓 담근 알싸한 파김치와 고소한 차돌박이, 쫄깃한 관자가 어우러진 최고급 삼합.",
+    "description": "꽃게액젓으로 담근 알싸한 파김치와 고소한 차돌박이, 쫄깃한 키조개 관자를 한입에 즐기는 파김치 차돌삼합이에요. 차돌박이와 관자를 빠르게 구워 파김치로 감싼 뒤 생와사비와 기름소금장을 곁들여 먹는 간단하면서도 근사한 메뉴예요.",
     "descriptionEn": "Cha Ye-ryun's gourmet Korean BBQ trio combining crab-fish-sauce scallion kimchi, seared beef brisket, and tender sea scallops.",
     "imageUrl": "/images/menus/tv-016-scallionkimchibeef.jpg",
     "caloriesApprox": 580,
@@ -2733,7 +2733,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "KBS2 편스토랑",
       "broadcastDate": "2024.01.05",
       "episodeTitle": "차장금 차예련 초간단 10분 손님상 & 특제 파김치 편",
-      "mediaReviewSummary": "꽃게액젓의 깊은 감칠맛이 고소한 차돌박이의 기름진 맛을 완벽하게 잡아준 삼합",
+      "mediaReviewSummary": "꽃게액젓의 깊은 감칠맛이 고소한 차돌박이의 기름진 맛을 잘 잡아주는 삼합이에요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -2773,9 +2773,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "달군 불판에 차돌박이와 키조개 관자를 앞뒤로 빠르게 구워 육즙을 가둡니다.",
-      "노릇하게 익은 차돌박이 위에 구운 관자를 얹고 알싸한 꽃게액젓 파김치를 길게 감싸줍니다.",
-      "생와사비를 살짝 얹어 기름소금장에 콕 찍어 한입에 즐깁니다."
+      "달군 불판에 차돌박이와 키조개 관자를 앞뒤로 빠르게 구워 육즙이 빠지지 않게 익혀요.",
+      "노릇하게 익은 차돌박이 위에 구운 관자를 올리고 알싸한 꽃게액젓 파김치로 길게 감싸요.",
+      "생와사비를 살짝 올려 참기름소금장에 콕 찍어 한입에 먹어요."
     ],
     "simpleRecipeEn": [
       "Quickly sear beef brisket and scallop slices on a hot grill pan until lightly browned and juicy.",
@@ -2810,7 +2810,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 10,
     "difficulty": "쉬움",
-    "description": "이영자가 전국민을 홀린 안성휴게소의 전설! 겉바속촉 쫄깃한 쌀떡과 뽀득한 비엔나 소시지를 특제 양념치킨 소스에 듬뿍 발라 갈비처럼 뜯는 원조 소떡소떡.",
+    "description": "겉은 바삭하고 속은 쫄깃한 쌀떡과 비엔나소시지에 달콤 매콤한 양념치킨 소스를 듬뿍 바른 소떡소떡이에요. 기름에 노릇하게 구운 뒤 케첩과 머스터드를 뿌려 간편하게 즐기는 휴게소 스타일 간식이에요.",
     "descriptionEn": "Lee Young-ja's iconic Korean rest-stop snack alternating crispy rice cakes and juicy Vienna sausages glazed in sweet-spicy garlic sauce.",
     "imageUrl": "/images/menus/tv-017-iconicsotteokskewe.jpg",
     "caloriesApprox": 420,
@@ -2818,7 +2818,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "MBC 전지적 참견 시점",
       "broadcastDate": "2024.05.10",
       "episodeTitle": "이영자 고속도로 휴게소 미식 로드 편",
-      "mediaReviewSummary": "소시지와 떡을 한입에 같이 베어 물어야 제맛인 전국 품절 대란의 전설적 간식",
+      "mediaReviewSummary": "소시지와 떡을 한입에 같이 베어 물어야 제맛인 인기 간식이에요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -2850,9 +2850,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "꼬치에 쌀떡과 칼집 낸 비엔나소시지를 번갈아 가며 꽂아줍니다.",
-      "기름을 넉넉히 두른 팬에 꼬치를 넣고 떡이 겉은 바삭하고 속은 쫄깃해질 때까지 노릇하게 튀기듯 굽습니다.",
-      "양면에 특제 양념치킨 소스를 듬뿍 바른 뒤 케첩과 머스터드를 지그재그로 뿌려 완성합니다."
+      "꼬치에 쌀떡과 칼집 낸 비엔나소시지를 번갈아 가며 꽂아요.",
+      "기름을 넉넉히 두른 팬에 꼬치를 넣고 떡이 겉은 바삭하고 속은 쫄깃해질 때까지 노릇하게 튀기듯 구워요.",
+      "양면에 양념치킨 소스를 듬뿍 바른 뒤 케첩과 머스터드를 지그재그로 뿌려 완성해요."
     ],
     "simpleRecipeEn": [
       "Skewer alternating pieces of rice cakes and scored Vienna sausages onto wooden sticks.",
@@ -2887,7 +2887,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 20,
     "difficulty": "보통",
-    "description": "백종원이 극찬한 신포시장 온센텐동 비법! 바삭바삭한 눈꽃 튀김옷의 왕새우, 단호박, 꽈리고추, 김 튀김과 톡 터지는 온천계란 튀김덮밥.",
+    "description": "바삭한 눈꽃 튀김옷을 입힌 왕새우와 단호박, 꽈리고추를 밥 위에 올린 모둠 튀김덮밥이에요. 단짠 타레 소스와 톡 터지는 반숙 온천계란을 함께 비벼 먹는 메뉴예요.",
     "descriptionEn": "Famous crispy tempura rice bowl topped with golden king prawns, pumpkin, shishito peppers, and an oozing soft-boiled onsen egg drizzled in sweet tare.",
     "imageUrl": "/images/menus/tv-018-crispytempuratendo.jpg",
     "caloriesApprox": 670,
@@ -2895,7 +2895,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "SBS 백종원의 골목식당",
       "broadcastDate": "2024.06.14",
       "episodeTitle": "인천 신포시장 눈꽃마을 온센텐동 편",
-      "mediaReviewSummary": "백종원 대표가 흠잡을 데 없는 완벽한 맛이라고 감탄한 전설의 텐동",
+      "mediaReviewSummary": "백종원 대표가 흠잡을 데 없는 맛이라고 감탄한 텐동이에요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -2927,9 +2927,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "얼음물에 튀김가루를 가볍게 섞어 반죽을 만들고, 새우와 채소를 묻혀 175도 기름에서 눈꽃을 튀기듯 바삭하게 튀겨냅니다.",
-      "따뜻한 밥 위에 특제 타레 소스를 한 바퀴 둘러줍니다.",
-      "밥 위에 바삭한 모둠 튀김과 반숙 온천계란을 얹고 타레 소스를 살짝 뿌려 계란을 터뜨려 비벼 먹습니다."
+      "얼음물에 튀김가루를 가볍게 섞어 반죽을 만들고, 새우와 채소에 묻혀 175도 기름에서 눈꽃이 생기듯 바삭하게 튀겨요.",
+      "따뜻한 밥 위에 타레 소스를 한 바퀴 둘러요.",
+      "밥 위에 바삭한 모둠 튀김과 반숙 온천계란을 올리고 타레 소스를 살짝 뿌려 계란을 터뜨려 비벼 먹어요."
     ],
     "simpleRecipeEn": [
       "Lightly mix tempura batter with ice water; dip king prawns and veggies, frying at 175°C until ultra-crisp and golden.",
@@ -2964,7 +2964,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 20,
     "difficulty": "쉬움",
-    "description": "새벽부터 줄 서서 먹던 전설의 연돈 스타일! 얇게 두드린 신선한 돼지 등심에 통모짜렐라 치즈를 듬뿍 감싸 겉은 극상의 바삭함, 속은 치즈 폭포가 터지는 명품 돈카츠.",
+    "description": "얇게 두드린 돼지 등심으로 통모짜렐라 치즈를 감싸 튀겨낸 치즈 돈까스예요. 겉은 바삭하고 속에서는 치즈가 쭉 늘어나며 과일 돈까스 소스와 생와사비를 곁들여 먹는 메뉴예요.",
     "descriptionEn": "Yeon-don's viral Japanese pork cutlet wrapping blocks of whole stretchy mozzarella in thin pork loin, fried golden crisp.",
     "imageUrl": "/images/menus/tv-019-moltencheesetonkat.jpg",
     "caloriesApprox": 710,
@@ -2972,7 +2972,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "SBS 백종원의 골목식당",
       "broadcastDate": "2024.07.05",
       "episodeTitle": "포방터 시장 연돈 치즈돈까스 신화 편",
-      "mediaReviewSummary": "치즈가 끊김 없이 끝없이 늘어나는 대한민국 최고의 수제 치즈 돈까스",
+      "mediaReviewSummary": "치즈가 끊기지 않고 쭉 늘어나는 수제 치즈 돈까스예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -3012,9 +3012,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "얇게 두드린 등심 고기에 소금, 후추로 간하고 통모짜렐라 치즈를 빈틈없이 단단하게 감쌉니다.",
-      "밀가루, 계란물, 습식 빵가루 순으로 꼼꼼히 묻힌 뒤 165도 기름에서 5~6분간 노릇하게 튀겨냅니다.",
-      "반으로 잘라 단면의 치즈 폭포를 확인하고 참깨 돈까스 소스와 생와사비를 곁들여 먹습니다."
+      "얇게 두드린 등심 고기에 소금과 후추로 간하고 통모짜렐라 치즈를 빈틈없이 단단하게 감싸요.",
+      "밀가루, 계란물, 습식 빵가루 순으로 꼼꼼히 묻힌 뒤 165도 기름에서 5~6분간 노릇하게 튀겨요.",
+      "반으로 잘라 단면의 치즈를 확인하고 참깨 돈까스 소스와 생와사비를 곁들여 먹어요."
     ],
     "simpleRecipeEn": [
       "Pound pork loin thin, season with salt and pepper, and wrap tightly around a thick bar of whole mozzarella.",
@@ -3049,7 +3049,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 5,
     "difficulty": "쉬움",
-    "description": "나혼자산다 박나래의 홈파티 대란 칵테일! 진한 얼그레이 시럽과 위스키, 탄산수의 황금 조합에 달콤한 견과류 구운 브리치즈 페어링.",
+    "description": "진한 얼그레이 시럽과 위스키, 토닉워터를 섞어 만든 향긋한 얼그레이 하이볼과 구운 브리치즈 조합이에요. 꿀과 견과류를 올려 에어프라이어에 구운 브리치즈를 곁들여 간편하게 홈바 분위기를 내기 좋아요.",
     "descriptionEn": "Park Na-rae's viral Earl Grey Highball mixing aromatic black tea syrup, smooth whisky, and sparkling tonic paired with warm honey baked brie.",
     "imageUrl": "/images/menus/tv-020-earlgreyhighballba.jpg",
     "caloriesApprox": 350,
@@ -3057,7 +3057,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "MBC 나 혼자 산다",
       "broadcastDate": "2024.08.02",
       "episodeTitle": "박나래 나래바 특선 얼그레이 하이볼 편",
-      "mediaReviewSummary": "전국 마트의 얼그레이 시럽과 위스키 품절을 일으킨 전설적인 홈바 칵테일",
+      "mediaReviewSummary": "얼그레이 시럽과 위스키 품절을 일으켰던 인기 홈바 칵테일이에요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -3089,9 +3089,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "하이볼 잔에 얼음을 가득 채우고 얼그레이 시럽 2큰술, 위스키 1잔(30ml)을 넣고 잘 저어줍니다.",
-      "토닉워터를 가득 채운 뒤 레몬 슬라이스를 띄워 향긋한 얼그레이 하이볼을 완성합니다.",
-      "브리치즈 위에 칼집을 내고 견과류와 꿀을 얹어 에어프라이어에 180도 5분간 구워 하이볼과 곁들입니다."
+      "하이볼 잔에 얼음을 가득 채우고 얼그레이 시럽 2큰술, 위스키 1잔(30ml)을 넣고 잘 저어요.",
+      "토닉워터를 가득 채운 뒤 레몬 슬라이스를 띄워 향긋한 얼그레이 하이볼을 완성해요.",
+      "브리치즈 위에 칼집을 내고 견과류와 꿀을 올려 에어프라이어 180도에서 5분간 구워 하이볼과 함께 곁들여요."
     ],
     "simpleRecipeEn": [
       "Fill a tall highball glass with ice; add 2 tbsp Earl Grey syrup and 30ml whisky, stirring well.",
@@ -3126,7 +3126,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 8,
     "difficulty": "쉬움",
-    "description": "SNS를 뒤흔든 해장의 끝판왕! 칼칼하고 매콤한 열라면 국물에 몽글몽글 부드러운 순두부와 계란 노른자, 통후추를 듬뿍 뿌린 기적의 1인분 라면.",
+    "description": "칼칼한 열라면 국물에 부드러운 순두부와 계란, 통후추를 듬뿍 넣은 순두부 열라면이에요. 평소보다 물을 적게 잡아 진하게 끓이고 다진 마늘과 대파를 더해 1인분 해장 라면으로도 잘 어울려요.",
     "descriptionEn": "SHINee Key's viral ultra-spicy Korean ramen infused with a whole block of silky soft tofu, egg yolk, and freshly cracked black pepper.",
     "imageUrl": "/images/menus/asian-0001-richtonkotsuchas.jpg",
     "caloriesApprox": 460,
@@ -3134,7 +3134,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "MBC 나 혼자 산다",
       "broadcastDate": "2024.02.15",
       "episodeTitle": "샤이니 키 자취 꿀팁 & 순두부 열라면 편",
-      "mediaReviewSummary": "순두부찌개보다 맛있고 간편하다는 극찬으로 열라면 품절을 만든 국민 레시피",
+      "mediaReviewSummary": "순두부찌개보다 맛있고 간편하다는 반응을 얻으며 열라면 품절을 만든 레시피예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -3174,9 +3174,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "냄비에 물 300ml(평소의 60%)와 라면 스프 1봉, 다진 마늘 반 큰술을 넣고 끓입니다.",
-      "순두부를 반으로 갈라 큼직하게 툭툭 넣고 끓어오르면 라면 면을 넣고 3분간 끓입니다.",
-      "가운데에 계란을 톡 깨 넣고 대파와 통후추를 넉넉하게 갈아 뿌려 완성합니다."
+      "냄비에 물 300ml(평소의 60%)와 라면 스프 1봉, 다진 마늘 반 큰술을 넣고 끓여요.",
+      "순두부를 반으로 갈라 큼직하게 툭툭 넣고 끓어오르면 라면 면을 넣어 3분간 끓여요.",
+      "가운데에 계란을 톡 깨 넣고 대파와 통후추를 넉넉하게 갈아 뿌려 완성해요."
     ],
     "simpleRecipeEn": [
       "Bring 300ml water (less than standard) to a boil with ramen seasoning powder and 1/2 tbsp minced garlic.",
@@ -3211,7 +3211,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 10,
     "difficulty": "쉬움",
-    "description": "배우 진서연의 초간단 노밀가루 다이어트 간식! 달콤한 찐고구마와 꿀맛밤을 으깨어 동글동글 빚은 뒤 고소한 카스텔라 콩가루를 묻힌 핑거푸드 경단.",
+    "description": "밀가루 없이 찐 고구마와 맛밤을 으깨어 빚은 달콤 고구마 밤 경단이에요. 볶은 콩가루를 골고루 묻혀 한입에 집어 먹기 좋은 간편한 간식이에요.",
     "descriptionEn": "Jin Seo-yeon's guilt-free flourless dessert truffles made from mashed honey sweet potatoes and chestnuts rolled in roasted bean powder.",
     "imageUrl": "/images/menus/tv-022-sweetpotatochestnu.jpg",
     "caloriesApprox": 290,
@@ -3219,7 +3219,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "KBS2 편스토랑",
       "broadcastDate": "2024.06.20",
       "episodeTitle": "진서연 유지어터 꿀맛 다이어트 디저트 편",
-      "mediaReviewSummary": "설탕과 밀가루 없이 천연 단맛으로 달콤함과 포만감을 완벽하게 잡은 디저트",
+      "mediaReviewSummary": "설탕과 밀가루 없이 고구마와 밤의 단맛으로 달콤함과 포만감을 잡은 디저트예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -3251,9 +3251,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "찐 고구마와 맛밤을 볼에 넣고 포크나 매셔로 부드럽게 으깨어 섞어줍니다.",
-      "알룰로스 1큰술과 시나몬 가루를 살짝 넣어 반죽한 뒤 한입 크기로 동글동글 빚어줍니다.",
-      "접시에 볶은 콩가루를 펼쳐 경단을 굴려 골고루 묻혀내어 완성합니다."
+      "찐 고구마와 맛밤을 볼에 넣고 포크나 으깨는 도구로 부드럽게 으깨며 섞어요.",
+      "알룰로스 1큰술과 시나몬 가루를 살짝 넣어 반죽한 뒤 한입 크기로 동글동글 빚어요.",
+      "접시에 볶은 콩가루를 펼쳐 경단을 굴려 골고루 묻혀 완성해요."
     ],
     "simpleRecipeEn": [
       "Mash steamed sweet potatoes and roasted chestnuts in a bowl until smooth and evenly combined.",
@@ -3288,7 +3288,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 25,
     "difficulty": "보통",
-    "description": "성시경이 감탄한 몽탄 스타일 우대갈비! 짚불 훈연 향이 가득 밴 두툼한 소 꽃갈비를 달콤 짭조름한 특제 간장 양념에 구워 뼈째 즐기는 육즙 폭탄 바베큐.",
+    "description": "훈연 향이 밴 두툼한 소 우대갈비를 양념과 함께 구워 먹는 우대갈비 요리예요. 그릴 팬에서 겉면을 노릇하게 구운 뒤 에어프라이어로 속까지 촉촉하게 익혀 구운 양파와 생와사비를 곁들여요.",
     "descriptionEn": "Sung Si-kyung's favorite Korean smoked beef short rib barbecue grilled on bone with sweet soy marinade and served with wasabi.",
     "imageUrl": "/images/menus/tv-023-smokedbeefshortrib.jpg",
     "caloriesApprox": 750,
@@ -3296,7 +3296,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       "showName": "유튜브 성시경의 먹을텐데",
       "broadcastDate": "2023.11.20",
       "episodeTitle": "성시경 먹을텐데 삼각지 짚불 훈연 우대갈비 편",
-      "mediaReviewSummary": "입안에 넣자마자 스모키한 훈연 향과 촉촉한 마블링 육즙이 터져 나오는 극찬의 소갈비",
+      "mediaReviewSummary": "훈연 향과 촉촉한 육즙이 어우러지는 소갈비 요리예요.",
       "deliveryType": "rocket",
       "hasProductMatch": true
     },
@@ -3328,9 +3328,9 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "우대갈비에 훈연 오일과 허브솔트를 발라 20분간 마리네이드합니다.",
-      "뜨겁게 달군 그릴 팬에 우대갈비의 겉면을 사방으로 시어링하여 마이야르 반응을 만듭니다.",
-      "에어프라이어 180도에서 15분간 구워 속까지 촉촉하게 익힌 뒤 뼈에서 살을 발라내어 생와사비, 구운 양파와 함께 즐깁니다."
+      "우대갈비에 훈연 오일과 허브솔트를 발라 20분간 재워 둬요.",
+      "뜨겁게 달군 그릴 팬에 우대갈비 겉면을 사방으로 노릇하게 구워 풍미를 살려요.",
+      "에어프라이어 180도에서 15분간 구워 속까지 촉촉하게 익힌 뒤 뼈에서 살을 발라 생와사비, 구운 양파와 함께 먹어요."
     ],
     "simpleRecipeEn": [
       "Marinate beef short ribs with smoked oil, coarse sea salt, and black pepper for 20 minutes.",
@@ -3363,7 +3363,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 13,
     "difficulty": "보통",
-    "description": "2023년 3월 7일 유튜브 성시경 먹을텐데에서 소개된 메뉴입니다. 생칼국수를 가리비, 바지락, 새우로 우려낸 국물에 넣습니다.",
+    "description": "가리비, 바지락, 새우로 진하게 우려낸 국물에 생칼국수를 넣어 끓인 대부도 해물 손칼국수예요. 해물을 먼저 끓여 건져 둔 뒤 면을 삶고 마지막에 다시 올려 면이 퍼지지 않게 마무리해요.",
     "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2023.03.07. Simmer fresh knife-cut noodles in a broth built from scallops, clams, and shrimp.",
     "imageUrl": "/images/menus/tv-024-daebudoseafoodkalg.jpg",
     "caloriesApprox": 520,
@@ -3411,10 +3411,10 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "조리 전에 재료를 모두 계량해 둡니다. 가리비 1팩, 바지락 1팩, 새우가 있으면 해감한 뒤 물기를 뺍니다. 생칼국수 1팩은 채반에 펼칩니다.",
-      "냄비에 물 900ml와 해물을 넣고 중불에서 5분간 끓여 국물을 만든 뒤 해물은 건집니다.",
-      "국물에 국간장 1큰술과 다진 마늘을 넣고 칼국수를 넣어 4분간 끓입니다.",
-      "건져 둔 해물과 대파를 다시 올립니다. 2023년 3월 7일 유튜브 성시경 먹을텐데처럼 면이 퍼지기 전에 불을 끄세요."
+      "조리 전에 재료를 미리 준비해요. 가리비 1팩, 바지락 1팩, 새우 1팩은 해감한 뒤 물기를 빼고, 생칼국수 1팩은 채반에 펼쳐요.",
+      "냄비에 물 900ml와 해물을 넣고 중불에서 5분간 끓여 국물을 낸 뒤 해물은 건져요.",
+      "국물에 국간장 1큰술과 다진 마늘을 넣고 칼국수를 넣어 4분간 끓여요.",
+      "건져 둔 해물과 대파를 다시 올리고 면이 퍼지기 전에 불을 꺼요."
     ],
     "simpleRecipeEn": [
       "Measure everything first. Clean the shellfish and separate 생칼국수.",
@@ -3448,7 +3448,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 14,
     "difficulty": "쉬움",
-    "description": "2024년 1월 10일 유튜브 성시경 먹을텐데에서 소개된 메뉴입니다. 돼지앞다리살과 제육양념, 대파를 센 불에 볶아 덮밥을 만듭니다.",
+    "description": "돼지앞다리살과 제육양념, 대파를 센 불에 빠르게 볶아 밥 위에 올린 숯불 제육덮밥이에요. 양념이 타기 직전에 불을 끄고 어슷 썬 대파를 마지막에 넣어 향을 살리는 게 포인트예요.",
     "descriptionEn": "From 유튜브 성시경 먹을텐데 on 2024.01.10. Stir-fry pork shoulder with spicy sauce and scallions for a rice bowl.",
     "imageUrl": "/images/menus/tv-025-smokyfirejeyukrice.jpg",
     "caloriesApprox": 620,
@@ -3488,10 +3488,10 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "돼지앞다리살 1팩은 키친타월로 닦아 얇게 썰고, 제육양념 1팩과 대파 1팩를 준비합니다. 대파는 어슷하게 썹니다.",
-      "팬이 충분히 달궈지면 고기를 올려 중강불에서 3분간 볶아 겉면을 먼저 익힙니다.",
-      "제육양념을 넣고 3분간 졸인 뒤 대파를 마지막 1분에 넣습니다.",
-      "밥 위에 올립니다. 2024년 1월 10일 유튜브 성시경 먹을텐데 버전은 양념을 타기 직전에 불을 끄는 것이 포인트입니다."
+      "돼지앞다리살 1팩은 키친타월로 닦아 얇게 썰고, 제육양념 1팩과 대파 1팩을 준비해 대파는 어슷하게 썰어요.",
+      "팬이 충분히 달궈지면 고기를 올려 중강불에서 3분간 볶아 겉면을 먼저 익혀요.",
+      "제육양념을 넣고 3분간 졸인 뒤 대파는 마지막 1분에 넣어요.",
+      "양념이 타기 직전에 불을 끄고 밥 위에 올려 완성해요."
     ],
     "simpleRecipeEn": [
       "Dry and slice 돼지앞다리살. Slice the scallions.",
@@ -3525,7 +3525,7 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     ],
     "cookingTimeMinutes": 16,
     "difficulty": "쉬움",
-    "description": "2024년 10월 1일 넷플릭스 흑백요리사에서 소개된 메뉴입니다. 브리치즈를 구워 얼그레이 하이볼과 함께 냅니다.",
+    "description": "꿀고구마와 맛밤을 우유에 갈아 걸쭉하고 부드럽게 끓이는 군고구마 밤 크림스프예요. 고구마를 먼저 익혀 껍질을 벗기고, 핸드블렌더로 곱게 갈아 마무리해요.",
     "descriptionEn": "From 넷플릭스 흑백요리사 on 2024.10.01. Bake brie and serve it with an earl-grey highball.",
     "imageUrl": "/images/menus/tv-022-sweetpotatochestnu.jpg",
     "caloriesApprox": 290,
@@ -3565,10 +3565,10 @@ export const TV_SHOW_MENUS: MenuItem[] = [
       }
     ],
     "simpleRecipe": [
-      "조리 전에 재료를 모두 계량해 둡니다. CJ맛밤 1팩은 윗면을 십자로 칼집 내고 180도 오븐에서 8분간 구워 속이 녹게 합니다.",
-      "꿀고구마 1팩 30ml와 신선우유 1팩, 얼음을 잔에 넣어 가볍게 섞습니다. 저어서 탄산을 빼지 않습니다.",
-      "치즈 옆에 크래커나 바게트를 두고, 하이볼은 따로 따릅니다.",
-      "치즈가 식기 전에 먹습니다. 2024년 10월 1일 넷플릭스 흑백요리사의 조합은 따뜻한 치즈와 차가운 잔입니다."
+      "조리 전에 재료를 모두 계량해 둬요. 꿀고구마 1팩은 전자레인지에 5분 쪄서 껍질을 벗기고, CJ맛밤 1팩은 잘게 썰어요.",
+      "냄비에 고구마, 밤, 신선우유 1팩을 넣고 중불에서 5분간 끓여요.",
+      "핸드블렌더로 곱게 간 뒤, 농도를 보면서 우유를 2큰술씩 더해요. 덩어리가 남으면 한 번 더 갈아 주세요.",
+      "소금 한 꼬집과 후추로 간을 맞추고 밤 조각을 올려 마무리해요."
     ],
     "simpleRecipeEn": [
       "Measure everything first. Score CJ맛밤 and bake it at 180°C for 8 minutes until soft.",
@@ -3579,5 +3579,316 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     "usOptionName": "Sweet Potato Chestnut Soup Chef Meal Kit",
     "amazonMealkitKeyword": "Sweet Potato Chestnut Soup Kit",
     "instacartKeyword": "꿀고구마  CJ맛밤  신선우유"
+  },
+  {
+    "id": "tv-113-kimshinyoungpotatochippizza",
+    "name": "[MBC 나 혼자 산다] 김신영 감자칩 피자",
+    "nameEn": "[MBC I Live Alone] Kim Shin-young Potato Chip Pizza",
+    "category": "tv_show",
+    "mealTime": [
+      "snack",
+      "late_night"
+    ],
+    "tags": [
+      "#방송화제",
+      "#최신레시피",
+      "#2026년11월",
+      "#나혼자산다",
+      "#김신영",
+      "#감자칩피자",
+      "#간단간식"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#ViralRecipe",
+      "#November2026",
+      "#PotatoChipPizza"
+    ],
+    "cookingTimeMinutes": 15,
+    "difficulty": "쉬움",
+    "description": "2026년 11월 20일 MBC 나 혼자 산다에서 김신영이 만든 감자칩 피자예요. 도우 없이 감자칩을 바닥에 깔고 케첩, 소시지, 옥수수, 모짜렐라 치즈를 올려 구워요. 방송에서는 이어서 김치손칼국수까지 먹는 '피칼코스'를 보여 줬고, 이 장면이 그날 방송의 '최고의 1분'이 됐어요. 아래 분량은 방송을 보고 따라 만드는 가정용 버전이라 방송에 나온 양과는 달라요.",
+    "descriptionEn": "A no-dough pizza made on potato chips, topped with ketchup, sausage, corn, and mozzarella, as made by Kim Shin-young on MBC I Live Alone on November 20, 2026. The amounts below are a home version, not the amounts shown on air.",
+    "imageUrl": "/images/menus/tv-113-kimshinyoungpotatochippizza.jpg",
+    "tvFeature": {
+      "showName": "MBC 나 혼자 산다",
+      "broadcastDate": "2026.11.20",
+      "episodeTitle": "김신영 감자칩 피자 & 김치손칼국수 피칼코스 편",
+      "mediaReviewSummary": "도우 없이 감자칩 위에 케첩, 소시지, 옥수수, 치즈를 올려 만든 피자예요. 이어진 김치손칼국수와 함께 '피칼코스'로 소개됐고, 이 장면이 이날 방송의 최고의 1분이었어요.",
+      "deliveryType": "rocket",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "감자칩 비엔나소시지 스위트콘 모짜렐라 치즈",
+    "ingredients": [
+      {
+        "name": "감자칩",
+        "nameEn": "Potato Chips",
+        "amount": "1봉지(약 100g)",
+        "coupangKeyword": "감자칩",
+        "amazonKeyword": "potato chips",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "케첩",
+        "nameEn": "Ketchup",
+        "amount": "3큰술",
+        "coupangKeyword": "토마토 케첩",
+        "amazonKeyword": "ketchup",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "비엔나소시지",
+        "nameEn": "Vienna Sausage",
+        "amount": "100g",
+        "coupangKeyword": "비엔나소시지",
+        "amazonKeyword": "vienna sausage",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "스위트콘",
+        "nameEn": "Sweet Corn",
+        "amount": "4큰술",
+        "coupangKeyword": "스위트콘 통조림",
+        "amazonKeyword": "canned sweet corn",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "모짜렐라 치즈",
+        "nameEn": "Mozzarella Cheese",
+        "amount": "100g",
+        "coupangKeyword": "피자용 모짜렐라 치즈",
+        "amazonKeyword": "shredded mozzarella",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "오븐이나 에어프라이어를 180도로 예열해요. 감자칩 1봉지(약 100g)는 너무 잘게 부서지지 않게 봉지를 뜯어요.",
+      "오븐용 접시나 에어프라이어 용기에 종이호일을 깔고 감자칩을 한 겹으로 넓게 펴요. 도우 대신 감자칩이 바닥이 돼요.",
+      "감자칩 위에 케첩 3큰술을 숟가락 뒷면으로 얇게 펴 발라요.",
+      "비엔나소시지 100g은 한입 크기로 썰고, 물기를 뺀 스위트콘 4큰술과 함께 골고루 올려요.",
+      "모짜렐라 치즈 100g을 위에 덮고 180도에서 5~7분 구워요. 치즈가 녹고 가장자리가 노릇해지면 꺼내서 바로 먹어요."
+    ],
+    "simpleRecipeEn": [
+      "Preheat the oven or air fryer to 180°C. Open a 100g bag of potato chips without crushing them too much.",
+      "Line an oven dish or air fryer basket with parchment and spread the chips in one wide layer. The chips replace the dough.",
+      "Spread 3 tablespoons of ketchup thinly over the chips with the back of a spoon.",
+      "Slice 100g Vienna sausages into bite-size pieces and scatter them with 4 tablespoons of drained sweet corn.",
+      "Cover with 100g mozzarella and bake at 180°C for 5 to 7 minutes. Take it out when the cheese melts and the edges turn golden, and eat right away."
+    ],
+    "usOptionName": "Potato Chip Pizza Home Kit",
+    "amazonMealkitKeyword": "Potato Chips Vienna Sausage Sweet Corn Shredded Mozzarella",
+    "instacartKeyword": "potato chips vienna sausage sweet corn mozzarella ketchup"
+  },
+  {
+    "id": "tv-114-kimshinyoungbomdongbibimnoodle",
+    "name": "[MBC 나 혼자 산다] 김신영 봄동비빔국수",
+    "nameEn": "[MBC I Live Alone] Kim Shin-young Spring Cabbage Bibim Noodles",
+    "category": "tv_show",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#방송화제",
+      "#최신레시피",
+      "#2026년12월",
+      "#나혼자산다",
+      "#김신영",
+      "#봄동비빔국수",
+      "#양념게장"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#ViralRecipe",
+      "#December2026",
+      "#BibimNoodles"
+    ],
+    "cookingTimeMinutes": 20,
+    "difficulty": "쉬움",
+    "description": "2026년 12월 25일 MBC 나 혼자 산다에서 김신영이 만든 봄동비빔국수예요. 봄동과 국수를 큰 대야에 담고 김신영의 특제 양념게장 소스로 손으로 비벼 먹어요. 이날 방송은 구성환, 김신영, 이선민의 덩어리즈 연말 파티였고, 이 장면이 분당 최고 시청률 5.8%를 기록했어요. 구성환은 이 국수를 두고 \"비빔국수 1등\"이라고 했어요. 아래 분량은 방송을 보고 따라 만드는 가정용 버전이고, 양념게장 소스도 집에서 쉽게 만드는 버전이에요.",
+    "descriptionEn": "Spring cabbage and noodles mixed by hand with Kim Shin-young's special marinated crab sauce, from MBC I Live Alone on December 25, 2026. The amounts below are a home version, not the amounts shown on air.",
+    "imageUrl": "/images/menus/tv-114-kimshinyoungbomdongbibimnoodle.jpg",
+    "tvFeature": {
+      "showName": "MBC 나 혼자 산다",
+      "broadcastDate": "2026.12.25",
+      "episodeTitle": "덩어리즈 연말 파티 (구성환, 김신영, 이선민)",
+      "mediaReviewSummary": "봄동과 국수를 큰 대야에 담고 특제 양념게장 소스로 비빈 봄동비빔국수예요. 이 장면이 이날 방송 분당 최고 시청률 5.8%를 기록했고, 구성환은 \"비빔국수 1등\"이라고 했어요.",
+      "deliveryType": "rocket",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "봄동 소면 양념게장",
+    "ingredients": [
+      {
+        "name": "봄동",
+        "nameEn": "Spring Cabbage (Bomdong)",
+        "amount": "1포기(약 300g)",
+        "coupangKeyword": "봄동",
+        "amazonKeyword": "spring cabbage",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "소면",
+        "nameEn": "Thin Wheat Noodles (Somyeon)",
+        "amount": "200g",
+        "coupangKeyword": "소면",
+        "amazonKeyword": "somyeon noodles",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "양념게장",
+        "nameEn": "Marinated Crab in Spicy Sauce",
+        "amount": "150g",
+        "coupangKeyword": "양념게장",
+        "amazonKeyword": "marinated crab",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "고춧가루",
+        "nameEn": "Korean Chili Powder",
+        "amount": "1큰술",
+        "coupangKeyword": "고춧가루",
+        "amazonKeyword": "Korean chili powder",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "식초",
+        "nameEn": "Vinegar",
+        "amount": "1큰술",
+        "coupangKeyword": "식초",
+        "amazonKeyword": "vinegar",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "참기름",
+        "nameEn": "Sesame Oil",
+        "amount": "1큰술",
+        "coupangKeyword": "참기름",
+        "amazonKeyword": "sesame oil",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "통깨",
+        "nameEn": "Sesame Seeds",
+        "amount": "1작은술",
+        "coupangKeyword": "통깨",
+        "amazonKeyword": "sesame seeds",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "봄동 1포기(약 300g)는 밑동을 자르고 잎을 한 장씩 떼어 찬물에 흔들어 씻은 뒤 물기를 빼요. 먹기 좋은 크기로 썰어요.",
+      "양념게장 150g은 살을 발라 잘게 찢고, 게장 양념 3큰술을 따로 받아 둬요. 받은 양념에 고춧가루 1큰술, 식초 1큰술, 참기름 1큰술을 섞어 비빔 소스를 만들어요.",
+      "끓는 물에 소면 200g을 넣고 3~4분 삶아요. 중간에 찬물을 한 번 넣어 넘치지 않게 해요.",
+      "삶은 소면은 찬물에 여러 번 헹궈 전분을 빼고 물기를 꽉 짜요.",
+      "큰 대야에 소면, 봄동, 찢은 게살, 비빔 소스를 넣고 골고루 비벼요. 그릇에 담고 통깨 1작은술을 뿌려요."
+    ],
+    "simpleRecipeEn": [
+      "Trim the base of 1 spring cabbage (about 300g), separate the leaves, rinse them in cold water, drain, and cut into bite-size pieces.",
+      "Pick the meat from 150g marinated crab and shred it, keeping 3 tablespoons of the crab sauce. Mix that sauce with 1 tablespoon chili powder, 1 tablespoon vinegar, and 1 tablespoon sesame oil.",
+      "Boil 200g somyeon noodles for 3 to 4 minutes, adding cold water once so the pot does not boil over.",
+      "Rinse the noodles several times in cold water to remove starch and squeeze out the water.",
+      "Put the noodles, spring cabbage, shredded crab, and sauce in a large basin and mix well. Serve with 1 teaspoon sesame seeds."
+    ],
+    "usOptionName": "Spring Cabbage Bibim Noodles Home Kit",
+    "amazonMealkitKeyword": "Spring Cabbage Somyeon Marinated Crab",
+    "instacartKeyword": "spring cabbage somyeon noodles marinated crab"
+  },
+  {
+    "id": "tv-115-kimshinyoungbomdongjeon",
+    "name": "[MBC 나 혼자 산다] 김신영 봄동전",
+    "nameEn": "[MBC I Live Alone] Kim Shin-young Spring Cabbage Pancake",
+    "category": "tv_show",
+    "mealTime": [
+      "lunch",
+      "dinner",
+      "snack"
+    ],
+    "tags": [
+      "#방송화제",
+      "#최신레시피",
+      "#2026년12월",
+      "#나혼자산다",
+      "#김신영",
+      "#봄동전",
+      "#전"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#ViralRecipe",
+      "#December2026",
+      "#KoreanPancake"
+    ],
+    "cookingTimeMinutes": 20,
+    "difficulty": "쉬움",
+    "description": "2026년 12월 25일 MBC 나 혼자 산다 덩어리즈 연말 파티에서 김신영이 차린 봄동전이에요. 김신영이 할머니 레시피로 준비한 상차림에 양념게장, 수육, 봄동전, 수정과와 함께 올랐어요. 봄동 잎에 부침가루 반죽을 얇게 입혀 노릇하게 부쳐요. 아래 분량은 방송을 보고 따라 만드는 가정용 버전이라 방송에 나온 양과는 달라요.",
+    "descriptionEn": "Spring cabbage pancakes from the year-end party on MBC I Live Alone on December 25, 2026, part of Kim Shin-young's grandmother-recipe spread with marinated crab, boiled pork, and cinnamon punch. The amounts below are a home version, not the amounts shown on air.",
+    "imageUrl": "/images/menus/tv-115-kimshinyoungbomdongjeon.jpg",
+    "tvFeature": {
+      "showName": "MBC 나 혼자 산다",
+      "broadcastDate": "2026.12.25",
+      "episodeTitle": "덩어리즈 연말 파티 (구성환, 김신영, 이선민) 할머니 레시피 상차림",
+      "mediaReviewSummary": "김신영이 할머니 레시피로 차린 상차림에 양념게장, 수육, 수정과와 함께 오른 봄동전이에요.",
+      "deliveryType": "rocket",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "봄동 부침가루",
+    "ingredients": [
+      {
+        "name": "봄동",
+        "nameEn": "Spring Cabbage (Bomdong)",
+        "amount": "1/2포기(약 150g)",
+        "coupangKeyword": "봄동",
+        "amazonKeyword": "spring cabbage",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "부침가루",
+        "nameEn": "Korean Pancake Mix",
+        "amount": "1컵(120g)",
+        "coupangKeyword": "부침가루",
+        "amazonKeyword": "Korean pancake mix",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "달걀",
+        "nameEn": "Egg",
+        "amount": "1개",
+        "coupangKeyword": "달걀",
+        "amazonKeyword": "egg",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "식용유",
+        "nameEn": "Cooking Oil",
+        "amount": "3큰술",
+        "coupangKeyword": "식용유",
+        "amazonKeyword": "cooking oil",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "소금",
+        "nameEn": "Salt",
+        "amount": "약간",
+        "coupangKeyword": "소금",
+        "amazonKeyword": "salt",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "봄동 1/2포기(약 150g)는 잎을 한 장씩 떼어 찬물에 씻고 물기를 빼요. 잎이 크면 반으로 잘라요.",
+      "볼에 부침가루 1컵(120g), 찬물 3/4컵, 소금 한 꼬집을 넣고 멍울이 없게 풀어요. 달걀 1개를 풀어 따로 둬요.",
+      "팬에 식용유를 두르고 중불로 달궈요. 봄동 잎에 반죽을 얇게 입힌 뒤 달걀물에 한 번 담갔다 팬에 올려요.",
+      "한쪽 면이 노릇해지면 뒤집어 2분 정도 더 부쳐요. 가장자리가 바삭해지면 접시에 담아요.",
+      "간장 2큰술에 식초 1작은술을 섞은 초간장을 곁들여요."
+    ],
+    "simpleRecipeEn": [
+      "Separate the leaves of half a spring cabbage (about 150g), rinse in cold water, and drain. Cut large leaves in half.",
+      "Mix 1 cup (120g) pancake mix, 3/4 cup cold water, and a pinch of salt until smooth. Beat 1 egg separately.",
+      "Heat oil in a pan over medium heat. Coat each leaf thinly with batter, dip it in the egg, and place it in the pan.",
+      "When one side is golden, flip and cook about 2 minutes more. Plate when the edges are crisp.",
+      "Serve with a dipping sauce of 2 tablespoons soy sauce mixed with 1 teaspoon vinegar."
+    ],
+    "usOptionName": "Spring Cabbage Pancake Home Kit",
+    "amazonMealkitKeyword": "Spring Cabbage Korean Pancake Mix",
+    "instacartKeyword": "spring cabbage pancake mix eggs"
   }
 ];
