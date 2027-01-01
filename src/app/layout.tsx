@@ -85,6 +85,7 @@ export const metadata: Metadata = {
     other: {
       'naver-site-verification':
         process.env.NEXT_PUBLIC_NAVER_SITE_VERIFICATION || 'c2f6850e01b6755f71ec076e1222e3f842d98900',
+      'p:domain_verify': 'e6b0ccab62df0e26051658626efbcdda',
     },
   },
   other: {
