@@ -1,21 +1,22 @@
 'use client';
 
 import React, { useState, useMemo, useEffect } from 'react';
-import Link from 'next/link';
 import { CountryMode, MenuItem } from '@/types/menu';
 import { CATEGORIES, THEME_TAGS, MENUS_DATA, matchMenuItemTheme } from '@/data/menus';
 import { Header } from '@/components/Header';
 import { TimeBanner } from '@/components/TimeBanner';
 import { CategoryFilter } from '@/components/CategoryFilter';
 import { MenuCard } from '@/components/MenuCard';
+import { HomeCategoryPreview } from '@/components/HomeCategoryPreview';
 import { MenuRoulette } from '@/components/MenuRoulette';
 import { MenuDetailModal } from '@/components/MenuDetailModal';
 import { SettingsModal } from '@/components/SettingsModal';
 import { Footer } from '@/components/Footer';
 import { SeasonHero } from '@/components/SeasonHero';
 import { WinterPicks } from '@/components/WinterPicks';
-import { isWinterTheme } from '@/config/season';
+import { isSeasonalTheme, isWinterTheme } from '@/config/season';
 import { getWinterPicks } from '@/lib/winterPicks';
+import { getLatestBroadcastMenus, latestBroadcastLead } from '@/lib/latestBroadcasts';
 import {
   getFavoriteMenuIds,
   toggleFavoriteMenuId,
@@ -25,6 +26,70 @@ import {
 import { Sparkles, Utensils, HelpCircle, Compass, X, RotateCcw, Tv } from 'lucide-react';
 import { getAssetPath } from '@/lib/assets';
 import { absoluteUrl } from '@/lib/seo';
+
+function LatestBroadcastSection({
+  countryMode,
+  items,
+  lead,
+}: {
+  countryMode: CountryMode;
+  items: MenuItem[];
+  lead: string;
+}) {
+  return (
+    <section className="mb-6 sm:mb-8" aria-labelledby="latest-broadcast-heading">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'ItemList',
+            name: '최신 방송 화제 레시피',
+            itemListElement: items.map((item, index) => ({
+              '@type': 'ListItem',
+              position: index + 1,
+              url: absoluteUrl(`/menu/${item.id}`),
+              name: item.name,
+            })),
+          }),
+        }}
+      />
+      <div className="flex items-end justify-between gap-3 mb-3 px-1">
+        <div>
+          <h2 id="latest-broadcast-heading" className="text-lg sm:text-xl font-black text-gray-900 flex items-center gap-2">
+            <Tv className="w-5 h-5 text-purple-600" />
+            최신 방송 화제 레시피
+          </h2>
+          <p className="text-xs sm:text-sm text-gray-500 mt-1">{lead}</p>
+        </div>
+      </div>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        {items.map((item) => (
+          <a
+            key={item.id}
+            href={`/menu/${item.id}`}
+            className="group flex gap-3 bg-white border border-purple-100 rounded-2xl p-3 shadow-2xs hover:border-purple-300 hover:shadow-md transition-all"
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={getAssetPath(item.imageUrl)}
+              alt={item.name}
+              className="w-20 h-20 rounded-xl object-cover flex-shrink-0 bg-gray-100"
+            />
+            <span className="min-w-0">
+              <span className="block text-[11px] font-bold text-purple-700">
+                {[item.tvFeature?.showName, item.tvFeature?.broadcastDate].filter(Boolean).join(' · ')}
+              </span>
+              <span className="block text-sm font-black text-gray-900 group-hover:text-red-600 line-clamp-2 mt-1">
+                {countryMode === 'KR' ? item.name : item.nameEn}
+              </span>
+            </span>
+          </a>
+        ))}
+      </div>
+    </section>
+  );
+}
 
 export default function Home() {
   const [countryMode, setCountryMode] = useState<CountryMode>('KR');
@@ -142,21 +207,15 @@ export default function Home() {
     return filteredMenus.slice(0, visibleCount);
   }, [filteredMenus, visibleCount]);
 
-  const latestBroadcasts = useMemo(() => {
-    return MENUS_DATA.filter(
-      (item) =>
-        item.tvFeature?.broadcastDate?.startsWith('2026.11') ||
-        item.tvFeature?.broadcastDate?.startsWith('2026.12') ||
-        item.tags.includes('#2026년11월') ||
-        item.tags.includes('#2026년12월')
-    ).sort((a, b) => (b.tvFeature?.broadcastDate || '').localeCompare(a.tvFeature?.broadcastDate || ''));
-  }, []);
+  const latestBroadcasts = useMemo(() => getLatestBroadcastMenus(MENUS_DATA), []);
+  const broadcastLead = useMemo(() => latestBroadcastLead(latestBroadcasts), [latestBroadcasts]);
 
   const showLatestBroadcasts =
     latestBroadcasts.length > 0 &&
     searchQuery.trim() === '' &&
     (selectedCategory === 'all' || selectedCategory === 'tv_show') &&
     selectedTag === 'all';
+  const promoteLatestBroadcasts = showLatestBroadcasts && latestBroadcasts.length >= 3;
 
   const handleSelectCategory = (cat: string) => {
     setSelectedCategory(cat);
@@ -211,11 +270,19 @@ export default function Home() {
       />
 
       <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6">
-        {isWinterTheme && (
+        {isSeasonalTheme && (
           <SeasonHero
             countryMode={countryMode}
             onShowSoups={() => browseTheme('soup_warm')}
             onShowParty={() => browseTheme('party_special')}
+          />
+        )}
+
+        {promoteLatestBroadcasts && (
+          <LatestBroadcastSection
+            countryMode={countryMode}
+            items={latestBroadcasts}
+            lead={broadcastLead}
           />
         )}
 
@@ -268,60 +335,12 @@ export default function Home() {
           />
         )}
 
-        {showLatestBroadcasts && (
-          <section className="mb-6 sm:mb-8" aria-labelledby="latest-broadcast-heading">
-            <script
-              type="application/ld+json"
-              dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                  '@context': 'https://schema.org',
-                  '@type': 'ItemList',
-                  name: '최신 방송 화제 레시피',
-                  itemListElement: latestBroadcasts.map((item, index) => ({
-                    '@type': 'ListItem',
-                    position: index + 1,
-                    url: absoluteUrl(`/menu/${item.id}`),
-                    name: item.name,
-                  })),
-                }),
-              }}
-            />
-            <div className="flex items-end justify-between gap-3 mb-3 px-1">
-              <div>
-                <h2 id="latest-broadcast-heading" className="text-lg sm:text-xl font-black text-gray-900 flex items-center gap-2">
-                  <Tv className="w-5 h-5 text-purple-600" />
-                  최신 방송 화제 레시피
-                </h2>
-                <p className="text-xs sm:text-sm text-gray-500 mt-1">
-                  2026년 12월 25일 MBC 나 혼자 산다 김신영 봄동 요리와 12월 24일 KBS2 신상출시 편스토랑 연말 특집 3부, 12월 17일 연말 특집, MBN 알토란, 11월 KBS2 신상출시 편스토랑·MBC 전지적 참견 시점·MBC 나 혼자 산다에서 소개된 메뉴입니다.
-                </p>
-              </div>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-              {latestBroadcasts.map((item) => (
-                <Link
-                  key={item.id}
-                  href={`/menu/${item.id}`}
-                  className="group flex gap-3 bg-white border border-purple-100 rounded-2xl p-3 shadow-2xs hover:border-purple-300 hover:shadow-md transition-all"
-                >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={getAssetPath(item.imageUrl)}
-                    alt={item.name}
-                    className="w-20 h-20 rounded-xl object-cover flex-shrink-0 bg-gray-100"
-                  />
-                  <span className="min-w-0">
-                    <span className="block text-[11px] font-bold text-purple-700">
-                      {[item.tvFeature?.showName, item.tvFeature?.broadcastDate].filter(Boolean).join(' · ')}
-                    </span>
-                    <span className="block text-sm font-black text-gray-900 group-hover:text-red-600 line-clamp-2 mt-1">
-                      {countryMode === 'KR' ? item.name : item.nameEn}
-                    </span>
-                  </span>
-                </Link>
-              ))}
-            </div>
-          </section>
+        {showLatestBroadcasts && !promoteLatestBroadcasts && (
+          <LatestBroadcastSection
+            countryMode={countryMode}
+            items={latestBroadcasts}
+            lead={broadcastLead}
+          />
         )}
 
         {/* 카테고리 & 검색 필터 */}
@@ -349,6 +368,13 @@ export default function Home() {
                   : '엄선된 레시피'}
               </span>
             </div>
+
+            <a
+              href="/recipes"
+              className="text-[11px] text-red-700 font-bold underline underline-offset-2"
+            >
+              전체 레시피 목록
+            </a>
 
             {selectedCategory === 'all' && unexploredCount > 0 && (
               <span className="text-[11px] text-amber-700 font-bold bg-amber-50 border border-amber-200/60 px-2 py-0.5 rounded-md">
@@ -437,8 +463,9 @@ export default function Home() {
         </div>
         </div>
 
-        {/* 메뉴 카드 그리드 (점진적 최적화 렌더링) */}
-        {visibleMenus.length > 0 ? (
+        {selectedCategory === 'all' && selectedTag === 'all' && searchQuery.trim() === '' ? (
+          <HomeCategoryPreview countryMode={countryMode} onOpenDetail={(menu) => setSelectedMenuDetail(menu)} />
+        ) : visibleMenus.length > 0 ? (
           <>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {visibleMenus.map((menu) => (

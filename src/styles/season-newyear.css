@@ -1,0 +1,224 @@
+/*
+ * New Year / Seollal layer.
+ * Every rule is scoped to html.theme-newyear, which layout.tsx adds only when
+ * SEASONAL_THEME in src/config/season.ts is 'newyear'.
+ * Keep this light: banner, badge, and a warm color accent. Recipe photos stay untouched.
+ */
+
+html.theme-newyear {
+  --background: #f7f1e8;
+  --foreground: #2a1c14;
+
+  --color-white: #fffdf8;
+  --color-neutral-50: #f7f1e8;
+  --color-gray-50: #faf6ef;
+  --color-red-500: #b4232c;
+  --color-red-600: #931c24;
+  --color-amber-600: #8a5a10;
+}
+
+html.theme-newyear body {
+  background-color: #f7f1e8;
+  background-image:
+    radial-gradient(ellipse at 12% -8%, rgba(255, 253, 248, 0.95), transparent 40%),
+    radial-gradient(ellipse at 100% 0%, rgba(180, 35, 44, 0.07), transparent 34%);
+  color: #2a1c14;
+}
+
+html.theme-newyear .site-header {
+  background-color: rgba(255, 253, 248, 0.94);
+  border-bottom-color: transparent;
+}
+
+html.theme-newyear .site-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  pointer-events: none;
+  background: linear-gradient(90deg, #b4232c 0%, #b4232c 42%, #d4a24a 42%, #d4a24a 58%, #b4232c 58%, #b4232c 100%);
+}
+
+html.theme-newyear .season-logo {
+  background-image: linear-gradient(135deg, #b4232c 0%, #8a4b2f 100%);
+  box-shadow: 0 6px 14px rgba(180, 35, 44, 0.2);
+}
+
+html.theme-newyear .season-roulette-btn {
+  background-image: linear-gradient(90deg, #b4232c, #931c24);
+}
+
+html.theme-newyear .season-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.12rem 0.4rem;
+  border-radius: 999px;
+  background: #fff6ea;
+  color: #931c24;
+  border: 1px solid #e4c48a;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.2;
+  flex-shrink: 0;
+}
+
+html.theme-newyear .season-badge__icon {
+  width: 16px;
+  height: 12px;
+}
+
+html.theme-newyear .season-hero {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  margin-bottom: 0.25rem;
+  padding: 1.15rem 1.15rem 1.2rem;
+  border-radius: 1.5rem;
+  color: #fffdf8;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(246, 231, 193, 0.22), transparent 30%),
+    linear-gradient(115deg, #7a1c24 0%, #b4232c 48%, #8a4b2f 100%);
+  box-shadow: 0 12px 28px rgba(122, 28, 36, 0.16);
+}
+
+html.theme-newyear .season-hero__copy {
+  position: relative;
+  z-index: 1;
+  max-width: 38rem;
+}
+
+html.theme-newyear .season-hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0 0 0.45rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.14);
+  color: #f6e7c1;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+html.theme-newyear .season-hero__eyebrow-icon {
+  width: 22px;
+  height: 16px;
+}
+
+html.theme-newyear .season-hero__title {
+  margin: 0;
+  font-size: 1.65rem;
+  line-height: 1.2;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: #fffdf8;
+}
+
+html.theme-newyear .season-hero__lead {
+  margin: 0.45rem 0 0;
+  max-width: 34rem;
+  color: #f7f1e6;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  font-weight: 600;
+}
+
+html.theme-newyear .season-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+}
+
+html.theme-newyear .season-hero__btn {
+  min-height: 44px;
+  padding: 0.55rem 0.95rem;
+  border-radius: 0.9rem;
+  font-size: 0.86rem;
+  font-weight: 800;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+html.theme-newyear .season-hero__btn--solid {
+  background: #fffdf8;
+  color: #7a1c24;
+  border: 1px solid #fffdf8;
+}
+
+html.theme-newyear .season-hero__btn--solid:hover {
+  background: #f6e7c1;
+  border-color: #f6e7c1;
+}
+
+html.theme-newyear .season-hero__btn--ghost {
+  background: transparent;
+  color: #fffdf8;
+  border: 1px solid rgba(246, 231, 193, 0.85);
+}
+
+html.theme-newyear .season-hero__btn--ghost:hover {
+  background: rgba(255, 253, 248, 0.1);
+}
+
+html.theme-newyear .season-hero__btn:focus-visible {
+  outline: 2px solid #f6e7c1;
+  outline-offset: 2px;
+}
+
+html.theme-newyear .season-hero__art {
+  position: relative;
+  min-height: 132px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+html.theme-newyear .season-hero__table {
+  width: min(100%, 280px);
+  height: auto;
+}
+
+html.theme-newyear .season-hero__magpie {
+  position: absolute;
+  right: 0.2rem;
+  top: -0.2rem;
+  width: 72px;
+  height: 52px;
+}
+
+html.theme-newyear .site-footer {
+  border-top: 3px solid #d4a24a;
+}
+
+@media (min-width: 640px) {
+  html.theme-newyear .season-hero {
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    padding: 1.4rem 1.5rem 1.45rem;
+  }
+
+  html.theme-newyear .season-hero__title {
+    font-size: 2.15rem;
+  }
+
+  html.theme-newyear .season-hero__lead {
+    font-size: 1rem;
+  }
+
+  html.theme-newyear .season-hero__art {
+    min-height: 168px;
+  }
+
+  html.theme-newyear .season-hero__magpie {
+    width: 84px;
+    height: 60px;
+  }
+}

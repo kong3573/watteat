@@ -3,7 +3,8 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { CountryMode } from '@/types/menu';
-import { isWinterTheme } from '@/config/season';
+import { isNewYearTheme, isWinterTheme, siteCalendarYear } from '@/config/season';
+import { MagpieMark } from '@/components/season/MagpieMark';
 import { Settings, UtensilsCrossed, Rocket } from 'lucide-react';
 
 interface HeaderProps {
@@ -117,6 +118,12 @@ export const Header: React.FC<HeaderProps> = ({
               <Rocket className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-red-500 fill-red-500" />
               <span className="hidden sm:inline">로켓배송</span>
             </span>
+            {isNewYearTheme && (
+              <span className="season-badge" title={`${siteCalendarYear()}년 신년 에디션`}>
+                <MagpieMark className="season-badge__icon" />
+                <span className="hidden sm:inline">신년 에디션</span>
+              </span>
+            )}
             {isWinterTheme && (
               <span className="season-badge" title="12월 겨울 에디션">
                 <svg className="season-badge__icon" viewBox="0 0 24 24" aria-hidden="true">

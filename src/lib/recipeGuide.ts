@@ -1,4 +1,5 @@
 import { MenuItem } from '@/types/menu';
+import { recipeServing } from '@/lib/seo';
 
 export interface RecipeGuide {
   tips: string[];
@@ -157,6 +158,7 @@ export function buildRecipeGuide(menu: MenuItem): RecipeGuide {
     : category;
   const dish = shortDishName(menu.name);
   const customTips = (menu.tips || []).map((tip) => tip.trim()).filter(Boolean);
+  const serving = recipeServing(menu);
 
   return {
     tips: customTips.length > 0 ? customTips : defaultTips(menu),
@@ -172,7 +174,7 @@ export function buildRecipeGuide(menu: MenuItem): RecipeGuide {
     faqs: [
       {
         q: `${dish}${topic(dish)} 얼마나 걸리나요?`,
-        a: `재료 손질까지 약 ${menu.cookingTimeMinutes}분 걸려요. 난이도는 ${menu.difficulty}이고, 적힌 재료는 2인분 기준이에요.`,
+        a: `재료 손질까지 약 ${menu.cookingTimeMinutes}분 걸려요. 난이도는 ${menu.difficulty}이고, ${serving.faqKo}`,
       },
       {
         q: `${dish}에 준비할 재료는 무엇인가요?`,
@@ -186,7 +188,7 @@ export function buildRecipeGuide(menu: MenuItem): RecipeGuide {
     faqsEn: [
       {
         q: `How long does ${menu.nameEn} take?`,
-        a: `About ${menu.cookingTimeMinutes} minutes including prep. The difficulty is ${menu.difficulty}, and the listed amounts serve two.`,
+        a: `About ${menu.cookingTimeMinutes} minutes including prep. The difficulty is ${menu.difficulty}. ${serving.faqEn}`,
       },
       {
         q: `What ingredients does ${menu.nameEn} need?`,

@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "../styles/season-winter.css";
+@import "../styles/season-newyear.css";
 
 :root {
   --background: #ffffff;
@@ -24,4 +25,176 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.home-preview__section {
+  scroll-margin-top: 5rem;
+}
+
+.home-preview__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.7rem;
+  padding: 0 0.15rem;
+}
+
+.home-preview__title {
+  margin: 0;
+  scroll-margin-top: 5.5rem;
+  color: #1f2937;
+  font-size: 1.05rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.home-preview__count {
+  margin-left: 0.4rem;
+  color: #9ca3af;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.home-preview__more {
+  flex-shrink: 0;
+  color: #b4232c;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.home-preview__swipe {
+  display: flex;
+  gap: 0.7rem;
+  overflow-x: auto;
+  padding-bottom: 0.35rem;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.home-preview__grid {
+  display: none;
+}
+
+.home-preview__swipe .home-preview-card {
+  flex: 0 0 42%;
+  scroll-snap-align: start;
+}
+
+.home-preview__grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+@media (min-width: 640px) {
+  .home-preview__swipe {
+    display: none;
+  }
+
+  .home-preview__grid {
+    display: grid;
+  }
+}
+
+@media (min-width: 1024px) {
+  .home-preview__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.home-preview-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.home-preview-card__hit {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.home-preview-card__img {
+  width: 100%;
+  height: 6.5rem;
+  object-fit: cover;
+  background: #f3f4f6;
+}
+
+.home-preview-card__name {
+  display: -webkit-box;
+  margin: 0.55rem 0.7rem 0;
+  overflow: hidden;
+  color: #111827;
+  font-size: 0.86rem;
+  font-weight: 800;
+  line-height: 1.35;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.home-preview-card__meta {
+  margin: 0.2rem 0.7rem 0.45rem;
+  color: #6b7280;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.home-preview-card__link {
+  display: inline-block;
+  margin: 0 0.7rem 0.7rem;
+  color: #b4232c;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.recipe-index-nav__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  flex-shrink: 0;
+  min-height: 36px;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  background: #fff;
+  color: #374151;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.recipe-index-more summary {
+  cursor: pointer;
+  color: #b4232c;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.recipe-index-top {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 35;
+  min-height: 44px;
+  padding: 0.65rem 0.9rem;
+  border-radius: 999px;
+  background: #1f2937;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(17, 24, 39, 0.2);
 }

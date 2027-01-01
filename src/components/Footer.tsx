@@ -37,6 +37,12 @@ export const Footer: React.FC<FooterProps> = ({ countryMode }) => {
           </div>
 
           <nav aria-label="사이트 안내" className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+            <a
+              href="/recipes"
+              className="site-footer__recipes font-bold text-amber-200 hover:text-white underline underline-offset-2"
+            >
+              전체 레시피
+            </a>
             <Link
               href="/about"
               className="site-footer__about font-bold text-amber-200 hover:text-white underline underline-offset-2"

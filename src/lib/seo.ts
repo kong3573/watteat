@@ -56,9 +56,90 @@ export function recipeCuisine(menu: MenuItem): string {
   return CUISINE[menu.category] || '한식';
 }
 
+export interface RecipeServing {
+  yield: string;
+  faqKo: string;
+  faqEn: string;
+}
+
+function ingredientText(menu: MenuItem): string {
+  return menu.ingredients.map((item) => `${item.name} ${item.amount}`).join(' ');
+}
+
+function gramsIn(text: string): number[] {
+  return [...text.matchAll(/(\d+(?:\.\d+)?)\s*(kg|g)/gi)].map((match) => {
+    const value = Number(match[1]);
+    return match[2].toLowerCase() === 'kg' ? value * 1000 : value;
+  });
+}
+
+/** Serving size taken from the recipe's own amounts, not a blanket 2-person default. */
+export function recipeServing(menu: MenuItem): RecipeServing {
+  const name = menu.name;
+  const amounts = ingredientText(menu);
+  const blob = `${name} ${menu.description} ${amounts}`;
+
+  if (/김치/.test(name) && !/찌개|볶음|전골|전$|삼합/.test(name)) {
+    return {
+      yield: '반찬 1접시',
+      faqKo: '적힌 재료는 반찬 한 접시 분량이에요.',
+      faqEn: 'The listed amounts make one side-dish plate.',
+    };
+  }
+
+  if (/장조림|두부조림/.test(name)) {
+    return {
+      yield: '반찬 1접시',
+      faqKo: '적힌 재료는 밥반찬으로 여러 번 나눠 먹기 좋은 한 접시 분량이에요.',
+      faqEn: 'The listed amounts make one side-dish plate for several meals.',
+    };
+  }
+
+  const solo =
+    menu.category === 'diet' ||
+    /즉석밥 1개|라면 1봉|진라면.*1봉|1인 가구|1인분 해장|돈카츠:1장|등심돈카츠 1장/.test(blob) ||
+    (menu.category === 'easy_cook' &&
+      /1팩|1봉|1개|1캔/.test(amounts) &&
+      !/400g|500g|800g|1kg/.test(amounts));
+
+  if (solo) {
+    return {
+      yield: '1인분',
+      faqKo: '적힌 재료는 혼자서 먹기 좋은 1인분이에요.',
+      faqEn: 'The listed amounts are for one person.',
+    };
+  }
+
+  if (/찬밥 3공기|밥 3공기/.test(blob)) {
+    return {
+      yield: '3인분',
+      faqKo: '적힌 재료는 셋이 나눠 먹기 좋은 3인분이에요.',
+      faqEn: 'The listed amounts serve three.',
+    };
+  }
+
+  const meatAmounts = menu.ingredients
+    .filter((item) => !/뼈|육수|사골/.test(item.name))
+    .map((item) => `${item.name} ${item.amount}`)
+    .join(' ');
+  const heavyMeat = gramsIn(meatAmounts).some((grams) => grams >= 800) || /1kg/.test(meatAmounts);
+  if (heavyMeat || /국민함박/.test(name)) {
+    return {
+      yield: '3~4인분',
+      faqKo: '적힌 재료는 서너 명이 나눠 먹기 좋은 양이에요.',
+      faqEn: 'The listed amounts serve three or four people.',
+    };
+  }
+
+  return {
+    yield: '2인분',
+    faqKo: '적힌 재료는 둘이 나눠 먹기 좋은 2인분이에요.',
+    faqEn: 'The listed amounts serve two.',
+  };
+}
+
 export function recipeYield(menu: MenuItem): string {
-  if (/김치/.test(menu.name) && !/찌개|볶음|전골|전$/.test(menu.name)) return '반찬 1접시';
-  return '2인분';
+  return recipeServing(menu).yield;
 }
 
 export function recipeDatePublished(menu: MenuItem): string | undefined {
