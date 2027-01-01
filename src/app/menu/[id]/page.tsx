@@ -1,6 +1,8 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { MENUS_DATA } from '@/data/menus';
+import { getCanonicalMenuId, MENU_ID_REDIRECTS } from '@/data/menuRedirects';
 import { MenuDetailView } from '@/components/MenuDetailView';
 import { buildRecipeGuide } from '@/lib/recipeGuide';
 import {
@@ -20,13 +22,31 @@ interface PageProps {
 export const dynamicParams = false;
 
 export async function generateStaticParams() {
-  return MENUS_DATA.map((menu) => ({
-    id: menu.id,
-  }));
+  return [
+    ...MENUS_DATA.map((menu) => ({
+      id: menu.id,
+    })),
+    ...Object.keys(MENU_ID_REDIRECTS).map((id) => ({ id })),
+  ];
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { id } = await params;
+  const redirectTo = getCanonicalMenuId(id);
+  if (redirectTo) {
+    const target = MENUS_DATA.find((m) => m.id === redirectTo);
+    return {
+      title: target ? `${target.name} 레시피로 이동` : '레시피 페이지로 이동',
+      robots: {
+        index: false,
+        follow: true,
+      },
+      alternates: {
+        canonical: `/menu/${redirectTo}`,
+      },
+    };
+  }
+
   const menu = MENUS_DATA.find((m) => m.id === id);
 
   if (!menu) {
@@ -81,6 +101,31 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function MenuDetailPage({ params }: PageProps) {
   const { id } = await params;
+  const redirectTo = getCanonicalMenuId(id);
+  if (redirectTo) {
+    const targetPath = `/menu/${redirectTo}`;
+    const target = MENUS_DATA.find((m) => m.id === redirectTo);
+    return (
+      <main className="min-h-screen bg-neutral-50 flex items-center justify-center px-4">
+        <meta httpEquiv="refresh" content={`0;url=${targetPath}`} />
+        <div className="max-w-md w-full bg-white rounded-3xl border border-gray-100 shadow-xl px-6 py-8 text-center space-y-3">
+          <p className="text-xs font-bold tracking-wide text-amber-700">왓잇 (Watteat)</p>
+          <h1 className="text-xl font-black text-gray-900">대표 레시피 페이지로 이동합니다</h1>
+          <p className="text-sm text-gray-600 leading-6">
+            같은 요리의 중복 페이지를 정리했습니다.
+            {target ? ` ${target.name} 레시피로 이동합니다.` : ''}
+          </p>
+          <Link
+            href={targetPath}
+            className="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-gray-900 text-white text-sm font-bold"
+          >
+            레시피 보기
+          </Link>
+        </div>
+      </main>
+    );
+  }
+
   const menu = MENUS_DATA.find((m) => m.id === id);
 
   if (!menu) {
