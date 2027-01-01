@@ -116,19 +116,18 @@ export function matchMenuItemTheme(item: MenuItem, themeId: string): boolean {
       return (
         !!item.tvFeature ||
         item.category === 'tv_show' ||
-        item.tags.some((t) =>
-          [
-            '#방송화제',
-            '#최신레시피',
-            '#넷플릭스흑백요리사',
-            '#KBS2편스토랑',
-            '#성시경먹을텐데',
-            '#MBC전참시',
-            '#나혼자산다',
-            '#2026년11월',
-            '#2026년12월',
-            '#MBN알토란',
-          ].includes(t)
+        item.tags.some(
+          (t) =>
+            [
+              '#방송화제',
+              '#최신레시피',
+              '#넷플릭스흑백요리사',
+              '#KBS2편스토랑',
+              '#성시경먹을텐데',
+              '#MBC전참시',
+              '#나혼자산다',
+              '#MBN알토란',
+            ].includes(t) || /^#\d{4}년\d{1,2}월$/.test(t)
         )
       );
 

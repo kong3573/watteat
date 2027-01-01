@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "../styles/season-winter.css";
+@import "../styles/season-newyear.css";
 
 :root {
   --background: #ffffff;

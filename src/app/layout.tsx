@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { isWinterTheme } from "@/config/season";
+import { seasonalHtmlClass } from "@/config/season";
 import { Snowfall } from "@/components/Snowfall";
 import "./globals.css";
 
@@ -119,7 +119,7 @@ export default function RootLayout({
     <html
       lang="ko"
       suppressHydrationWarning
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased${isWinterTheme ? " theme-winter" : ""}`}
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased${seasonalHtmlClass ? ` ${seasonalHtmlClass}` : ""}`}
     >
       <head>
         {/* Static export must include the standard gtag.js snippet in every page's HTML head.
