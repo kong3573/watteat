@@ -17,6 +17,8 @@ const PUBLISHED_ON: Record<string, string> = {
   'korean-0030-mukeunjikimchijeon': '2026-12-16',
   'korean-0031-millefeuillenabe': '2026-12-18',
   'korean-0032-ttukbaegigyeranjim': '2026-12-18',
+  'korean-0033-patkalguksu': '2026-12-23',
+  'korean-0034-japchae': '2026-12-23',
   'tv-108-cabbagedoenjangsoup': '2026-12-14',
   'tv-109-chaseungwoneggfriedrice': '2026-12-18',
   'tv-110-chaseungwonhamburg': '2026-12-18',
