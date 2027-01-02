@@ -126,6 +126,7 @@ export const RECIPE_DATES: Record<string, { published: string; modified: string 
   'tv-113-kimshinyoungpotatochippizza': { published: '2027-01-01', modified: '2027-01-01' },
   'tv-114-kimshinyoungbomdongbibimnoodle': { published: '2027-01-01', modified: '2027-01-01' },
   'tv-115-kimshinyoungbomdongjeon': { published: '2027-01-01', modified: '2027-01-01' },
+  'tv-116-daepasogogideopbap': { published: '2027-01-02', modified: '2027-01-02' },
   'western-0001-topbladesteakveg': { published: '2026-08-20', modified: '2027-01-01' },
   'western-0002-baconcreamcarbon': { published: '2026-08-20', modified: '2027-01-01' },
   'western-0003-garlicshrimpgamb': { published: '2026-08-20', modified: '2027-01-01' },
