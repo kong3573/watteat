@@ -3708,5 +3708,180 @@ export const TV_SHOW_MENUS: MenuItem[] = [
     "usOptionName": "Spring Cabbage Pancake Home Kit",
     "amazonMealkitKeyword": "Spring Cabbage Korean Pancake Mix",
     "instacartKeyword": "spring cabbage pancake mix eggs"
+  },
+  {
+    "name": "[MBN 알토란] 성리 대파소고기덮밥",
+    "nameEn": "[MBN Altoran] Sungri's Beef and Green Onion Rice Bowl",
+    "category": "tv_show",
+    "mealTime": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "#방송화제",
+      "#2026년12월",
+      "#알토란",
+      "#성리",
+      "#대파소고기덮밥",
+      "#덮밥"
+    ],
+    "tagsEn": [
+      "#AsSeenOnTV",
+      "#December2026",
+      "#KoreanRiceBowl",
+      "#BeefRiceBowl"
+    ],
+    "cookingTimeMinutes": 20,
+    "difficulty": "쉬움",
+    "description": "2026년 12월 20일 MBN 알토란 624회 '입맛 훔치는 밥상'에서 가수 성리가 소개한 대파소고기덮밥이에요. 부챗살에 전분과 달걀물로 밑간을 해 두었다가 대파와 함께 볶고, 굴소스 양념에 남은 달걀물을 둘러 부드럽게 익혀 밥에 올려요. 아래 분량은 MBN 알토란 공식 레시피에 나온 분량이에요. 알토란은 종영했지만 케이블에서 재방송이 이어지고 있어요.",
+    "descriptionEn": "A beef and green onion rice bowl introduced by singer Sungri on MBN Altoran episode 624 (December 20, 2026). Beef flat iron is coated with starch and egg, stir-fried with green onion in an oyster sauce mix, then finished with soft egg over rice. The amounts below follow the official MBN Altoran recipe.",
+    "tvFeature": {
+      "showName": "MBN 알토란",
+      "broadcastDate": "2026.12.20",
+      "episodeTitle": "624회 입맛 훔치는 밥상",
+      "mediaReviewSummary": "가수 성리가 소개한 덮밥이에요. 전분과 달걀물로 밑간한 부챗살을 대파와 함께 볶고, 굴소스 양념에 달걀물을 둘러 부드럽게 익혀 밥에 올려요.",
+      "deliveryType": "rocket",
+      "hasProductMatch": true
+    },
+    "coupangMealkitKeyword": "소고기 부채살",
+    "ingredients": [
+      {
+        "name": "소고기 부챗살",
+        "nameEn": "Beef Top Blade (Flat Iron)",
+        "amount": "200g(한입 크기로 썰기)",
+        "coupangKeyword": "소고기 부채살",
+        "amazonKeyword": "beef flat iron steak",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "대파",
+        "nameEn": "Green Onion (Daepa)",
+        "amount": "1대",
+        "coupangKeyword": "대파",
+        "amazonKeyword": "green onion",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "양파",
+        "nameEn": "Onion",
+        "amount": "1/4개",
+        "coupangKeyword": "양파",
+        "amazonKeyword": "onion",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "다진 마늘",
+        "nameEn": "Minced Garlic",
+        "amount": "1큰술",
+        "coupangKeyword": "다진마늘",
+        "amazonKeyword": "minced garlic",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "간장",
+        "nameEn": "Soy Sauce",
+        "amount": "4큰술(밑간 2큰술 + 양념 2큰술)",
+        "coupangKeyword": "진간장",
+        "amazonKeyword": "soy sauce",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "전분",
+        "nameEn": "Potato Starch",
+        "amount": "1큰술 반",
+        "coupangKeyword": "감자전분",
+        "amazonKeyword": "potato starch",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "달걀",
+        "nameEn": "Egg",
+        "amount": "2개",
+        "coupangKeyword": "달걀",
+        "amazonKeyword": "egg",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "굴소스",
+        "nameEn": "Oyster Sauce",
+        "amount": "1큰술",
+        "coupangKeyword": "굴소스",
+        "amazonKeyword": "oyster sauce",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "설탕",
+        "nameEn": "Sugar",
+        "amount": "반 큰술",
+        "coupangKeyword": "설탕",
+        "amazonKeyword": "sugar",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "물",
+        "nameEn": "Water",
+        "amount": "200ml",
+        "coupangKeyword": "생수",
+        "amazonKeyword": "water",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "식용유",
+        "nameEn": "Cooking Oil",
+        "amount": "1큰술 + 볶음용 적당량",
+        "coupangKeyword": "식용유",
+        "amazonKeyword": "cooking oil",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "후추",
+        "nameEn": "Black Pepper",
+        "amount": "약간",
+        "coupangKeyword": "후추",
+        "amazonKeyword": "black pepper",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "참기름",
+        "nameEn": "Sesame Oil",
+        "amount": "약간",
+        "coupangKeyword": "참기름",
+        "amazonKeyword": "sesame oil",
+        "deliveryType": "rocket"
+      },
+      {
+        "name": "밥",
+        "nameEn": "Cooked Rice",
+        "amount": "먹을 만큼",
+        "coupangKeyword": "햇반",
+        "amazonKeyword": "cooked rice",
+        "deliveryType": "rocket"
+      }
+    ],
+    "simpleRecipe": [
+      "대파 1대는 반으로 잘라 흰 부분과 초록 부분을 따로 잘게 썰어요. 양파 1/4개는 굵게 채 썰고, 달걀 2개는 볼에 풀어 둬요.",
+      "한입 크기로 썬 부챗살 200g에 간장 2큰술을 넣어 버무린 뒤 전분 1큰술 반과 풀어 둔 달걀물 2큰술을 넣고 다시 버무려요. 식용유 1큰술을 더해 한 번 더 주물러요.",
+      "팬에 식용유를 넉넉히 두르고 밑간한 고기를 볶다가 대파 흰 부분과 다진 마늘 1큰술을 넣고 함께 볶아요.",
+      "고기가 어느 정도 익으면 간장 2큰술을 넣고 대파 초록 부분과 양파를 넣어요. 물 200ml, 굴소스 1큰술, 설탕 반 큰술, 후추 약간을 넣고 가볍게 볶아요.",
+      "남은 달걀물을 빙 둘러 붓고 젓지 말고 팬만 흔들어 익혀요. 밥 위에 올리고 참기름을 살짝 둘러 마무리해요."
+    ],
+    "simpleRecipeEn": [
+      "Cut 1 green onion in half and finely chop the white and green parts separately. Thickly slice 1/4 onion and beat 2 eggs in a bowl.",
+      "Toss 200g bite-size beef flat iron with 2 tablespoons soy sauce, then add 1.5 tablespoons starch and 2 tablespoons of the beaten egg and toss again. Add 1 tablespoon oil and massage once more.",
+      "Heat a generous amount of oil in a pan, stir-fry the beef, then add the white part of the green onion and 1 tablespoon minced garlic and stir-fry together.",
+      "When the beef is mostly cooked, add 2 tablespoons soy sauce, the green part of the onion, and the onion. Add 200ml water, 1 tablespoon oyster sauce, 1/2 tablespoon sugar, and a pinch of pepper, and stir-fry briefly.",
+      "Pour the remaining egg around the pan and cook by shaking the pan without stirring. Spoon over rice and finish with a little sesame oil."
+    ],
+    "tips": [
+      "공식 레시피에는 다진 마늘과 참기름이 재료에만 있고 넣는 때는 나와 있지 않아요. 마늘은 대파 흰 부분과 함께 볶고, 참기름은 마지막에 두르는 것을 권해요.",
+      "고기에 전분과 달걀물을 먼저 입혀 두면 볶아도 질기지 않고 양념이 잘 붙어요.",
+      "달걀물은 넣은 뒤 젓지 않아야 덩어리가 부드럽게 남아요. 반쯤 익었을 때 불을 끄면 남은 열로 마저 익어요.",
+      "출처: MBN 알토란 레시피 https://www.mbn.co.kr/vod/programContents/671/4224/348338"
+    ],
+    "usOptionName": "Beef and Green Onion Rice Bowl Kit",
+    "amazonMealkitKeyword": "Korean beef rice bowl sauce",
+    "instacartKeyword": "beef flat iron green onion eggs oyster sauce",
+    "id": "tv-116-daepasogogideopbap",
+    "imageUrl": "/images/menus/tv-116-daepasogogideopbap.jpg"
   }
 ];
